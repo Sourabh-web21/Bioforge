@@ -1,0 +1,2563 @@
+[
+  {
+    "doi": "10.1002/bit.10803",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.1007/s10295-014-1576-3",
+    "title": [
+      "Genome-scale modeling for metabolic engineering"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1007/s10295-014-1576-3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2015-03-01T00:00:00Z",
+          "timestamp": 1425168000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2015-03-01T00:00:00Z",
+          "timestamp": 1425168000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "cc022ee6a97f1e2bdc4a66c9b286c4bee809b0a2a3d21184e6be4f0e6ef49acc"
+  },
+  {
+    "doi": "10.1016/S0006-3495(02)73903-9",
+    "title": [
+      "Dynamic Flux Balance Analysis of Diauxic Growth in Escherichia coli"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2002,
+          9
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/s0006-3495(02)73903-9",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2002,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2002-09-01T00:00:00Z",
+          "timestamp": 1030838400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2013,
+              7,
+              16
+            ]
+          ],
+          "date-time": "2013-07-16T00:00:00Z",
+          "timestamp": 1373932800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 3971,
+        "URL": "https://www.elsevier.com/open-access/userlicense/1.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "561e4122d187d98b813bfcc9faaccd1e9ef1f4e59b7b02a16ede61b741836094"
+  },
+  {
+    "doi": "10.1016/j.biotechadv.2024.108319",
+    "title": [
+      "Genome-scale metabolic network models for industrial microorganisms metabolic engineering: Current advances and future prospects"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.biotechadv.2024.108319",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              3,
+              25
+            ]
+          ],
+          "date-time": "2025-03-25T00:00:00Z",
+          "timestamp": 1742860800000
+        },
+        "content-version": "am",
+        "delay-in-days": 328,
+        "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2024-05-01T00:00:00Z",
+          "timestamp": 1714521600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "c8644a57f002edd49d0a1ab23270fc3c0612c43a47b971de2ab4d015dbe6c1bd"
+  },
+  {
+    "doi": "10.1016/j.cell.2012.05.044",
+    "title": [
+      "A Whole-Cell Computational Model Predicts Phenotype from Genotype"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          7
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.cell.2012.05.044",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2013,
+              7,
+              20
+            ]
+          ],
+          "date-time": "2013-07-20T00:00:00Z",
+          "timestamp": 1374278400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 384,
+        "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2012,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2012-07-01T00:00:00Z",
+          "timestamp": 1341100800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "ca573e1100c00d01a4beb9452363851e32a810d9b5839e046b1b80cc83de8106"
+  },
+  {
+    "doi": "10.1016/j.csbj.2023.03.045",
+    "title": [
+      "Machine learning for metabolic pathway optimization: A review"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.csbj.2023.03.045",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              3,
+              25
+            ]
+          ],
+          "date-time": "2023-03-25T00:00:00Z",
+          "timestamp": 1679702400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 83,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "27071db97ee36c807f5c59477bd4a59647647621441e69881d8f8fc8d9090681"
+  },
+  {
+    "doi": "10.1016/j.meteno.2015.04.001",
+    "title": [
+      "Co-evolution of strain design methods based on flux balance and elementary mode analysis"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          12
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.meteno.2015.04.001",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2015-12-01T00:00:00Z",
+          "timestamp": 1448928000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2015-12-01T00:00:00Z",
+          "timestamp": 1448928000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              5,
+              11
+            ]
+          ],
+          "date-time": "2015-05-11T00:00:00Z",
+          "timestamp": 1431302400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "95cca06107f95ea19ef8d4bfc0ba5351596bfc7258030aaefa2e02eee8b53d97"
+  },
+  {
+    "doi": "10.1016/j.nbt.2023.01.002",
+    "title": [
+      "Automating the design-build-test-learn cycle towards next-generation bacterial cell factories"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          5
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.nbt.2023.01.002",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2023-05-01T00:00:00Z",
+          "timestamp": 1682899200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              5,
+              1
+            ]
+          ],
+          "date-time": "2023-05-01T00:00:00Z",
+          "timestamp": 1682899200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              31
+            ]
+          ],
+          "date-time": "2023-01-31T00:00:00Z",
+          "timestamp": 1675123200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "9bc8f8e82524bc461a4456ea159ce30a8b38e9b50066964324a5a2343bd809f5"
+  },
+  {
+    "doi": "10.1016/j.synbio.2025.05.005",
+    "title": [
+      "From reactants to products: computational methods for biosynthetic pathway design"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          9
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.synbio.2025.05.005",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2025-09-01T00:00:00Z",
+          "timestamp": 1756684800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2025-09-01T00:00:00Z",
+          "timestamp": 1756684800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              12
+            ]
+          ],
+          "date-time": "2025-05-12T00:00:00Z",
+          "timestamp": 1747008000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "98db6f850c8b42148fc950359b36d00fac4787c05e465631ad33b47c132bb1cf"
+  },
+  {
+    "doi": "10.1016/j.tibtech.2026.03.026",
+    "title": [
+      "Leveraging large language models for metabolic engineering design"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          10
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.tibtech.2026.03.026",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2026-10-01T00:00:00Z",
+          "timestamp": 1790812800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "54488b65055f02daac1c5babe2551166cc342d7a94a1d15a01385a9d332c0cc7"
+  },
+  {
+    "doi": "10.1016/j.ymben.2017.12.002",
+    "title": [
+      "RetroPath2.0: A retrosynthesis workflow for metabolic engineers"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.ymben.2017.12.002",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2018-01-01T00:00:00Z",
+          "timestamp": 1514764800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2018-01-01T00:00:00Z",
+          "timestamp": 1514764800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              12,
+              8
+            ]
+          ],
+          "date-time": "2017-12-08T00:00:00Z",
+          "timestamp": 1512691200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "23e400f3ca31e8e4e96b2971b6dd15c526fd1f27fae0d69d09d167798f0a87ea"
+  },
+  {
+    "doi": "10.1016/j.ymben.2020.10.005",
+    "title": [
+      "Machine learning for metabolic engineering: A review"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.ymben.2020.10.005",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2021-01-01T00:00:00Z",
+          "timestamp": 1609459200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2021-01-01T00:00:00Z",
+          "timestamp": 1609459200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              2
+            ]
+          ],
+          "date-time": "2020-12-02T00:00:00Z",
+          "timestamp": 1606867200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "a00e0bec3eba73184015f275ab274b1687dbeac8f0f087ee68eddf5321c1bc92"
+  },
+  {
+    "doi": "10.1016/j.ymben.2023.11.006",
+    "title": [
+      "Enabling pathway design by multiplex experimentation and machine learning"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.ymben.2023.11.006",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2024-01-01T00:00:00Z",
+          "timestamp": 1704067200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2024-01-01T00:00:00Z",
+          "timestamp": 1704067200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              12,
+              5
+            ]
+          ],
+          "date-time": "2024-12-05T00:00:00Z",
+          "timestamp": 1733356800000
+        },
+        "content-version": "am",
+        "delay-in-days": 339,
+        "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "268662a01211e798878f921a29e02c36a0ff8ba3d6b6d7c976d442b59aef7644"
+  },
+  {
+    "doi": "10.1021/acssynbio.6c00199",
+    "title": [
+      "Machine Learning for Microbial Cell Factories: Pathway Design, Enzyme Engineering, and Metabolic Regulation"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          26
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1021/acssynbio.6c00199",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              26
+            ]
+          ],
+          "date-time": "2026-06-26T00:00:00Z",
+          "timestamp": 1782432000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              26
+            ]
+          ],
+          "date-time": "2026-06-26T00:00:00Z",
+          "timestamp": 1782432000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              26
+            ]
+          ],
+          "date-time": "2026-06-26T00:00:00Z",
+          "timestamp": 1782432000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-045"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "a43c56a17fe08ff6842ceeed5910456f047537f1462afe12f8cd92a5b4cf7a30"
+  },
+  {
+    "doi": "10.1021/acssynbio.7b00423",
+    "title": [
+      "Cameo: A Python Library for Computer Aided Metabolic\nEngineering and Optimization of Cell Factories"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          3,
+          20
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1021/acssynbio.7b00423",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              4,
+              4
+            ]
+          ],
+          "date-time": "2018-04-04T00:00:00Z",
+          "timestamp": 1522800000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 15,
+        "URL": "https://pubs.acs.org/page/policy/authorchoice_ccby_termsofuse.html"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "6624c50c72653536efe2b7410f2c5b0eb94be5cbae3f9c54064bfffc709b416d"
+  },
+  {
+    "doi": "10.1038/nbt.1614",
+    "title": [
+      "What is flux balance analysis?"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          3
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/nbt.1614",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2010,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2010-03-01T00:00:00Z",
+          "timestamp": 1267401600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "1a2bf43e7e203eff8c7f442eb5fc7b0506962fd020d4029066ce7e6645377af9"
+  },
+  {
+    "doi": "10.1038/nbt.1672",
+    "title": [
+      "High-throughput generation, optimization and analysis of genome-scale metabolic models"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          8,
+          29
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/nbt.1672",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2010,
+              8,
+              29
+            ]
+          ],
+          "date-time": "2010-08-29T00:00:00Z",
+          "timestamp": 1283040000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "b60bd0cffc633a692ef5c847c7154d9615e3ab686c0c76a5496f12d4f28f7d4b"
+  },
+  {
+    "doi": "10.1038/nbt.3418",
+    "title": [
+      "The quantitative and condition-dependent Escherichia coli proteome"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/nbt.3418",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2016-01-01T00:00:00Z",
+          "timestamp": 1451606400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springer.com/tdm"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2016-01-01T00:00:00Z",
+          "timestamp": 1451606400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springer.com/tdm"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "bba84db696f179aa0bea3aecffe78259a60f1fbcc653744304684a927d4ca698"
+  },
+  {
+    "doi": "10.1038/nbt.3956",
+    "title": [
+      "iML1515, a knowledgebase that computes Escherichia coli traits"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          10
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/nbt.3956",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2017-10-01T00:00:00Z",
+          "timestamp": 1506816000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2017-10-01T00:00:00Z",
+          "timestamp": 1506816000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://www.springer.com/tdm"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "1d1a65be0c15e87544f1747e77a76cc6c1901f6090454a98de0a38d8ecf427e5"
+  },
+  {
+    "doi": "10.1038/nbt.4163",
+    "title": [
+      "KBase: The United States Department of Energy Systems Biology Knowledgebase"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          7
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/nbt.4163",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2018-07-01T00:00:00Z",
+          "timestamp": 1530403200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              7,
+              6
+            ]
+          ],
+          "date-time": "2018-07-06T00:00:00Z",
+          "timestamp": 1530835200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 5,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "5f5bff2d7215597d6c83a72255c46424e0b3ffe208c9da0eba891676314d4814"
+  },
+  {
+    "doi": "10.1038/nchembio.186",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.1038/s41467-019-11581-3",
+    "title": [
+      "A consensus S. cerevisiae metabolic model Yeast8 and its ecosystem for comprehensively probing cellular metabolism"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          8,
+          8
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41467-019-11581-3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              8,
+              8
+            ]
+          ],
+          "date-time": "2019-08-08T00:00:00Z",
+          "timestamp": 1565222400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              8,
+              8
+            ]
+          ],
+          "date-time": "2019-08-08T00:00:00Z",
+          "timestamp": 1565222400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "104d8df027f8ebc9fb24363ed5798b9439150522c74cb77e64f02285e2b74706"
+  },
+  {
+    "doi": "10.1038/s41467-019-13189-z",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.1038/s41467-020-17910-1",
+    "title": [
+      "Combining mechanistic and machine learning models for predictive engineering and optimization of tryptophan metabolism"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          25
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41467-020-17910-1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              25
+            ]
+          ],
+          "date-time": "2020-09-25T00:00:00Z",
+          "timestamp": 1600992000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              25
+            ]
+          ],
+          "date-time": "2020-09-25T00:00:00Z",
+          "timestamp": 1600992000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "0759e9261c210de710fa35d6b6335152ee4961403b4a53ab4c69a0ecf1ad4fcf"
+  },
+  {
+    "doi": "10.1038/s41467-020-18008-4",
+    "title": [
+      "A machine learning Automated Recommendation Tool for synthetic biology"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          25
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41467-020-18008-4",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              25
+            ]
+          ],
+          "date-time": "2020-09-25T00:00:00Z",
+          "timestamp": 1600992000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              25
+            ]
+          ],
+          "date-time": "2020-09-25T00:00:00Z",
+          "timestamp": 1600992000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "1030ee174b2bd5344a49d867b219e114b654310072e963e2abedf0faf1f7f991"
+  },
+  {
+    "doi": "10.1038/s41467-025-66304-8",
+    "title": [
+      "Automation and machine learning drive rapid optimization of isoprenol production in Pseudomonas putida"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          13
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41467-025-66304-8",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              13
+            ]
+          ],
+          "date-time": "2025-12-13T00:00:00Z",
+          "timestamp": 1765584000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              29
+            ]
+          ],
+          "date-time": "2025-12-29T00:00:00Z",
+          "timestamp": 1766966400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 16,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "98dd9954511ad9898bbce97027560ab2f9d11f0f84c343f15695fd9a2490a1a7"
+  },
+  {
+    "doi": "10.1038/s41540-018-0054-3",
+    "title": [
+      "A machine learning approach to predict metabolic pathway dynamics from time-series multiomics data"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          5,
+          29
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41540-018-0054-3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2018-05-29T00:00:00Z",
+          "timestamp": 1527552000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              5,
+              29
+            ]
+          ],
+          "date-time": "2018-05-29T00:00:00Z",
+          "timestamp": 1527552000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "8285664787892bf1b0fa77a1acdfe9f27aab9ddef323c5fa66b61a2f3f45ab86"
+  },
+  {
+    "doi": "10.1038/s41586-025-09442-9",
+    "title": [
+      "The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          29
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41586-025-09442-9",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              29
+            ]
+          ],
+          "date-time": "2025-07-29T00:00:00Z",
+          "timestamp": 1753747200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              29
+            ]
+          ],
+          "date-time": "2025-07-29T00:00:00Z",
+          "timestamp": 1753747200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "1893111b3be9bc66ef561c6d8b3f78fdb4b7320eb972ad93bdff712b7cd429e5"
+  },
+  {
+    "doi": "10.1038/s41586-026-10265-5",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.1038/s41587-020-0446-y",
+    "title": [
+      "MEMOTE for standardized genome-scale metabolic model testing"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s41587-020-0446-y",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2020-03-01T00:00:00Z",
+          "timestamp": 1583020800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springer.com/tdm"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2020-03-01T00:00:00Z",
+          "timestamp": 1583020800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springer.com/tdm"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "355fe0fc7b55f57345b3f262d28a9bbbd4b3199daa64760873c6de8b43b895f6"
+  },
+  {
+    "doi": "10.1038/s44320-024-00060-7",
+    "title": [
+      "Yeast9: a consensus genome-scale metabolic model for S. cerevisiae curated by the community"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          12
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/s44320-024-00060-7",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              12
+            ]
+          ],
+          "date-time": "2024-08-12T00:00:00Z",
+          "timestamp": 1723420800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              12
+            ]
+          ],
+          "date-time": "2024-08-12T00:00:00Z",
+          "timestamp": 1723420800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "67e9a8159c5e09f26a55210b15910a108ca13f76e6feb8b034bb9a3dabc28671"
+  },
+  {
+    "doi": "10.1038/srep45303",
+    "title": [
+      "The E. coli molecular phenotype under different growth conditions"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          4,
+          18
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1038/srep45303",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              4,
+              18
+            ]
+          ],
+          "date-time": "2017-04-18T00:00:00Z",
+          "timestamp": 1492473600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              4,
+              18
+            ]
+          ],
+          "date-time": "2017-04-18T00:00:00Z",
+          "timestamp": 1492473600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "0a41061ef7a02abfa8d4b41ea36c1e79ea96fbc8986b6cf12dec045c341c6821"
+  },
+  {
+    "doi": "10.1042/BST20170246",
+    "title": [
+      "Methods for automated genome-scale metabolic model reconstruction"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          7,
+          31
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1042/bst20170246",
+    "license": null,
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "f94a5515c7258473e4f055dffc4c48a4b056e793953fd8b8f8b04aa9c77e841e"
+  },
+  {
+    "doi": "10.1093/bib/bbaf635",
+    "title": [
+      "Computational approaches to enzymatic reaction assignment: a review of methods, validations, and future directions"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/bib/bbaf635",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              30
+            ]
+          ],
+          "date-time": "2025-11-30T00:00:00Z",
+          "timestamp": 1764460800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 29,
+        "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "47703dff589442a2534e8eec1b95a9935316dd067291964ffbdb3efffc357408"
+  },
+  {
+    "doi": "10.1093/bib/bbag075",
+    "title": [
+      "Artificial Intelligence agents for biological research: a survey"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/bib/bbag075",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              26
+            ]
+          ],
+          "date-time": "2026-02-26T00:00:00Z",
+          "timestamp": 1772064000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 56,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "3694c6b57334a82a95053559db9cb91d8057d56e784bb732c79a518e4ceb30d1"
+  },
+  {
+    "doi": "10.1093/bib/bbag110",
+    "title": [
+      "Large language model agents for biological intelligence across genomics, proteomics, spatial biology, and biomedicine"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          1
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/bib/bbag110",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              25
+            ]
+          ],
+          "date-time": "2026-03-25T00:00:00Z",
+          "timestamp": 1774396800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 24,
+        "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "db608decb3acefe9655b4eaade48c5d827f0aca877b478a5328a44c35957d593"
+  },
+  {
+    "doi": "10.1093/nar/gkaa992",
+    "title": [
+      "MetaNetX/MNXref: unified namespace for metabolites and biochemical reactions in the context of metabolic models"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          6
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/nar/gkaa992",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              11,
+              6
+            ]
+          ],
+          "date-time": "2020-11-06T00:00:00Z",
+          "timestamp": 1604620800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "8ef39f13dc8fd8938a8fef500bdc216ce5e8f7c3f62f90a23bfdb855b2f3a58f"
+  },
+  {
+    "doi": "10.1093/nar/gkab1106",
+    "title": [
+      "eQuilibrator 3.0: a database solution for thermodynamic constant estimation"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          11,
+          29
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/nar/gkab1106",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              11,
+              29
+            ]
+          ],
+          "date-time": "2021-11-29T00:00:00Z",
+          "timestamp": 1638144000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "c1a381d33dd7d281ec2481938a75db9e85c40c6d33e6f380fbc0ee2a3072e4a5"
+  },
+  {
+    "doi": "10.1093/nar/gkab961",
+    "title": [
+      "Bac\n                    <i>Dive</i>\n                    in 2022: the knowledge base for standardized bacterial and archaeal data"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          10,
+          29
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/nar/gkab961",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2021,
+              10,
+              29
+            ]
+          ],
+          "date-time": "2021-10-29T00:00:00Z",
+          "timestamp": 1635465600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "da97720a98871ee36c50c8149c376aaf6a4c90012c115e263709777a689bbdee"
+  },
+  {
+    "doi": "10.1093/nar/gku1137",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.1093/nar/gkv1049",
+    "title": [
+      "BiGG Models: A platform for integrating, standardizing and sharing genome-scale models"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          17
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/nar/gkv1049",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              11,
+              15
+            ]
+          ],
+          "date-time": "2016-11-15T00:00:00Z",
+          "timestamp": 1479168000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 395,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "f2d17cd6ff4395e1d6cb8bedd3d07734482ec7411cfeba48a8057c072904157d"
+  },
+  {
+    "doi": "10.1093/nar/gkx1065",
+    "title": [
+      "SABIO-RK: an updated resource for manually curated biochemical reaction kinetics"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          10,
+          30
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/nar/gkx1065",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2017,
+              10,
+              30
+            ]
+          ],
+          "date-time": "2017-10-30T00:00:00Z",
+          "timestamp": 1509321600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "af8103253cd344998adc5c50abc05d7cc877afbc1c7738890e416337c64d8743"
+  },
+  {
+    "doi": "10.1093/nar/gky537",
+    "title": [
+      "Fast automated reconstruction of genome-scale metabolic models for microbial species and communities"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          6,
+          21
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1093/nar/gky537",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2018,
+              6,
+              22
+            ]
+          ],
+          "date-time": "2018-06-22T00:00:00Z",
+          "timestamp": 1529625600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 1,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "e7f15dad3c00c24d6a59aa0f07d8c4df774ec830d59e171b1a99ca469bcf7437"
+  },
+  {
+    "doi": "10.1186/1752-0509-4-45",
+    "title": [
+      "OptFlux: an open-source software platform for in silico metabolic engineering"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          4,
+          19
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1186/1752-0509-4-45",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2010,
+              4,
+              19
+            ]
+          ],
+          "date-time": "2010-04-19T00:00:00Z",
+          "timestamp": 1271635200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/2.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "b8ec6c19e6f9a9b4c6a16abd60a055f501c4cb52615136ffa6b2ee076f9409b3"
+  },
+  {
+    "doi": "10.1186/1752-0509-7-74",
+    "title": [
+      "COBRApy: COnstraints-Based Reconstruction and Analysis for Python"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          8,
+          8
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1186/1752-0509-7-74",
+    "license": null,
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "8e5023fe6f42ccf040038d37ff1559028fbbf9a602d5f2b5c3b35058eb104be3"
+  },
+  {
+    "doi": "10.1186/s12918-014-0085-3",
+    "title": [
+      "Ki MoSys: a web-based repository of experimental data for KInetic MOdels of biological SYStems"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          8,
+          13
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1186/s12918-014-0085-3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2014,
+              8,
+              13
+            ]
+          ],
+          "date-time": "2014-08-13T00:00:00Z",
+          "timestamp": 1407888000000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "3dcefe5d2454805791673b34b6acce5d914e8ac311953e14e9a382fab820cfd2"
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1000744",
+    "title": [
+      "OptForce: An Optimization Procedure for Identifying All Genetic Manipulations Leading to Targeted Overproductions"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          4,
+          15
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1371/journal.pcbi.1000744",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2010,
+              4,
+              15
+            ]
+          ],
+          "date-time": "2010-04-15T00:00:00Z",
+          "timestamp": 1271289600000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "7fb9ed81898fab888b1bb556b36859a13adda88d6217155bce77dcf38dea8a2f"
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1004321",
+    "title": [
+      "Escher: A Web Application for Building, Sharing, and Embedding Data-Rich Visualizations of Biological Pathways"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          8,
+          27
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.1371/journal.pcbi.1004321",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2015,
+              8,
+              27
+            ]
+          ],
+          "date-time": "2015-08-27T00:00:00Z",
+          "timestamp": 1440633600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "3287bc5c83a13913bac353a4e089b4fd0eab96ad6981e0d58f26f6dd93f7f4bd"
+  },
+  {
+    "doi": "10.3389/fbioe.2024.1528224",
+    "title": [
+      "Closing the loop: establishing an autonomous test-learn cycle to optimize induction of bacterial systems using a robotic platform"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          22
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.3389/fbioe.2024.1528224",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              22
+            ]
+          ],
+          "date-time": "2025-01-22T00:00:00Z",
+          "timestamp": 1737504000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "b5f2850058b555a1ee92a4e460c03951adc3866feae282fa2389a4b4d5162599"
+  },
+  {
+    "doi": "10.3390/biom12050721",
+    "title": [
+      "Construction of Multiscale Genome-Scale Metabolic Models: Frameworks and Challenges"
+    ],
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          19
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.3390/biom12050721",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              5,
+              19
+            ]
+          ],
+          "date-time": "2022-05-19T00:00:00Z",
+          "timestamp": 1652918400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "9d30a9f58540df993aed21e3fde21df9751e2c9166a8f2134d48f3031bbd49e7"
+  },
+  {
+    "doi": "10.48550/arXiv.2408.06292",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.48550/arXiv.2502.18864",
+    "status": "unverified",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "doi": "10.64898/2026.04.14.718256",
+    "title": [
+      "PathwaySeeker: Evidence-Grounded AI Reasoning over Organism-Specific Metabolic Networks"
+    ],
+    "type": "posted-content",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          17
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.64898/2026.04.14.718256",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              17
+            ]
+          ],
+          "date-time": "2026-04-17T00:00:00Z",
+          "timestamp": 1776384000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "55548c16ab18727692f54ebf6d06819b6468052d5b28b078a5ce2bbf2870bc8a"
+  },
+  {
+    "doi": "10.64898/2026.05.11.723319",
+    "title": [
+      "MechAInistic: A Reviewer-Supervised Multi-Agent LLM System for Auditable Mechanistic Drug-Hypothesis Generation"
+    ],
+    "type": "posted-content",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          13
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.64898/2026.05.11.723319",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              13
+            ]
+          ],
+          "date-time": "2026-05-13T00:00:00Z",
+          "timestamp": 1778630400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "064ee8a85aaf6e01ad5bd8c2f62ab1185b8a57bba02c7ac82fc7b4b43d45ff3f"
+  },
+  {
+    "doi": "10.64898/2026.07.20.739662",
+    "title": [
+      "ChatGEM: An Agentic Architecture Enabling Interactive Simulation of Genome-Scale Metabolic Models"
+    ],
+    "type": "posted-content",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          21
+        ]
+      ]
+    },
+    "url": "https://doi.org/10.64898/2026.07.20.739662",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              21
+            ]
+          ],
+          "date-time": "2026-07-21T00:00:00Z",
+          "timestamp": 1784592000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "status": "metadata verified; passage support not inferred",
+    "sha256": "05a5a232cfe74fb867adaa7645f9d82f26fdab0b74b2755258b58e598b2b45c6"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "provider": "none",
+  "model": "deterministic templates, no LLM",
+  "prompts": "fixed task templates stored in records",
+  "cost": 0,
+  "retrieved_documents": [],
+  "records": [
+    {
+      "question": "growth",
+      "planner": "fixed typed task template",
+      "arguments": {
+        "tool": "read_result",
+        "source": "metabolic_baseline.json",
+        "field": "fba_growth_per_h"
+      },
+      "result": {
+        "value": 0.09469406484137285,
+        "source": "metabolic_baseline.json",
+        "field": "fba_growth_per_h",
+        "source_sha256": "bc44ad0aad9fadaf1322c063c269bce14034d388413f096e16bacb85f8683112",
+        "evidence": "model-supported prediction"
+      },
+      "status": "executed and numerically verified"
+    },
+    {
+      "question": "reaction count",
+      "planner": "fixed typed task template",
+      "arguments": {
+        "tool": "read_result",
+        "source": "metabolic_baseline.json",
+        "field": "reactions"
+      },
+      "result": {
+        "value": 3493,
+        "source": "metabolic_baseline.json",
+        "field": "reactions",
+        "source_sha256": "bc44ad0aad9fadaf1322c063c269bce14034d388413f096e16bacb85f8683112",
+        "evidence": "model-supported prediction"
+      },
+      "status": "executed and numerically verified"
+    },
+    {
+      "question": "eligible genotypes",
+      "planner": "fixed typed task template",
+      "arguments": {
+        "tool": "read_result",
+        "source": "data_audit.json",
+        "field": "genotypes"
+      },
+      "result": {
+        "value": 250,
+        "source": "data_audit.json",
+        "field": "genotypes",
+        "source_sha256": "ae2426c1f702aee8c088c65da49c98f7d6cf90df90abf139f1f614d09678e41f",
+        "evidence": "executed computational result"
+      },
+      "status": "executed and numerically verified"
+    }
+  ],
+  "numerical_tool_success": 3,
+  "attempted": 3,
+  "literature_claim_support": "not independently rated",
+  "biological_correctness": "not independently benchmarked",
+  "scope": "software smoke benchmark only; not an AI scientific reasoning performance claim"
+}

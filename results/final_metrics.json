@@ -1,0 +1,55 @@
+{
+  "units": "instrument fluorescence arbitrary units per hour (AU/h)",
+  "selected_before_scoring": "trees",
+  "results": {
+    "mean": {
+      "n": 38,
+      "mae": 49.844065860302926,
+      "rmse": 64.46610685616382,
+      "bias": 7.981336515201038,
+      "r2": -0.015566709222466724,
+      "spearman": null,
+      "coverage": 0.7894736842105263,
+      "mean_interval_width": 135.69101780538304,
+      "independent_genotypes": 38,
+      "studies": 1,
+      "mae_bootstrap_95_interval": [
+        38.68247589844176,
+        64.59753463005342
+      ]
+    },
+    "ridge": {
+      "n": 38,
+      "mae": 38.96113363836382,
+      "rmse": 58.305188984452286,
+      "bias": 1.6501874600350068,
+      "r2": 0.16926982976288552,
+      "spearman": 0.5108874056242477,
+      "coverage": 0.7631578947368421,
+      "mean_interval_width": 106.45817989592727,
+      "independent_genotypes": 38,
+      "studies": 1,
+      "mae_bootstrap_95_interval": [
+        27.229792480250545,
+        54.03861226780015
+      ]
+    },
+    "trees": {
+      "n": 38,
+      "mae": 43.276539930744725,
+      "rmse": 61.88327298607709,
+      "bias": -11.169295248992023,
+      "r2": 0.0641804380104134,
+      "spearman": 0.6211401412349072,
+      "coverage": 0.7631578947368421,
+      "mean_interval_width": 118.20322981366458,
+      "independent_genotypes": 38,
+      "studies": 1,
+      "mae_bootstrap_95_interval": [
+        30.592581266420915,
+        58.7044768576029
+      ]
+    }
+  },
+  "uncertainty": "genotype bootstrap within one study, no study-level generalization"
+}

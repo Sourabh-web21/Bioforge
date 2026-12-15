@@ -1,0 +1,649 @@
+[
+  {
+    "reaction": "r_0694",
+    "name": "L-tryptophan:oxygen 2,3-oxidoreductase (decyclizing)",
+    "equation": "s_1048 + s_1275 --> s_1195",
+    "compounds": [
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1195",
+        "name": "N-formyl-L-kynurenine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1275",
+        "name": "oxygen [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "YJR078W",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {},
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_1055",
+    "name": "tryptophan synthase (indoleglycerol phosphate)",
+    "equation": "s_0086 + s_1039 --> s_0764 + s_0803 + s_1048",
+    "compounds": [
+      {
+        "id": "s_0086",
+        "name": "1-C-(indol-3-yl)glycerol 3-phosphate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_0764",
+        "name": "glyceraldehyde 3-phosphate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0803",
+        "name": "H2O [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1039",
+        "name": "L-serine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "YGL026C",
+    "annotation": {},
+    "pfba_flux": 0.002689311441494969,
+    "mass_imbalance": {},
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_1056",
+    "name": "tryptophan transaminase",
+    "equation": "s_0180 + s_1048 --> s_0855 + s_0991",
+    "compounds": [
+      {
+        "id": "s_0180",
+        "name": "2-oxoglutarate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_0855",
+        "name": "indole-3-pyruvate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0991",
+        "name": "L-glutamate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "YGL202W",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {},
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_1057",
+    "name": "tryptophanyl-tRNA synthetase",
+    "equation": "s_0434 + s_1048 + s_1610 --> s_0423 + s_0633 + s_1527",
+    "compounds": [
+      {
+        "id": "s_0423",
+        "name": "AMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0434",
+        "name": "ATP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_0633",
+        "name": "diphosphate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1527",
+        "name": "Trp-tRNA(Trp) [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1610",
+        "name": "tRNA(Trp), cytoplasmic [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "YOL097C",
+    "annotation": {},
+    "pfba_flux": 0.002689311441494969,
+    "mass_imbalance": {
+      "not_assessable": "No elements found in metabolite s_1527"
+    },
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_1058",
+    "name": "tryptophanyl-tRNA synthetase",
+    "equation": "s_0437 + s_1050 + s_1611 --> s_0424 + s_0636 + s_1528",
+    "compounds": [
+      {
+        "id": "s_0424",
+        "name": "AMP [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0437",
+        "name": "ATP [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_0636",
+        "name": "diphosphate [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1050",
+        "name": "L-tryptophan [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1528",
+        "name": "Trp-tRNA(Trp) [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1611",
+        "name": "tRNA(Trp), mitchondrial [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "YDR268W",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {
+      "not_assessable": "No elements found in metabolite s_1528"
+    },
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_2118",
+    "name": "tryptophan transaminase",
+    "equation": "s_0951 + s_1048 --> s_0855 + s_1032",
+    "compounds": [
+      {
+        "id": "s_0855",
+        "name": "indole-3-pyruvate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0951",
+        "name": "keto-phenylpyruvate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1032",
+        "name": "L-phenylalanine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "YHR137W",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {},
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_1219",
+    "name": "L-tryptophan transport",
+    "equation": "s_0796 + s_1049 <=> s_0794 + s_1048",
+    "compounds": [
+      {
+        "id": "s_0794",
+        "name": "H+ [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0796",
+        "name": "H+ [extracellular]",
+        "compartment": "e",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_1049",
+        "name": "L-tryptophan [extracellular]",
+        "compartment": "e",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      -1000.0,
+      1000.0
+    ],
+    "gpr": "YBR068C or YBR069C or YDR046C or YKR039W or YOL020W",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {},
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_1912",
+    "name": "L-tryptophan exchange",
+    "equation": "s_1049 --> ",
+    "compounds": [
+      {
+        "id": "s_1049",
+        "name": "L-tryptophan [extracellular]",
+        "compartment": "e",
+        "coefficient": -1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {
+      "C": -11.0,
+      "H": -12.0,
+      "N": -2.0,
+      "O": -2.0
+    },
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_2082",
+    "name": "tryptophan transport",
+    "equation": "s_1048 --> s_1050",
+    "compounds": [
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1050",
+        "name": "L-tryptophan [mitochondrion]",
+        "compartment": "org9",
+        "coefficient": 1.0
+      }
+    ],
+    "bounds": [
+      0.0,
+      1000.0
+    ],
+    "gpr": "",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {},
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  },
+  {
+    "reaction": "r_2110",
+    "name": "yeast 5 biomass pseudoreaction",
+    "equation": "1.14 s_0002 + 0.051 s_0423 + 59.3 s_0434 + 0.05 s_0526 + 0.00359 s_0584 + 0.00243 s_0589 + 0.00243 s_0615 + 0.00359 s_0649 + 0.519 s_0773 + 0.051 s_0782 + 59.3 s_0803 + 0.357 s_0955 + 0.136 s_0965 + 0.172 s_0969 + 0.172 s_0973 + 0.0429 s_0981 + 0.268 s_0991 + 0.268 s_0999 + 0.325 s_1003 + 0.075 s_1006 + 0.172 s_1016 + 0.25 s_1021 + 0.239 s_1025 + 0.05 s_1029 + 0.114 s_1032 + 0.129 s_1035 + 0.254 s_1039 + 0.197 s_1045 + 0.028 s_1048 + 0.0965 s_1051 + 0.257 s_1056 + s_1096 + 0.821 s_1107 + 0.0009 s_1405 + 0.02 s_1467 + 0.0234 s_1520 + 0.067 s_1545 --> 59.3 s_0394 + s_0450 + 58.7 s_0794 + 59.3 s_1322",
+    "compounds": [
+      {
+        "id": "s_0002",
+        "name": "(1->3)-beta-D-glucan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.14
+      },
+      {
+        "id": "s_0394",
+        "name": "ADP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 59.3
+      },
+      {
+        "id": "s_0423",
+        "name": "AMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.051
+      },
+      {
+        "id": "s_0434",
+        "name": "ATP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -59.3
+      },
+      {
+        "id": "s_0450",
+        "name": "biomass [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 1.0
+      },
+      {
+        "id": "s_0526",
+        "name": "CMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.05
+      },
+      {
+        "id": "s_0584",
+        "name": "dAMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.00359
+      },
+      {
+        "id": "s_0589",
+        "name": "dCMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.00243
+      },
+      {
+        "id": "s_0615",
+        "name": "dGMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.00243
+      },
+      {
+        "id": "s_0649",
+        "name": "dTMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.00359
+      },
+      {
+        "id": "s_0773",
+        "name": "glycogen [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.519
+      },
+      {
+        "id": "s_0782",
+        "name": "GMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.051
+      },
+      {
+        "id": "s_0794",
+        "name": "H+ [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 58.7
+      },
+      {
+        "id": "s_0803",
+        "name": "H2O [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -59.3
+      },
+      {
+        "id": "s_0955",
+        "name": "L-alanine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.357
+      },
+      {
+        "id": "s_0965",
+        "name": "L-arginine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.136
+      },
+      {
+        "id": "s_0969",
+        "name": "L-asparagine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.172
+      },
+      {
+        "id": "s_0973",
+        "name": "L-aspartate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.172
+      },
+      {
+        "id": "s_0981",
+        "name": "L-cysteine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.0429
+      },
+      {
+        "id": "s_0991",
+        "name": "L-glutamate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.268
+      },
+      {
+        "id": "s_0999",
+        "name": "L-glutamine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.268
+      },
+      {
+        "id": "s_1003",
+        "name": "L-glycine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.325
+      },
+      {
+        "id": "s_1006",
+        "name": "L-histidine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.075
+      },
+      {
+        "id": "s_1016",
+        "name": "L-isoleucine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.172
+      },
+      {
+        "id": "s_1021",
+        "name": "L-leucine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.25
+      },
+      {
+        "id": "s_1025",
+        "name": "L-lysine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.239
+      },
+      {
+        "id": "s_1029",
+        "name": "L-methionine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.05
+      },
+      {
+        "id": "s_1032",
+        "name": "L-phenylalanine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.114
+      },
+      {
+        "id": "s_1035",
+        "name": "L-proline [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.129
+      },
+      {
+        "id": "s_1039",
+        "name": "L-serine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.254
+      },
+      {
+        "id": "s_1045",
+        "name": "L-threonine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.197
+      },
+      {
+        "id": "s_1048",
+        "name": "L-tryptophan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.028
+      },
+      {
+        "id": "s_1051",
+        "name": "L-tyrosine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.0965
+      },
+      {
+        "id": "s_1056",
+        "name": "L-valine [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.257
+      },
+      {
+        "id": "s_1096",
+        "name": "lipid [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -1.0
+      },
+      {
+        "id": "s_1107",
+        "name": "mannan [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.821
+      },
+      {
+        "id": "s_1322",
+        "name": "phosphate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": 59.3
+      },
+      {
+        "id": "s_1405",
+        "name": "riboflavin [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.0009
+      },
+      {
+        "id": "s_1467",
+        "name": "sulphate [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.02
+      },
+      {
+        "id": "s_1520",
+        "name": "trehalose [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.0234
+      },
+      {
+        "id": "s_1545",
+        "name": "UMP [cytoplasm]",
+        "compartment": "c",
+        "coefficient": -0.067
+      }
+    ],
+    "bounds": [
+      0.0,
+      0.0
+    ],
+    "gpr": "",
+    "annotation": {},
+    "pfba_flux": 0.0,
+    "mass_imbalance": {
+      "not_assessable": "No elements found in metabolite s_0002"
+    },
+    "source_model_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+    "evidence": "model-supported prediction; enzyme annotations are model assertions",
+    "thermodynamics": "not assessed; concentration and standard-energy evidence absent"
+  }
+]

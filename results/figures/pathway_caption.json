@@ -1,0 +1,4 @@
+{
+  "figure": "pathway",
+  "caption": "Three selected model reactions in one generic supplied yeast network; zero biological validation samples. Arrows show a synthesis/transport/export neighborhood, not a discovered or validated full pathway. pFBA values come from saved pathway.json at optimal growth in the supplied medium. Cofactors and alternate compartments are omitted from this visual; full stoichiometry, reversibility and GPRs remain in pathway.json. Thermodynamics, enzyme activity and physical production are unassessed. No statistical error bars."
+}

@@ -1,0 +1,22 @@
+{
+  "source_sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+  "rule": "parse exact terminal bracket from metNames; no guessed missing compartments",
+  "mapping": {
+    "Golgi": "org0",
+    "Golgi membrane": "org1",
+    "cell envelope": "org2",
+    "cytoplasm": "c",
+    "endoplasmic reticulum": "org4",
+    "endoplasmic reticulum membrane": "org5",
+    "extracellular": "e",
+    "lipid particle": "org7",
+    "mitochondrial membrane": "org8",
+    "mitochondrion": "org9",
+    "nucleus": "org10",
+    "peroxisome": "org11",
+    "vacuolar membrane": "org12",
+    "vacuole": "org13"
+  },
+  "metabolites": 2220,
+  "uppercase_boolean_rules_normalized": 601
+}

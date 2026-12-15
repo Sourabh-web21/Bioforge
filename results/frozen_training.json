@@ -1,0 +1,32 @@
+{
+  "winner": "trees",
+  "code_hash": "0967ecc39251a51de7d3a7ade5d0bb224900753c8fa52e750a1d2b1c4d5c88ff",
+  "config_hash": "7d21eff6bc524fe83c1b9afe329fdca0bf7142f82a17524fd1b01c3ee9703156",
+  "split_hash": "9306ab41e563034c80ec8a5544bf1950e885ec6b90b6c6648182cf9cab8881df",
+  "derived_manifest_hash": "3ffab3dfe8ecb3c6bbed1990ecac9ddca670e79607c3a8cbfa5d9ca11f47513e",
+  "calibration_hash": "0ca5c60153e23cde0d191de6c9dab9bd1f923b6fb86b60cb8308e9e658092f38",
+  "data_hashes": {
+    "calibration_labels.csv": "b067859dae2403fc711895e534ddb9f388037392d1742b72451e6304816a98a5",
+    "development_labels.csv": "0f15b370777c76a362605562d45c823c2127813974efbb836b0d595da6a1523c"
+  },
+  "checkpoint_hashes": {
+    "mean.joblib": "9c3b888873d72792cd867957c60ac462b3bcc77e7b80ecefb6abd2b964f38436",
+    "ridge.joblib": "a9b7ed819f524ac071e4bbcf8ec6c5a7426a426aebf8b793b92b58b35a7d892b",
+    "trees.joblib": "d4a77c417fdf5d9d393715f8a79f6e0689507466846a86d8bea7c1ea5656e90b"
+  },
+  "environment": {
+    "cobra": "0.32.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 16
+  },
+  "python": "3.14.7",
+  "created_utc": "2026-12-15T15:48:44.573731+00:00"
+}

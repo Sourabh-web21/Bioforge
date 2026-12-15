@@ -1,0 +1,34 @@
+{
+  "results": {
+    "predicted_mean": {
+      "mean_best_observed": 303.9352463768117,
+      "sd_across_seeds": 10.944701968423985,
+      "mean_restricted_pool_regret": 5.176057971014416,
+      "runs": 10
+    },
+    "random": {
+      "mean_best_observed": 282.4948985507246,
+      "sd_across_seeds": 19.71053825893415,
+      "mean_restricted_pool_regret": 26.616405797101493,
+      "runs": 10
+    },
+    "uncertainty_ucb": {
+      "mean_best_observed": 300.31153623188413,
+      "sd_across_seeds": 20.084857852457933,
+      "mean_restricted_pool_regret": 8.799768115941959,
+      "runs": 10
+    }
+  },
+  "units": "instrument fluorescence arbitrary units per hour (AU/h)",
+  "pool_genotypes": 175,
+  "studies": 1,
+  "scope": "retrospective development-pool reporter optimization; not mechanistic/pathway/experiment disagreement hypothesis",
+  "bias": "published successfully assembled designs only; no labels for unmeasured designs",
+  "uncertainty": "tree spread is heuristic disagreement, not calibrated biological uncertainty; seeds share a pool and are not independent biology",
+  "budget": {
+    "seeds": 10,
+    "initial": 10,
+    "queries": 20,
+    "ucb_weight": 1.0
+  }
+}

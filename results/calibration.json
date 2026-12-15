@@ -1,0 +1,9 @@
+{
+  "nominal_coverage": 0.8,
+  "radii": {
+    "mean": 67.8455089026915,
+    "ridge": 53.229089947963644,
+    "trees": 59.10161490683228
+  },
+  "method": "split conformal, genotype-level, absolute residual finite-sample order statistic; exchangeability assumption"
+}

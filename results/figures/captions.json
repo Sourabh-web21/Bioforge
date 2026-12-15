@@ -1,0 +1,38 @@
+[
+  {
+    "figure": "split",
+    "caption": "Measured reporter dataset: 576 candidate strains, 315 excluded, 261 eligible strains, 250 distinct genotype groups in one study; counts have no error bars. Replicates remain together; shared batches limit generalization. Source: data_audit.json and split_manifest.json."
+  },
+  {
+    "figure": "observed_predicted",
+    "caption": "Final-test 38 genotype means, one study. Identity line; no error bars. Whole-well 6\u201312 h fluorescence slope, not tryptophan titer or normalized GFP synthesis. Selected on development MAE before scoring. Source: final_scored_predictions.csv."
+  },
+  {
+    "figure": "residuals",
+    "caption": "38 final-test genotype groups from one study; no error bars. Growth and batch effects may contribute to residuals. Source: final_scored_predictions.csv."
+  },
+  {
+    "figure": "baseline_errors",
+    "caption": "Three frozen baselines on 38 final-test genotype groups, one study. Bars: genotype-weighted MAE. Error bars: 95% percentile bootstrap over genotypes (1000 draws), conditional on this study. Mean model ablates all genotype features; ridge is additive; trees allow interactions. Final outcomes did not select the model. Source: final_metrics.json."
+  },
+  {
+    "figure": "intervals",
+    "caption": "Nominal 80% split-conformal intervals calibrated on 37 separate genotype groups; evaluated on 38 final-test groups, one study. No coverage guarantee under batch/nonexchangeability shifts. No error bars. Source: calibration.json, final_metrics.json."
+  },
+  {
+    "figure": "learning_curve",
+    "caption": "Training subsets and fixed 35-genotype development holdout; one study, no final-test access. Hyperparameters retuned on each training subset. No error bars; ordering and one-fold estimate can be unstable. Source: learning_curve.csv."
+  },
+  {
+    "figure": "envelope",
+    "caption": "11 simulated growth constraints in one supplied yeast network and medium; zero independent biological samples. Solver optima, no statistical error bars. Does not predict fermentation titer. Source: production_envelope.csv, medium.json."
+  },
+  {
+    "figure": "sensitivity",
+    "caption": "12 computational scenarios, zero biological samples. Glucose and oxygen uptake caps vary; other supplied bounds fixed. Infeasible solves appear as missing values. No error bars. Source: sensitivity.csv."
+  },
+  {
+    "figure": "replay",
+    "caption": "10 matched-seed replays per strategy in 175 measured development genotypes, one study. Equal initial designs and query budgets. Shading: \u00b11 seed standard deviation, not biological confidence. Tree disagreement is heuristic; does not test three-source disagreement. Source: replay.csv."
+  }
+]

@@ -1,0 +1,10 @@
+[project]
+name = "bioforge-research"
+version = "0.1.0"
+description = "Auditable computational biology baselines"
+requires-python = ">=3.11"
+dependencies = ["cobra", "memote", "scikit-learn", "pandas", "numpy", "scipy", "matplotlib", "openpyxl", "joblib", "pydantic", "pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Solver status is:UserWarning"]

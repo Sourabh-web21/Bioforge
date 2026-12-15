@@ -1,0 +1,74 @@
+[
+  {
+    "file": "supplements/41467_2020_17910_MOESM1_ESM.pdf",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM1_ESM.pdf",
+    "retrieved_utc": "2026-12-15T15:42:07.825599+00:00",
+    "status": "downloaded",
+    "bytes": 1061327,
+    "sha256": "a855beb9a60fea47c3b29f61b855a9a9920a104669ef22d714584b1271c2bd6d"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM2_ESM.pdf",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM2_ESM.pdf",
+    "retrieved_utc": "2026-12-15T15:42:07.826164+00:00",
+    "status": "downloaded",
+    "bytes": 313630,
+    "sha256": "7c2e836c869ebf53af60ef45e13966b142370663f32ebddbad6a2f967af868a4"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM3_ESM.pdf",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM3_ESM.pdf",
+    "retrieved_utc": "2026-12-15T15:42:07.826745+00:00",
+    "status": "downloaded",
+    "bytes": 1362036,
+    "sha256": "b61b4c729c37acc4bb83a7bba2d7b95a24fc2bf614313dfdb79fb0542e074a69"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM4_ESM.pdf",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM4_ESM.pdf",
+    "retrieved_utc": "2026-12-15T15:42:07.827517+00:00",
+    "status": "downloaded",
+    "bytes": 187272,
+    "sha256": "406b8c9f5bc3c23d29574989eaf497ac753de060025f1999f4a265aaceb18974"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM5_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM5_ESM.xlsx",
+    "retrieved_utc": "2026-12-15T15:42:10.755596+00:00",
+    "status": "downloaded",
+    "bytes": 13452,
+    "sha256": "79d189dd705edf6aad8a6911435525766ff9ee818da5cee0a6457eb0380b853f"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM6_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM6_ESM.xlsx",
+    "retrieved_utc": "2026-12-15T15:42:12.894340+00:00",
+    "status": "downloaded",
+    "bytes": 10316,
+    "sha256": "f6a67ca425141b2ae57db31845e042e47c1f4d6626ebe1715d576330f47d6a6a"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM7_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM7_ESM.xlsx",
+    "retrieved_utc": "2026-12-15T15:42:12.906976+00:00",
+    "status": "downloaded",
+    "bytes": 50018,
+    "sha256": "acce785c2569f70da6fa8c392bc7df62948b68af31279e4a2804e4300bbe58f4"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM8_ESM.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM8_ESM.xlsx",
+    "retrieved_utc": "2026-12-15T15:42:13.568181+00:00",
+    "status": "downloaded",
+    "bytes": 13047,
+    "sha256": "0adc0e3f681c31c25699879a2f03d6ec7304dc2753be1b84e01e4fb800339088"
+  },
+  {
+    "file": "supplements/41467_2020_17910_MOESM9_ESM.zip",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-17910-1/MediaObjects/41467_2020_17910_MOESM9_ESM.zip",
+    "retrieved_utc": "2026-12-15T15:42:13.880229+00:00",
+    "status": "downloaded",
+    "bytes": 993992,
+    "sha256": "2f62831af4692d8927d6eb2094508c69fa3fe079b52cbb26810b525401f198d7"
+  }
+]

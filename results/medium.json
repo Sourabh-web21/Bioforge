@@ -1,0 +1,832 @@
+{
+  "exchanges": {
+    "r_1542": {
+      "name": "(1->3)-beta-D-glucan exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1545": {
+      "name": "(R)-carnitine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1546": {
+      "name": "(R)-lactate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1547": {
+      "name": "(R)-mevalonate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1548": {
+      "name": "(R)-pantothenate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1549": {
+      "name": "(R,R)-2,3-butanediol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1550": {
+      "name": "(S)-3-methyl-2-oxopentanoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1551": {
+      "name": "(S)-lactate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1552": {
+      "name": "(S)-malate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1553": {
+      "name": "1-(sn-glycero-3-phospho)-1D-myo-inositol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1554": {
+      "name": "1-acylglycerophosphocholine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1563": {
+      "name": "2'-deoxyadenosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1564": {
+      "name": "2'-deoxyguanosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1565": {
+      "name": "2'-deoxyinosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1566": {
+      "name": "2'-deoxyuridine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1572": {
+      "name": "2-isopropylmalate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1577": {
+      "name": "2-methylbutanal exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1580": {
+      "name": "2-methylbutanol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1581": {
+      "name": "2-methylbutyl acetate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1586": {
+      "name": "2-oxoglutarate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1589": {
+      "name": "2-phenylethanol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1598": {
+      "name": "3-methylbutanal exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1604": {
+      "name": "4-aminobenzoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1621": {
+      "name": "5-aminolevulinate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1625": {
+      "name": "5-formyltetrahydrofolic acid exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1627": {
+      "name": "7,8-diaminononanoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1629": {
+      "name": "8-amino-7-oxononanoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1630": {
+      "name": "9H-xanthine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1631": {
+      "name": "acetaldehyde exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1634": {
+      "name": "acetate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1639": {
+      "name": "adenine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1641": {
+      "name": "adenosine 3',5'-bismonophosphate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1643": {
+      "name": "adenosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1648": {
+      "name": "allantoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1649": {
+      "name": "allantoin exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1650": {
+      "name": "alpha,alpha-trehalose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1651": {
+      "name": "alpha-D-glucosamine 6-phosphate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1654": {
+      "name": "ammonium exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_1663": {
+      "name": "bicarbonate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1671": {
+      "name": "biotin exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1672": {
+      "name": "carbon dioxide exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1683": {
+      "name": "choline exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1687": {
+      "name": "citrate(3-) exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1702": {
+      "name": "cytidine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1705": {
+      "name": "cytosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1706": {
+      "name": "D-arabinose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1709": {
+      "name": "D-fructose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1710": {
+      "name": "D-galactose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1711": {
+      "name": "D-galacturonate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1712": {
+      "name": "D-glucitol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1714": {
+      "name": "D-glucose exchange",
+      "lower": -1.0,
+      "upper": 1000.0
+    },
+    "r_1715": {
+      "name": "D-mannose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1716": {
+      "name": "D-ribose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1718": {
+      "name": "D-xylose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1727": {
+      "name": "decanoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1730": {
+      "name": "deoxycytidine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1749": {
+      "name": "dTTP exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1753": {
+      "name": "episterol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1757": {
+      "name": "ergosterol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1761": {
+      "name": "ethanol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1764": {
+      "name": "ethanolamine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1765": {
+      "name": "ethyl acetate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1788": {
+      "name": "fecosterol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1791": {
+      "name": "FMN exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1792": {
+      "name": "folic acid exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1793": {
+      "name": "formate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1798": {
+      "name": "fumarate(2-) exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1800": {
+      "name": "gamma-aminobutyrate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1806": {
+      "name": "glutathione disulfide exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1807": {
+      "name": "glutathione exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1808": {
+      "name": "glycerol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1810": {
+      "name": "glycine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1814": {
+      "name": "glycolaldehyde exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1815": {
+      "name": "glyoxylate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1818": {
+      "name": "guanine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1820": {
+      "name": "guanosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1832": {
+      "name": "H+ exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_1834": {
+      "name": "hexadecanal exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1841": {
+      "name": "hypoxanthine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1843": {
+      "name": "indol-3-ylacetaldehyde exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1847": {
+      "name": "inosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1861": {
+      "name": "iron(2+) exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_1862": {
+      "name": "isoamyl acetate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1865": {
+      "name": "isoamylol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1866": {
+      "name": "isobutanol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1867": {
+      "name": "isobutyl acetate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1870": {
+      "name": "isobutyraldehyde exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1873": {
+      "name": "L-alanine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1875": {
+      "name": "L-arabinitol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1878": {
+      "name": "L-arabinose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1879": {
+      "name": "L-arginine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1880": {
+      "name": "L-asparagine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1881": {
+      "name": "L-aspartate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1883": {
+      "name": "L-cysteine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1886": {
+      "name": "L-glucitol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1889": {
+      "name": "L-glutamate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1891": {
+      "name": "L-glutamine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1893": {
+      "name": "L-histidine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1896": {
+      "name": "L-homoserine transport",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1897": {
+      "name": "L-isoleucine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1899": {
+      "name": "L-leucine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1900": {
+      "name": "L-lysine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1902": {
+      "name": "L-methionine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1903": {
+      "name": "L-phenylalanine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1904": {
+      "name": "L-proline exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1906": {
+      "name": "L-serine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1909": {
+      "name": "L-sorbose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1911": {
+      "name": "L-threonine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1912": {
+      "name": "L-tryptophan exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1913": {
+      "name": "L-tyrosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1914": {
+      "name": "L-valine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1915": {
+      "name": "lanosterol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1916": {
+      "name": "laurate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1931": {
+      "name": "maltose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1947": {
+      "name": "myo-inositol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1952": {
+      "name": "N,N'-diformyldityrosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1967": {
+      "name": "nicotinate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1968": {
+      "name": "NMN exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1984": {
+      "name": "octanoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1987": {
+      "name": "ornithine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1989": {
+      "name": "oxaloacetate(2-) exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1992": {
+      "name": "oxygen exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_1993": {
+      "name": "palmitate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1994": {
+      "name": "palmitoleate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_1999": {
+      "name": "pectin exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2000": {
+      "name": "phenethyl acetate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2001": {
+      "name": "phenylacetaldehyde exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2005": {
+      "name": "phosphate exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_2020": {
+      "name": "potassium exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_2024": {
+      "name": "putrescine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2028": {
+      "name": "pyridoxine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2033": {
+      "name": "pyruvate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2038": {
+      "name": "riboflavin exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2043": {
+      "name": "S-adenosyl-L-methionine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2044": {
+      "name": "S-methyl-L-methionine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2046": {
+      "name": "sn-glycero-3-phosphocholine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2049": {
+      "name": "sodium exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_2051": {
+      "name": "spermidine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2052": {
+      "name": "spermine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2055": {
+      "name": "stearate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2056": {
+      "name": "succinate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2058": {
+      "name": "sucrose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2060": {
+      "name": "sulphate exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_2061": {
+      "name": "sulphite exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2062": {
+      "name": "taurine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2066": {
+      "name": "thiamine(1+) diphosphate(1-) exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2067": {
+      "name": "thiamine(1+) exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2068": {
+      "name": "thiamine(1+) monophosphate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2073": {
+      "name": "thymidine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2083": {
+      "name": "tryptophol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2090": {
+      "name": "uracil exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2091": {
+      "name": "urea exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2092": {
+      "name": "uridine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2100": {
+      "name": "water exchange",
+      "lower": -1000.0,
+      "upper": 1000.0
+    },
+    "r_2102": {
+      "name": "xanthosine exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2104": {
+      "name": "xylitol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2106": {
+      "name": "zymosterol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2134": {
+      "name": "14-demethyllanosterol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2137": {
+      "name": "ergosta-5,7,22,24(28)-tetraen-3beta-ol exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2187": {
+      "name": "butyrate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2188": {
+      "name": "hexanoate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2189": {
+      "name": "oleate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_2193": {
+      "name": "myristate exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_4043": {
+      "name": "raffinose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    },
+    "r_4044": {
+      "name": "melibiose exchange",
+      "lower": 0.0,
+      "upper": 1000.0
+    }
+  },
+  "growth_objective": "1.0*r_2111 - 1.0*r_2111_reverse_58b69",
+  "note": "model-supplied medium; computational scenario, not matched experimental deep-well medium",
+  "units": "exchange mmol/gDW/h; growth 1/h"
+}

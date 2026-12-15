@@ -1,0 +1,332 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Combining mechanistic and machine learning models for predictive 
+engineering and optimization of tryptophan metabolism  
+Zhang et al. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+Supplementary Figure 1. Dendrogram of the sequence diversity of 30 selected native 
+yeast promoters. Sequence pTEF1c1a with a single nucleotide change from pTEF1 has been 
+added as a reference. The dendrogram was constructed using the neighbor-joining method1,2.   
+
+
+ 
+ 
+      
+ 
+Supplementary Figure 2. Genotyping strategy. Schematic outline of the genotyping strategy 
+to assess correct in vivo junction-junction assemblies of 11 parts, and the integration at 
+EasyClone site XII-53. Marked in red are chromosomal regions of EasyClone site XII-5, whereas 
+green marks the promoters, and yellow the coding sequences and terminators. Marked in blue 
+is the selectable HIS3 expression cassette, while genotyping PCRs are marked in light red. 
+Primers used for sequencing of the 5 PCR reactions are marked seq1-seq5. Related to Figure 
+1. Source data are provided as a Source Data file. 
+ 
+ 
+
+
+      
+Supplementary Figure 3. Biosensor development and characterization. Overnight cultures 
+of the strain containing sensor and reporter was used to inoculate fresh media supplemented 
+with various concentrations of tryptophan and grown for 6 hours (early-mid exponential phase). 
+Optical density (measured as absorbance at 600 nm)(OD600) was used to normalize green 
+fluorescent protein (GFP) levels (excitation/emission at 485/515 nm). (A) E. coli trpR was 
+directly expressed in a yeast strain harboring the yeast-enhanced GFP (yEGFP) reporter under 
+the control of TEF1 promoter containing trpO sequence inserted downstream of the TATA-like 
+element. (B) The trpR gene was fused to the C-terminus of the activator domain of GAL4 
+(GAL4ad) with a GSGSGS linker, turning this transcriptional repressor into an activator (trpAD). 
+Accordingly, the trpO sequence was placed upstream of a truncated TEF1 promoter (lacking 
+region with multiple Rap1-binding sites). In (A-B) data are presented as mean values +/- SD for 
+n = 3 biological replicates.  Related to Figure 3. Source data are provided as a Source Data file. 
+ 
+
+
+ 
+Supplementary Figure 4. Parameter estimation from time series data. Left panel - 
+Representative growth curve of S. cerevisiae in microtiter plates (left panel). S. cerevisiae was 
+grown in yeast synthetic drop-out media in 96-well microtiter plates, and cell density measured 
+at optical density 600 nm (OD600) over 20 hrs. Middle panel -Representative tryptophan 
+biosensor output measured as fluorescence (GFP) in S. cerevisiae cells (n = 1). S. cerevisiae 
+was grown in yeast synthetic drop-out media in 96-well microtiter plates, and green fluorescent 
+protein (GFP) levels measured at 485 nm (OD485) over 20 hrs. Right panel - Tryptophan 
+biosensor output normalized by absorbance at 600 nm (OD600) over 20 hrs. For all panels the 
+red line shows model fitting using a univariate spline. All plots represent a single replicate 
+measurement (n = 1). The green, yellow and blue markers indicate OD600 = 0.075, OD600 = 0.15, 
+and maximum rate of OD600 increase, respectively. Related to Figure 3E-F.  
+ 
+When calculating GFP synthesis rates (increase in GFP/time) we normalized our measurements 
+with the number of cells (GFP/OD600/time), because it is not possible to inoculate the medium 
+with exactly the same number of cells. In order to calculate normalized rates (GFP/OD600) we 
+measured both OD600 and GFP over time for all >500 strains. We only calculated rates in the 
+period when GFP/OD600 was fairly constant and high (Figure 3E). Here, we observed that this 
+was the case in the early part of the exponential phase, i.e. not in the entire exponential growth 
+phase. From this, we observed that the increase in GFP/time declined before OD600/time. This is 
+considered to be due GFP maturation being more sensitive to oxygen than to cell growth. 
+Picking the correct period for calculating rates was necessary to make sure that we got the 
+actual strain characteristics, and not biases due to the specific laboratory setup (e.g. that the 
+cells begin to shade one another at high OD600 and thereby limit detection of GFP, or due to 
+feedback degradation of GFP). By ensuring this we achieved high reproducibility, and thus a 
+higher signal to noise ratio (Figure 3F).  
+
+
+ 
+Supplementary Figure 5. Data filtering and outlier removal. (A) Schematic illustration of the 
+various filtering steps applied for data quality control. The six steps used for filtering are 
+indicated by number to the left and listed to the right are the numbers of unique genotypes as 
+inferred from sequencing, the number of strains, and the number of experimental units (Exp. 
+units, n = 3). (B) The distribution of absolute differences between replicate measurements (n = 
+3) of strain GFP synthesis rate. (C) Same as in (B), but with y-axis expanded by a factor 10. For 
+(B-C) the dashed red lines delimit the 1% most extreme differences between replicates which 
+were removed in the ART modelling approach. (D) GFP synthesis rate compared to strain 
+genotype (n = 3). The data is ordered according to decreasing mean GFP synthesis rate. Data 
+points included in the TeselaGen EVOLVE modeling approach are shown in green, whereas 
+data points in red or black were excluded. Red markers indicate outliers whereas black markers 
+indicate strains for which only one replicate is left after outlier removal. Related to Figures 3 and 
+4. Source data underying Supplementary Figure 5B and 5C are provided as a Source Data file. 
+
+
+ 
+ 
+ 
+Supplementary Figure 6. Construction of an easy-curable plasmid using counter 
+selection. Two dosage sensitive genes (ACT1 & CDC14) were expressed under the control of 
+the galactose-inducible GAL1 promoter and cloned into USER vector pRS413-mKate2 
+(pCfB2866) 4. To test the efficiency of counter selection, yeast strain with a plasmid containing 
+one of the counter selection cassettes (pRS413-HIS3 PGAL1-ACT1-TIDP1 or PGAL1-CDC14-TADH1) 
+was grown in both non-induction (synthetic complete + glucose) and induction (synthetic 
+complete + galactose) media for 18 hrs. A diluted aliquot of culture was spread onto both YPD 
+(without selection for the HIS3 selectable marker) and SC-HIS (with selection for the HIS3 
+selectable marker) drop out agar plates. Only cultures without growth on SC-HIS selective 
+media were used for further studies. O/N = over-night.      
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+Strain Extracellular 
+trp titer (mg/L) 
+Final OD600 Biomass conc. 
+(gDCW/L) 
+Specific trp productivity 
+(µmol/gDCW/day) 
+selection dgfp/dt 
+SP507 2.02±0.05 21.2 2.75 3.59 library_mid 144.80 
+SP231 1.15±0.25 21.4 2.78 2.02 library_mid 147.82 
+SP271 1.83±0.19 19.3 2.51 3.57 library_high 255.65 
+SP588 2.35±0.06 22.2 2.89 3.99 tes_high 255.34 
+SP616 2.56±0.20 21.4 2.79 4.51 jbei_high 280.88 
+SP606 3.19±0.09 23.6 3.07 5.09 jbei_high 298.80 
+Supplementary Figure 7. Validation of tryptophan titers and productivities of selected 
+strain designs. (A) Concentration of extracellular tryptophan measured by HPLC (mean +/- 
+standard error; n=4 technical replicates) in wells of fixed size (i.e. titer) for 6 selected strains 
+cultured for 24 hours in SD medium without histidine and tryptophan. The strains are: design 
+with native promoters (SP507; green), library strains with middle or high GFP synthesis rate 
+(SP231 and SP271; grey), EVOLVE explorative mode recommendation with high GFP 
+synthesis rate (SP588; red) and ART exploitative mode recommendation with high GFP 
+synthesis rates (SP616 and SP606; blue). Error bars indicate standard deviations of three 
+biological replicates. (B) Correlation between measured mean specific GFP synthesis rate and 
+the average specific tryptophan productivity (i.e., amount of tryptophan secreted per unit of 
+biomass within 24 hours). (C) Values used for panels A-B. Biomass concentrations      were 
+converted from OD600 values using a correlation factor of 1 unit of OD600 = 0.13 gDCW/L 
+(measured using the wild type yeast strain). dGFP = delta green fluorescent protein. dt = delta 
+time. MFI = Mean fluorescence intensity. gDCW = gram dry cell weight. OD600 = Optical 
+density (600 nm).  Source data underlying Supplementary Figure 7A are provided as a Source 
+Data file. 
+C 
+
+ 
+ 
+Supplementary Figure 8. Venn diagram of overlapping strain design recommendations. 
+Overlap between the 30 recommendations given by the four different recommendation 
+approaches: ART exploitative mode, ART explorative mode, EVOLVE exploitative mode, and 
+EVOLVE explorative mode. Numbers shown represent numbers of overlapping designs. The 
+designs recommended by the four approaches are listed in Supplementary Tables 3-6. 
+ 
+ 
+  
+
+
+Supplementary Table 1. The 30 selected native yeast promoters, and their position in the 
+combinatorial cluster.  
+Number Name Systematic name Position in cluster 
+01 pPCK1 YKR097W 01 
+02 pTPI1 YDR050C 01 
+03 pICL1 YER065C 01 
+04 pRNR2 YJL026W 01 
+05 pACT1 YFL039C 01 
+06 pTDH3 YGR192C 01 
+07 pTAL1 YLR354C 02 
+08 pENO2 YHR174W 02 
+09 pACS1 YAL054C 02 
+10 pREV1 YOR346W 02 
+11 pCHO1 YER026C 02 
+12 pCYC1 YJR048W 02 
+13 pTKL1 YPR074C 03 
+14 pPGK1 YCR012W 03 
+15 pMLS1 YNL117W 03 
+16 pBUD6 YLR319C 03 
+17 pURE2 YNL229C 03 
+18 pCCW12 YLR110C 03 
+19 pCDC19 YAL038W 04 
+20 pURA1 YKL216W 04 
+21 pCRC1 YOR100C 04 
+22 pCDC14 YFR028C 04 
+23 pTEF2 YBR118W 04 
+24 pFBA1 YKL060C 04 
+25 pPFK1 YGR240C 05 
+26 pTDH2 YJR009C 05 
+27 pIDP2 YLR174W 05 
+28 pTPK2 YPL203W 05 
+29 pRPL15B YMR121C 05 
+30 pTEF1 YPR080W 05 
+Note: Related to Figure 1. 
+ 
+  
+
+Supplementary Table 2. Promoter combinations of library control strains.  
+Design Position 1 Position 2 Position 3 Position 4 Position 5 
+1 1 7 13 19 25 
+2 6 12 18 23 28 
+3 4 11 17 24 30 
+4 2 8 14 23 28 
+5 3 9 15 20 26 
+Note: The numbers in each row refer to promoter numbers as shown in Supplementary Table 3. 
+Design no. 1 contains the promoters that are native to the genes at the five positions. Related to 
+Figure 1 and 3.  
+
+Supplementary Table 3. Top-30 promoter combinations as recommended by ART in 
+exploitative mode.  
+ 
+Note: Size of color bars indicate promoter expression strength (see Figure 1), and column 
+“dgfp/dt” shows measured mean specific rate of GFP synthesis. Related to Figure 1 and 4. 
+ 
+ 
+  
+
+
+Supplementary Table 4. Top-30 promoter combinations as recommended by TeselaGen 
+EVOLVE in explorative mode.   
+ 
+Note: Size of color bars indicate promoter expression strength (see Figure 1), and column 
+“dgfp/dt” shows measured mean specific rate of GFP synthesis. Related to Figure 1 and 4. 
+ 
+  
+
+
+Supplementary Table 5. Top-30 promoter combinations as recommended by JBEI ART in 
+explorative mode.  
+ 
+Note: Size of color bars indicate promoter expression strength (see Figure 1), and column 
+“Predicted” shows predicted mean specific rate of GFP synthesis.    
+
+
+Supplementary Table 6. Top-30 promoter combinations as recommended by TeselaGen 
+EVOLVE in exploitative mode.  
+  
+Note: Size of color bars indicate promoter expression strength (see Figure 1), and column 
+“Predicted” shows predicted mean specific rate of GFP synthesis.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+Supplementary Table 7. Plasmids constructed and used in study. 
+Name Description Reference 
+Tryptophan biosensor development 
+pCfB4107 CEN6/ARS4 pRS413U-HIS3, PTEF2_trpO-yEGFP-TADH1 This study 
+pCfB4108 CEN6/ARS4 pRS416U-HIS3, PREV1-trpR-TADH1 This study 
+pCfB4743 CEN6/ARS4 pRS416U-URA3, PREV1-GAL4ad_trpR-TADH1 This study 
+pCfB4747 CEN6/ARS4 pRS416U-URA3, PREV1-GAL4ad-TADH1 This study 
+pCfB4750 CEN6/ARS4 pRS413U-HIS3, PTEF2-mKate2-TIDP1, PtrunTEF1_trpO-yEGFP-TADH1 This study 
+pCfB5397 CEN6/ARS4, pRS413U-HIS3, PGAL1core_3xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1 This study 
+pCfB5399 CEN6/ARS4, pRS413U-HIS3, PGAL1core_6xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1 This study 
+Platform and library strain construction 
+pCfB176 CEN6/ARS4, pRS414-TRP1, PTEF1-SpCas9-TCYC1 DiCarlo et al. 5 
+pCfB4672 CEN6/ARS4, pRS413U-HIS3, PTEF2-mKate2-TIDP1, PGAL1-ACT1-TADH1 This study 
+pCfB4673 CEN6/ARS4, pRS413U-HIS3, PTEF2-mKate2-TIDP1, PGAL1-CDC14-TADH1 This study 
+pCfB9303 CEN6/ARS4, pRS415U-LEU2, PGAL1-ACT1-TIDP1 This study 
+pCfB9307 CEN6/ARS4, pRS415U-LEU2, PGAL1-ACT1-TIDP1, TKL1-TAL1-PFK1-CDC19 (native expression 
+cassettes) 
+This study 
+pCfB6842 2 µ, pESC-LEU2, PSNR52-ARO4_gRNA-TSUP4 This study 
+pCfB6843 2 µ, pESC-LEU2, PSNR52-ARO4_gRNA-TSUP4, PSNR52-TRP2_gRNA_1-TSUP4, PSNR52-
+TRP2_gRNA_2-TSUP4 
+This study 
+pCfB6844 2 µ, pESC-LEU2, PSNR52-TRP2_gRNA_1-TSUP4, PSNR52-TRP2_gRNA_2-TSUP4 This study 
+pCfB6903 2 µ, pESC-LEU2, PSNR52-XI-2_gRNA-TSUP4 This study 
+pCfB6904 2 µ, pESC-LEU2, PSNR52-XI-3_gRNA-TSUP4 This study 
+pCfB6909 2 µ, pESC-LEU2-PSNR52-XII-5_gRNA-TSUP4 This study 
+pCfB6916 2 µ, pESC-URA3, PSNR52-XI-5_gRNA-TSUP4 This study 
+pCfB6895 2 µ, pESC-URA3, PSNR52-PCK1_gRNA-TSUP4, PSNR52-TAL1_gRNA_1-TSUP4, PSNR52-
+TAL1_gRNA_2-TSUP4, PSNR52-TKL1_gRNA-TSUP4 
+This study 
+pCfB9306 2 µ, pESC-URA3, PSNR52-pPFK1_gRNA_1-TSUP4, PSNR52-pPFK1_gRNA_2-TSUP4, PSNR52-
+pCDC19_gRNA_1-TSUP4, PSNR52-pCDC19_gRNA_2-TSUP4 
+This study 
+ 
+  
+
+Supplementary Table 8. Yeast strains engineered and used in study. 
+Name Genotype Reference 
+CEN.PK113-11C MATa his3∆1, LEU2, ura3-52, TRP1 MAL2-8c SUC2 EUROSCARF 
+CEN.PK2-1C MATa his3∆1, leu2-3_112, ura3-52, trp1-289,  MAL2-8c SUC2 EUROSCARF 
+TrpA-1 MATa PGAL1core_6xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1, pCfB176  This study 
+TrpA-2 MATa PGAL1core_6xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1, ARO4wt::ARO4K229L, pCfB176  This study 
+TrpA-3 MATa PGAL1core_6xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1, TRP2wt::TRP2S65R, S76L, pCfB176  This study 
+TrpA-4 MATa PGAL1core_6xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1, ARO4wt::ARO4K229L, TRP2wt::TRP2S65R, S76L, 
+pCfB176 
+This study 
+TrpNA-W MATa tkl1∆ tal1∆ pck1∆, PPFK1::PREV1-PFK1, 
+  PCDC19::PRNR2-CDC19, PPFK1-GAL4ad-trpR-TADH1,  
+  PGAL1core_3xtrpO-yEGFP-TADH1, PTEF1_trpO-mKate2-TCYC1, PPGK1-ARO4K229L-TADH1,  
+  PTEF1-TRP2S65R, S76L-TCYC1, pCfB176, pCfB9307 
+This study 
+ 
+ 
+ 
+ 
+ 
+Supplementary References 
+1. Saitou, N. & Nei, M. The neighbor-joining method: a new method for reconstructing 
+phylogenetic trees. Mol. Biol. Evol. 4, 406–425 (1987). 
+2. Studier, J. A. & Keppler, K. J. A note on the neighbor-joining algorithm of Saitou and Nei. Mol. 
+Biol. Evol. 5, 729–731 (1988). 
+3. Jensen, N. B. et al. EasyClone: method for iterative chromosomal integration of multiple 
+genes in Saccharomyces cerevisiae. FEMS Yeast Res. 14, 238–248 (2014). 
+4. Zhang, J. et al. Engineering an NADPH/NADP+ redox biosensor in yeast. ACS Synth. Biol. 5, 
+1546–1556 (2016).   
+5. DiCarlo, J.E. et al. Genome engineering in Saccharomyces cerevisiae using CRISPR-Cas 
+systems. Nucleic Acids Res. 41, 4336-43 (2013). 

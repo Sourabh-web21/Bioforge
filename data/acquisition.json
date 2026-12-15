@@ -1,0 +1,113 @@
+[
+  {
+    "file": "yeast/README.md",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/README.md",
+    "retrieved_utc": "2026-12-15T15:38:46.347985+00:00",
+    "status": "downloaded",
+    "bytes": 709,
+    "sha256": "f674b81a934ded8606711c2d13350a9c868fea3e39d4e5413ebd32b9d8bc976e"
+  },
+  {
+    "file": "yeast/ZP_et_al.ipynb",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/ZP_et_al.ipynb",
+    "retrieved_utc": "2026-12-15T15:38:46.348400+00:00",
+    "status": "downloaded",
+    "bytes": 749946,
+    "sha256": "39bc4412664384e6784d29acf44435ac810dd8be558c47efabf920a0c3aece28"
+  },
+  {
+    "file": "yeast/utility_ZP.py",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/utility_ZP.py",
+    "retrieved_utc": "2026-12-15T15:38:46.348708+00:00",
+    "status": "downloaded",
+    "bytes": 5734,
+    "sha256": "c5a6b465b0b3ef1a0563dc363ed6b018f88ca2af9a4d1618ecac2dbefe4f7613"
+  },
+  {
+    "file": "yeast/edd.csv.zip",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/edd.csv.zip",
+    "retrieved_utc": "2026-12-15T15:38:46.349079+00:00",
+    "status": "downloaded",
+    "bytes": 2491709,
+    "sha256": "ecb9423b31022790ec5fc06a818c7ee9f6e937dd8682c2693a663ae251a4d2aa"
+  },
+  {
+    "file": "yeast/ice.csv.zip",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/ice.csv.zip",
+    "retrieved_utc": "2026-12-15T15:38:46.349154+00:00",
+    "status": "downloaded",
+    "bytes": 5839,
+    "sha256": "d1ea7cb4c6189d444ab0d0a24c5e5dbd48689b634cf52d6afc1435841e3c9081"
+  },
+  {
+    "file": "yeast/biosensor_val.csv",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/biosensor_val.csv",
+    "retrieved_utc": "2026-12-15T15:38:46.349605+00:00",
+    "status": "downloaded",
+    "bytes": 485,
+    "sha256": "63f1eeebe14f4a61f5b01ee52eb4595600c1bca30984c00676f17d681b617227"
+  },
+  {
+    "file": "yeast/rec_lookup.csv",
+    "url": "https://raw.githubusercontent.com/sorpet/Zhang_and_Petersen_et_al_2019/f95f7d103c4a9990446ad6ff7b1a883a0b11db07/rec_lookup.csv",
+    "retrieved_utc": "2026-12-15T15:38:46.349809+00:00",
+    "status": "downloaded",
+    "bytes": 2886,
+    "sha256": "adc59f5d05876f8fc8d330b9b59271c55cf3596d8637cede86471d5282212fd4"
+  },
+  {
+    "file": "yeast_7.6_cobra.mat",
+    "url": "https://raw.githubusercontent.com/biosustain/trp-scores/ca4ac44ea8d4ab6f2cc42b227fbbf58e7d29a6dd/model/yeast_7.6_cobra.mat",
+    "retrieved_utc": "2026-12-15T15:38:46.350038+00:00",
+    "status": "downloaded",
+    "bytes": 154869,
+    "sha256": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1"
+  },
+  {
+    "file": "trp_license.txt",
+    "url": "https://raw.githubusercontent.com/biosustain/trp-scores/ca4ac44ea8d4ab6f2cc42b227fbbf58e7d29a6dd/LICENSE",
+    "retrieved_utc": "2026-12-15T15:38:46.350499+00:00",
+    "status": "downloaded",
+    "bytes": 1071,
+    "sha256": "13fc2328c8748ef97bc02d8c586da78c0924125a5f046c777c2baa334f2c1049"
+  },
+  {
+    "file": "trp_compareDist.m",
+    "url": "https://raw.githubusercontent.com/biosustain/trp-scores/ca4ac44ea8d4ab6f2cc42b227fbbf58e7d29a6dd/code/compareDist.m",
+    "retrieved_utc": "2026-12-15T15:38:46.351086+00:00",
+    "status": "downloaded",
+    "bytes": 2786,
+    "sha256": "417b89467c726a6466646197da6c5e6863215d7dccf40f9d5a6d317dd6660d7a"
+  },
+  {
+    "file": "yeast_article.html",
+    "url": "https://www.nature.com/articles/s41467-020-17910-1",
+    "retrieved_utc": "2026-12-15T15:38:46.354086+00:00",
+    "status": "downloaded",
+    "bytes": 548502,
+    "sha256": "2505a46ba2f0211b4f4a56b32e23f390aab9b30007fa88e38c2316596db54890"
+  },
+  {
+    "file": "iML1515.json",
+    "url": "https://raw.githubusercontent.com/SBRG/bigg_models/master/models/iML1515.json",
+    "retrieved_utc": "2026-12-15T15:38:46.583571+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "yeast_repository.json",
+    "url": "https://api.github.com/repos/sorpet/Zhang_and_Petersen_et_al_2019",
+    "retrieved_utc": "2026-12-15T15:38:46.815791+00:00",
+    "status": "downloaded",
+    "bytes": 6002,
+    "sha256": "6717f1a7f85fd72371df789ecb70356320d047e459997453ea0474a5496f77aa"
+  },
+  {
+    "file": "bigg_license.txt",
+    "url": "https://raw.githubusercontent.com/SBRG/bigg_models/master/LICENSE",
+    "retrieved_utc": "2026-12-15T15:38:46.816417+00:00",
+    "status": "downloaded",
+    "bytes": 1147,
+    "sha256": "fc401682420f433995e53807356d4870a93c209d95addd00c77070331d5c695b"
+  }
+]

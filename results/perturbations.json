@@ -1,0 +1,28 @@
+[
+  {
+    "reaction": "r_0694",
+    "name": "L-tryptophan:oxygen 2,3-oxidoreductase (decyclizing)",
+    "growth": 0.0946939690213923,
+    "status": "optimal",
+    "interpretation": "reaction knockout, not promoter effect"
+  },
+  {
+    "reaction": "r_0887",
+    "name": "phosphofructokinase (s7p)",
+    "growth": 0.0946939690213923,
+    "status": "optimal",
+    "interpretation": "reaction knockout, not promoter effect"
+  },
+  {
+    "gene": "YAL038W",
+    "growth": 0.0946939690213923,
+    "status": "optimal",
+    "interpretation": "in silico full knockout; not overexpression or knockdown"
+  },
+  {
+    "gene": "YGR192C",
+    "growth": 0.0946939690213923,
+    "status": "optimal",
+    "interpretation": "in silico full knockout; not overexpression or knockdown"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "status": "passed applicable checks; unresolved provenance disclosed",
+  "raw_rows": 289152,
+  "raw_strains": 576,
+  "excluded_strains": 315,
+  "eligible_strains": 261,
+  "replicate_rows": 783,
+  "genotypes": 250,
+  "studies": 1,
+  "duplicate_assay_timepoints": 0,
+  "replicate_count_distribution": {
+    "3": 239,
+    "6": 11
+  },
+  "split_groups": {
+    "development": 175,
+    "final_test": 38,
+    "calibration": 37
+  },
+  "target_missing": 0,
+  "raw_unit_field_missing": 289152,
+  "unit_interpretation": "instrument fluorescence arbitrary units per hour (AU/h)",
+  "checks": {
+    "raw_checksums": "passed",
+    "genotype_strain_replicate_disjointness": "passed",
+    "provenance_completeness_selected_keys": "passed",
+    "known_assay_duplicates": "passed",
+    "features_available_before_cultivation": "passed by allowlist",
+    "batch_disjointness": "not required for within-study genotype claim; batch confounding unresolved",
+    "near_duplicate_designs": "one-promoter neighbors allowed by deployment claim; not novel-family generalization",
+    "GEM_curation_overlap": "not assessable; no measured GEM accuracy claim",
+    "pretraining_exposure": "not assessable",
+    "independent_biological_replicate_status": "not assessable from export; repeats are not counted as independent genotypes"
+  }
+}

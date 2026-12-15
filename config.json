@@ -1,0 +1,15 @@
+{
+  "seed": 1729,
+  "task": "Predict whole-well GFP fluorescence slope from promoter identities before cultivation",
+  "target": "OLS slope over fixed 6–12 hours, averaged equally within genotype",
+  "units": "instrument fluorescence arbitrary units per hour (AU/h)",
+  "time_column_actual_unit": "minutes; divide misleading Hours column by 60 per original notebook",
+  "window_hours": [6, 12],
+  "features": ["p1", "p2", "p3", "p4", "p5"],
+  "split": "SHA256 genotype ordering, first 70% development, next 15% calibration, remainder final test",
+  "primary_metric": "genotype-weighted MAE",
+  "cv": {"outer": 5, "inner": 3},
+  "interval_nominal_coverage": 0.8,
+  "replay": {"seeds": 10, "initial": 10, "queries": 20, "ucb_weight": 1.0},
+  "claim": "retrospective within-study unseen promoter combinations; no new-study, flux or titer generalization"
+}

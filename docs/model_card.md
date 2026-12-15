@@ -1,0 +1,9 @@
+# Model card
+
+Intended use: research prototype predicting whole-well GFP fluorescence slope for sequence-confirmed promoter combinations in the audited yeast platform/study. Inputs: five categorical promoter slots from ICE strainData (p1–p5). Gene ordering in source Supplementary Data 3 is PCK1, TAL1, TKL1, CDC19, PFK1; predictor uses slot identity without importing outcome-derived promoter strength. Intended prediction time is before cultivation.
+
+Training data: 175 distinct genotype means from one study; 37 additional genotype groups calibrate intervals. Each mean represents 3 or 6 related assay records. Development-selected estimator: trees. Baselines and checkpoints: results/checkpoints. No LLM, pretrained ART weights, deep model or enzyme constraints were fitted. Final validation: 38 distinct genotypes, one study; metrics and units in results/final_metrics.json. The selected tree model's MAE is 43.28 AU/h and its nominal 80% interval coverage is 76.3%.
+
+Limitations: shared batches, technical repeats, incomplete exact medium and lineage metadata, only successful assembled published designs, fluorescence affected by growth, no physical concentration calibration, limited unseen-category performance and no independent study test. Model selection reversed on the final cohort: ridge had lower MAE than the development-selected tree model. The same test cannot now be used to select a new confirmatory winner.
+
+Out of scope: tryptophan titer, yield or flux prediction; new host or medium; clinical use; complete digital cells; claims of novel biology, economic return, prospective experimental success or three-source disagreement efficiency. Generic yeast GEM results are computational scenarios, not validated clone-specific predictors. Local serialized checkpoints may be loaded only from trusted files; no downloaded third-party pickle is executed.

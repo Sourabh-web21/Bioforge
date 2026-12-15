@@ -1,0 +1,11 @@
+{
+  "training_code_hash": "0967ecc39251a51de7d3a7ade5d0bb224900753c8fa52e750a1d2b1c4d5c88ff",
+  "runtime_code_hash": "645202eebcda5ef20de8e3aac7b239998da5c1a1f0a3bece0ab4b0781f2d9bb4",
+  "reason": "Windows CSV newline normalization affected byte-for-byte inference rerun comparison. Compare frozen file hash plus semantic numerical predictions. No retraining, model choice, feature change, calibration change or new test scoring.",
+  "checkpoint_prediction_max_differences": {
+    "mean": 0.0,
+    "ridge": 2.842170943040401e-14,
+    "trees": 2.842170943040401e-14
+  },
+  "registered_utc": "2026-12-15T16:00:38.524558+00:00"
+}

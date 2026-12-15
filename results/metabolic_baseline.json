@@ -1,0 +1,34 @@
+{
+  "model": "study-supplied yeast 7.6, metadata-only compartment repair",
+  "source_hash": "804253e5c1eaa0bbdb6c3318ff818c4afba5eac5683b3a07aca32db43ff468f1",
+  "reactions": 3493,
+  "metabolites": 2220,
+  "genes": 909,
+  "solver": "GLPK",
+  "fba_growth_per_h": 0.09469406484137285,
+  "fba_consistency": {
+    "status": "optimal",
+    "max_abs_Sv": 9.469406484137284e-08,
+    "max_bound_exceedance": 9.469406484137284e-08,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "pfba_consistency": {
+    "status": "optimal",
+    "max_abs_Sv": 9.469406484137215e-08,
+    "max_bound_exceedance": 9.469406484137218e-08,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "unbalanced_reactions_including_pseudoreactions": 1580,
+  "blocked_in_supplied_medium": 837,
+  "no_uptake_growth_per_h": 0.0,
+  "no_uptake_status": "optimal",
+  "atp_maintenance_cycle_screen": [],
+  "energy_screen_scope": "ATP maintenance screen only; does not exclude every energy-generating cycle",
+  "model_mutation_check": "passed",
+  "measured_accuracy": "not evaluated; model medium and engineered strain not matched",
+  "optknock": "not implemented; no aligned genotype-to-flux production benchmark",
+  "optforce": "not evaluated; compatible measured reference flux constraints absent",
+  "thermodynamics": "not evaluated"
+}
