@@ -1,5 +1,7 @@
 # Bioforge
 
+The three final fitted models are included in [results/checkpoints](results/checkpoints): [mean.joblib](results/checkpoints/mean.joblib), [ridge.joblib](results/checkpoints/ridge.joblib), and [trees.joblib](results/checkpoints/trees.joblib). Each contains its fitted preprocessing and estimator. See [model loading and provenance](docs/model_artifacts.md), [calibration settings](results/calibration.json), and [frozen training record](results/frozen_training.json). The development-selected model is `trees`; all three evaluated baselines are provided.
+
 Bioforge is a reproducible computational biology research prototype connecting metabolic simulation, pathway records, verified numerical reasoning, and iterative candidate selection. It estimates what a reaction network permits, then checks narrowly defined predictions against measured data.
 
 **Executed first benchmark; original research hypothesis remains untested.** Selected data: 250 yeast promoter combinations from one study, split into 175 development / 37 calibration / 38 final-test groups. Outcome: whole-well GFP reporter slope (AU/h), **not tryptophan titer**. Three models were fitted and saved. The development-selected tree model achieved final MAE **43.28 AU/h**; ridge **38.96**; mean baseline **49.84**. Final cohort: 38 distinct designs, one study, shared-batch limitations. Nominal 80% tree intervals covered 76.3%. No prospective physical experiments were performed.

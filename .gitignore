@@ -2,7 +2,6 @@
 __pycache__/
 .pytest_cache/
 data/raw/
-results/checkpoints/
 *.log
 tmp_price_edit/
 .env
