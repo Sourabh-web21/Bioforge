@@ -1,0 +1,2 @@
+# Preserve exact artifact bytes: scientific manifests contain SHA-256 checksums.
+* -text
