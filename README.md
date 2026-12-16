@@ -1,5 +1,11 @@
 # Bioforge
 
+**Interactive workbench:** run `& ./.venv/Scripts/python.exe -m bioforge_ui` and open **http://127.0.0.1:8765**. On Windows, `./Start-Bioforge.ps1` starts the local server and opens your browser. The interface provides nutrient and knockout controls, executed FBA/pFBA/FVA calculations, a rotatable 3D reaction map, the frozen reporter predictors, evidence pages, and a downloadable run notebook. See the [UI guide](docs/ui_guide.md), [design and image credits](docs/ui_design.md), and [UI verification](docs/ui_validation_report.md).
+
+![Bioforge metabolic workbench](results/ui/workbench-desktop.png)
+
+Reference microscopy imagery supplies species context. The 3D network is a schematic model view, not physical whole-cell dynamics. Explanatory overlays distinguish flux, growth, reporter fluorescence, uncertainty, and measured production. The original scientific limitations remain visible.
+
 The three final fitted models are included in [results/checkpoints](results/checkpoints): [mean.joblib](results/checkpoints/mean.joblib), [ridge.joblib](results/checkpoints/ridge.joblib), and [trees.joblib](results/checkpoints/trees.joblib). Each contains its fitted preprocessing and estimator. See [model loading and provenance](docs/model_artifacts.md), [calibration settings](results/calibration.json), and [frozen training record](results/frozen_training.json). The development-selected model is `trees`; all three evaluated baselines are provided.
 
 Bioforge is a reproducible computational biology research prototype connecting metabolic simulation, pathway records, verified numerical reasoning, and iterative candidate selection. It estimates what a reaction network permits, then checks narrowly defined predictions against measured data.

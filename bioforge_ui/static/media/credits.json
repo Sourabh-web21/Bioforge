@@ -1,0 +1,32 @@
+[
+  {
+    "file": "yeast-sem.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Saccharomyces_cerevisiae_SEM.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saccharomyces_cerevisiae_SEM.jpg",
+    "title": "Saccharomyces cerevisiae SEM",
+    "author": "Mogana Das Murtey and Patchamuthu Ramasamy",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "year": 2016,
+    "sha256": "1bbacbec00268f941a323867214e746f6237f1d9fddb9d71061552f5aa104067",
+    "bytes": 706605,
+    "retrieved_utc": "2026-12-16T08:19:47.589783+00:00",
+    "modification": "Original source bytes preserved. CSS cropping, gradients and contextual labels applied in the interface.",
+    "role": "Species reference only; not a photograph of the experimental clone, a model output, or validation evidence."
+  },
+  {
+    "file": "yeast-microscopy.jpg",
+    "url": "https://wwwn.cdc.gov/phil/PHIL_Images/16299/16299_lores.jpg",
+    "source": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=16299",
+    "title": "Saccharomyces cerevisiae photomicrograph, 900X, PHIL 16299",
+    "author": "CDC / Dr. Hardin",
+    "license": "Public domain, with CDC source attribution",
+    "license_url": "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=16299",
+    "year": 1965,
+    "sha256": "af5ee193f349e88d84e8f48b37f074c56953f260dc22f1b778fafc208ae9dafa",
+    "bytes": 30218,
+    "retrieved_utc": "2026-12-16T08:19:48.624869+00:00",
+    "modification": "Original source bytes preserved. CSS cropping, gradients and contextual labels applied in the interface.",
+    "role": "Species reference only; not a photograph of the experimental clone, a model output, or validation evidence."
+  }
+]

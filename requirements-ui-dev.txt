@@ -1,0 +1,2 @@
+# Optional real-browser checks. Runtime UI uses the existing scientific environment.
+playwright==1.66.0

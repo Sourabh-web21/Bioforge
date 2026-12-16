@@ -8,3 +8,6 @@ tmp_price_edit/
 .env.*
 *.pem
 *.key
+runs/
+results/ui/downloaded-*.joblib
+results/ui/smoke-fluxes.csv
