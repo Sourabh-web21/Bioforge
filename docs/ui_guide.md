@@ -49,4 +49,6 @@ The original three-source disagreement hypothesis remains blocked: no sufficient
 & ./.venv/Scripts/python.exe scripts/ui_smoke.py
 ```
 
-The browser test uses installed Chrome with software WebGL and covers input changes, actual solver responses, optional FVA, checkpoint/CSV downloads, history restoration, all mobile pages, page errors and WebGL context recovery. It is a software integration test, not biological validation. Screenshots and machine-readable browser results are saved under results/ui.
+The browser test uses installed Chrome with software WebGL and covers input changes, actual solver responses, optional FVA, checkpoint/CSV downloads, history restoration, all mobile pages, page errors and WebGL context recovery. It is a software integration test, not biological validation. Machine-readable reports and the README preview are retained under results/ui. Download checks and extra screenshots use automatically cleaned temporary directories. Add `--diagnostics` to either browser script to keep extra screenshots locally under the Git-ignored results/ui/diagnostics directory.
+
+Both scripts accept `--url http://127.0.0.1:8766` when checking a separate test instance, so verification can use an isolated run notebook.

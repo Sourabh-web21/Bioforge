@@ -629,7 +629,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"38\" y=\"15\" text-anchor=\"end\">0.489</text>",
+              "html": "<text x=\"38\" y=\"15\" text-anchor=\"end\">0.979</text>",
               "target": [
                 "text[y=\"15\"]"
               ],
@@ -701,7 +701,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"38\" y=\"53.75\" text-anchor=\"end\">0.367</text>",
+              "html": "<text x=\"38\" y=\"53.75\" text-anchor=\"end\">0.734</text>",
               "target": [
                 "text[y=\"53.75\"]"
               ],
@@ -737,7 +737,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"155.75\" y=\"184\" text-anchor=\"middle\">0.024</text>",
+              "html": "<text x=\"155.75\" y=\"184\" text-anchor=\"middle\">0.047</text>",
               "target": [
                 "text[x=\"155.75\"]"
               ],
@@ -773,7 +773,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"38\" y=\"92.5\" text-anchor=\"end\">0.245</text>",
+              "html": "<text x=\"38\" y=\"92.5\" text-anchor=\"end\">0.489</text>",
               "target": [
                 "text[y=\"92.5\"]"
               ],
@@ -809,7 +809,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"263.5\" y=\"184\" text-anchor=\"middle\">0.047</text>",
+              "html": "<text x=\"263.5\" y=\"184\" text-anchor=\"middle\">0.095</text>",
               "target": [
                 "text[x=\"263.5\"][y=\"184\"][text-anchor=\"middle\"]"
               ],
@@ -845,7 +845,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"38\" y=\"131.25\" text-anchor=\"end\">0.122</text>",
+              "html": "<text x=\"38\" y=\"131.25\" text-anchor=\"end\">0.245</text>",
               "target": [
                 "text[y=\"131.25\"]"
               ],
@@ -881,7 +881,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"371.25\" y=\"184\" text-anchor=\"middle\">0.071</text>",
+              "html": "<text x=\"371.25\" y=\"184\" text-anchor=\"middle\">0.142</text>",
               "target": [
                 "text[x=\"371.25\"]"
               ],
@@ -953,7 +953,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"479\" y=\"184\" text-anchor=\"middle\">0.095</text>",
+              "html": "<text x=\"479\" y=\"184\" text-anchor=\"middle\">0.189</text>",
               "target": [
                 "text[x=\"479\"]"
               ],
@@ -1241,7 +1241,7 @@
           ]
         }
       ],
-      "passes": 19
+      "passes": 18
     },
     "quick_start_overlay": {
       "violations": [],

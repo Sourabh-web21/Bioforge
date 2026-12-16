@@ -9,5 +9,5 @@ tmp_price_edit/
 *.pem
 *.key
 runs/
-results/ui/downloaded-*.joblib
-results/ui/smoke-fluxes.csv
+data/prepared_yeast.mat
+results/ui/diagnostics/

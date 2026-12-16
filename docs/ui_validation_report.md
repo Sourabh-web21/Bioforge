@@ -26,3 +26,5 @@ The implemented UI does not complete the independent scientific objectives that 
 The 3D mapping is a selected schematic network, not a physical whole-cell simulation. Images are licensed reference microscopy, not the exact experimental clones or new evidence. The service is intended for a trusted local machine; it is not a hardened multiuser internet deployment. Browser checks used software rendering and do not establish performance on all graphics hardware. Human assistive-technology and usability review remain useful next checks.
 
 Launch and reproduction commands are in docs/ui_guide.md. Image sources and applied design guidance are in docs/ui_design.md.
+
+The retained validation artifacts are the combined Python test report, browser integration report, accessibility report, and README preview. Redundant intermediate reports, inspection screenshots and copied download fixtures have been removed. Browser checks now clean temporary downloads and screenshots automatically; additional screenshots can be requested with `--diagnostics`.

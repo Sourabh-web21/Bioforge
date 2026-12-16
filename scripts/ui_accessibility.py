@@ -1,14 +1,20 @@
 """Automated WCAG checks and keyboard/guide tests; not a compliance certification."""
-import json,pathlib
+import argparse,json,pathlib,tempfile
 from playwright.sync_api import sync_playwright
 ROOT=pathlib.Path(__file__).resolve().parents[1];OUT=ROOT/'results/ui'
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--url',default='http://127.0.0.1:8765',help='Workbench base URL')
+    parser.add_argument('--diagnostics',action='store_true',help='Keep overlay screenshots in results/ui/diagnostics')
+    args=parser.parse_args()
     reports={};checks={};errors=[]
-    with sync_playwright() as p:
+    with tempfile.TemporaryDirectory(prefix='bioforge-accessibility-') as temporary, sync_playwright() as p:
+        screenshots=OUT/'diagnostics' if args.diagnostics else pathlib.Path(temporary)
+        screenshots.mkdir(exist_ok=True)
         browser=p.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',headless=True,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader'])
         page=browser.new_page(viewport={'width':1440,'height':1080})
         page.on('pageerror',lambda error:errors.append(str(error)))
-        page.goto('http://127.0.0.1:8765/',wait_until='networkidle');page.wait_for_function('() => window.bioforgeReady===true',timeout=120000)
+        page.goto(args.url.rstrip('/')+'/',wait_until='networkidle');page.wait_for_function('() => window.bioforgeReady===true',timeout=120000)
         page.add_script_tag(content=(ROOT/'tests/assets/axe.min.js').read_text(encoding='utf-8'))
         for name in ['workbench','predictor','evidence','notebook']:
             page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
@@ -19,7 +25,6 @@ def main():
         page.wait_for_timeout(100)
         report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
         reports['quick_start_overlay']={'violations':report['violations'],'incomplete':report['incomplete'],'passes':len(report['passes'])}
-        (OUT/'axe_findings.json').write_text(json.dumps(reports,indent=2),encoding='utf-8')
         for _ in range(16):
             page.keyboard.press('Tab');assert page.evaluate('() => document.querySelector("#help-dialog").contains(document.activeElement)'), 'Modal focus escaped'
         checks['modal_keyboard_focus_contained']=True
@@ -28,7 +33,7 @@ def main():
         page.get_by_role('button',name='Image credits',exact=True).click();page.wait_for_selector('.media-credits-grid img')
         assert page.locator('.media-credits-grid img').count()==2
         assert page.locator('.media-credits-grid').evaluate('(e)=>[...e.querySelectorAll("img")].every(i=>i.complete&&i.naturalWidth>0)')
-        page.screenshot(path=str(OUT/'image-credits-overlay.png'),full_page=True)
+        page.screenshot(path=str(screenshots/'image-credits-overlay.png'),full_page=True)
         checks['licensed_image_credits_and_loaded_images']=True
         page.keyboard.press('Escape');assert not page.locator('#help-dialog').evaluate('(e)=>e.open')
         assert page.get_by_role('button',name='New to this? Take a quick tour').evaluate('(e)=>e===document.activeElement')
@@ -38,7 +43,7 @@ def main():
         page.set_viewport_size({'width':390,'height':844});page.get_by_role('button',name='What do the units mean?').click()
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
         assert page.locator('#help-dialog').bounding_box()['width']<=390
-        page.screenshot(path=str(OUT/'field-guide-mobile.png'),full_page=True)
+        page.screenshot(path=str(screenshots/'field-guide-mobile.png'),full_page=True)
         checks['mobile_guide_fits']=True
         page.keyboard.press('Escape')
         page.set_viewport_size({'width':720,'height':540});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1');checks['narrow_reflow']=True

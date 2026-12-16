@@ -11,7 +11,7 @@
       }
     },
     "changed_inputs_executed": {
-      "run_id": "07bcac2dc7bb42849feab91a559212b3",
+      "run_id": "bddee28613534f40899ad9baac8ae28d",
       "growth": 0.09469403102366108,
       "export": 0.4527751015169421
     },
@@ -34,7 +34,7 @@
     ],
     "flux_download_rows": 3493,
     "predictor": {
-      "run_id": "9711fa42224a4ff1a985d3fd9e5cfcdc",
+      "run_id": "6ea13ea1921140bd929160ecb886f751",
       "prediction": 143.10476190476192,
       "units": "AU/h"
     },
@@ -48,5 +48,6 @@
   },
   "browser": "Installed Chrome via Playwright; headless software WebGL",
   "scope": "UI/software integration only; not biological validation",
-  "screenshot_directory": "results/ui"
+  "diagnostic_screenshots": "temporary; automatically removed",
+  "preview": "results/ui/workbench-desktop.png"
 }
