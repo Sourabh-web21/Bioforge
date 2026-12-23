@@ -12,10 +12,11 @@ The trees checkpoint remains the development-selected model. Ridge achieved lowe
 
 Checkpoint SHA-256 hashes, exact package versions, selected model, and original training source hash are recorded in [frozen_training.json](../results/frozen_training.json). Prediction interval radii are stored separately in [calibration.json](../results/calibration.json). The original training code is preserved in [frozen_source_v1](../results/frozen_source_v1), with the later software-only Windows rerun correction documented in [runtime_compatibility.json](../results/runtime_compatibility.json).
 
-Install the pinned environment from the repository root, then load a trusted local checkpoint:
+Synchronize the pinned environment from the repository root, then open a Python session with UV to load a trusted local checkpoint.
 
 ```powershell
-python -m pip install -r requirements.lock.txt
+uv sync --locked
+uv run --locked python
 ```
 
 ```python

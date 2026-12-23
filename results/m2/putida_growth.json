@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "request": {
+    "model_id": "iJN1463",
+    "objective": "growth",
+    "method": "fba",
+    "glucose_cap": null,
+    "oxygen_cap": null,
+    "include_fva": false,
+    "fva_fraction": 0.9
+  },
+  "model_sha256": "8232a1ea39af9b9b0313601a3cefca1028e50e53b2ca2c06002c1a9adf7568bf",
+  "organism": {
+    "name": "Pseudomonas putida KT2440",
+    "strain": "KT2440",
+    "taxon_id": 160488,
+    "assembly_accession": "GCF_000007565.2",
+    "source": "https://bigg.bio/models/iJN1463"
+  },
+  "applicability": "Second reference organism for verifying model-specific loading and scenario execution. No condition-matched measured P. putida prediction dataset selected.",
+  "medium_basis": "published model default with optional uptake restrictions",
+  "published_uptake_caps": {
+    "EX_acmtsoxin_e": 1000.0,
+    "EX_acpptrn_e": 1000.0,
+    "EX_ca2_e": 10.0,
+    "EX_cl_e": 10.0,
+    "EX_co2_e": 100.0,
+    "EX_cobalt2_e": 10.0,
+    "EX_cu2_e": 10.0,
+    "EX_d2one_e": 1000.0,
+    "EX_d3one_e": 1000.0,
+    "EX_d4one_e": 1000.0,
+    "EX_fe2_e": 10.0,
+    "EX_glc__D_e": 6.0,
+    "EX_h2o_e": 100.0,
+    "EX_h_e": 100.0,
+    "EX_hco3_e": 10.0,
+    "EX_k_e": 10.0,
+    "EX_mg2_e": 10.0,
+    "EX_mn2_e": 10.0,
+    "EX_mobd_e": 10.0,
+    "EX_mtsoxin_e": 1000.0,
+    "EX_n2one_e": 1000.0,
+    "EX_na1_e": 10.0,
+    "EX_nh4_e": 30.0,
+    "EX_ni2_e": 10.0,
+    "EX_o2_e": 100.0,
+    "EX_pi_e": 10.0,
+    "EX_pptrn_e": 1000.0,
+    "EX_sel_e": 10.0,
+    "EX_so4_e": 10.0,
+    "EX_tungs_e": 10.0,
+    "EX_und2one_e": 1000.0,
+    "EX_zn2_e": 10.0
+  },
+  "effective_uptake_caps": {
+    "EX_acmtsoxin_e": 1000.0,
+    "EX_acpptrn_e": 1000.0,
+    "EX_ca2_e": 10.0,
+    "EX_cl_e": 10.0,
+    "EX_co2_e": 100.0,
+    "EX_cobalt2_e": 10.0,
+    "EX_cu2_e": 10.0,
+    "EX_d2one_e": 1000.0,
+    "EX_d3one_e": 1000.0,
+    "EX_d4one_e": 1000.0,
+    "EX_fe2_e": 10.0,
+    "EX_glc__D_e": 6.0,
+    "EX_h2o_e": 100.0,
+    "EX_h_e": 100.0,
+    "EX_hco3_e": 10.0,
+    "EX_k_e": 10.0,
+    "EX_mg2_e": 10.0,
+    "EX_mn2_e": 10.0,
+    "EX_mobd_e": 10.0,
+    "EX_mtsoxin_e": 1000.0,
+    "EX_n2one_e": 1000.0,
+    "EX_na1_e": 10.0,
+    "EX_nh4_e": 30.0,
+    "EX_ni2_e": 10.0,
+    "EX_o2_e": 100.0,
+    "EX_pi_e": 10.0,
+    "EX_pptrn_e": 1000.0,
+    "EX_sel_e": 10.0,
+    "EX_so4_e": 10.0,
+    "EX_tungs_e": 10.0,
+    "EX_und2one_e": 1000.0,
+    "EX_zn2_e": 10.0
+  },
+  "applied_exchange_bounds": {
+    "glucose": {
+      "reaction_id": "EX_glc__D_e",
+      "original_bounds": [
+        -6.0,
+        1000.0
+      ],
+      "applied_bounds": [
+        -6.0,
+        1000.0
+      ],
+      "requested_uptake_cap": null
+    },
+    "oxygen": {
+      "reaction_id": "EX_o2_e",
+      "original_bounds": [
+        -100.0,
+        0.0
+      ],
+      "applied_bounds": [
+        -100.0,
+        0.0
+      ],
+      "requested_uptake_cap": null
+    }
+  },
+  "objective_reaction": "BIOMASS_KT2440_WT3",
+  "objective_unit": "1/h",
+  "exchange_flux_unit": "mmol/gDW/h",
+  "evidence": "model-supported computational scenario; measured accuracy is unassessed",
+  "limitations": [
+    "No experimental medium conversion, engineered pathway integration or production concentration estimate.",
+    "A mathematically feasible solution does not establish biological performance."
+  ],
+  "status": "optimal",
+  "growth": 0.5861175448479794,
+  "maximum_growth": 0.5861175448479794,
+  "numerical_consistency": {
+    "status": "optimal",
+    "max_abs_Sv": 1.9895196601282805e-13,
+    "max_bound_exceedance": 2.472463633239266e-16,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "exchange_fluxes": {
+    "glucose": -6.0,
+    "oxygen": -11.422870315148835,
+    "ammonium": -6.23873244287437
+  }
+}

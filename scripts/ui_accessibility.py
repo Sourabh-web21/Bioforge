@@ -1,25 +1,30 @@
 """Automated WCAG checks and keyboard/guide tests; not a compliance certification."""
 import argparse,json,pathlib,tempfile
 from playwright.sync_api import sync_playwright
-ROOT=pathlib.Path(__file__).resolve().parents[1];OUT=ROOT/'results/ui'
+ROOT=pathlib.Path(__file__).resolve().parents[1];OUT=ROOT/'results/ui_guided'
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--url',default='http://127.0.0.1:8765',help='Workbench base URL')
-    parser.add_argument('--diagnostics',action='store_true',help='Keep overlay screenshots in results/ui/diagnostics')
+    parser.add_argument('--diagnostics',action='store_true',help='Keep overlay screenshots in the output directory')
+    parser.add_argument('--output-dir',type=pathlib.Path,default=OUT)
     args=parser.parse_args()
+    dest=args.output_dir.resolve();dest.mkdir(parents=True,exist_ok=True)
     reports={};checks={};errors=[]
     with tempfile.TemporaryDirectory(prefix='bioforge-accessibility-') as temporary, sync_playwright() as p:
-        screenshots=OUT/'diagnostics' if args.diagnostics else pathlib.Path(temporary)
+        screenshots=dest/'diagnostics' if args.diagnostics else pathlib.Path(temporary)
         screenshots.mkdir(exist_ok=True)
         browser=p.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',headless=True,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader'])
         page=browser.new_page(viewport={'width':1440,'height':1080})
         page.on('pageerror',lambda error:errors.append(str(error)))
         page.goto(args.url.rstrip('/')+'/',wait_until='networkidle');page.wait_for_function('() => window.bioforgeReady===true',timeout=120000)
         page.add_script_tag(content=(ROOT/'tests/assets/axe.min.js').read_text(encoding='utf-8'))
-        for name in ['workbench','predictor','evidence','notebook']:
-            page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
-            report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
-            reports[name]={'violations':report['violations'],'incomplete':report['incomplete'],'passes':len(report['passes'])}
+        for mode in ['Guided','Detailed']:
+            page.get_by_role('button',name=mode,exact=True).click()
+            for name in ['workbench','predictor','evidence','notebook']:
+                page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
+                report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
+                reports[f'{mode.lower()}_{name}']={'violations':report['violations'],'incomplete':report['incomplete'],'passes':len(report['passes'])}
+        page.get_by_role('button',name='Guided',exact=True).click()
         page.locator('a[data-page=workbench]').click()
         page.get_by_role('button',name='New to this? Take a quick tour').click();assert page.locator('#help-dialog').evaluate('(e)=>e.open')
         page.wait_for_timeout(100)
@@ -49,7 +54,7 @@ def main():
         page.set_viewport_size({'width':720,'height':540});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1');checks['narrow_reflow']=True
         browser.close()
     report={'axe_version':json.loads((ROOT/'tests/assets/manifest.json').read_text())[0]['version'],'pages':reports,'interaction_checks':checks,'page_errors':errors,'scope':'Automated WCAG-tagged checks and keyboard smoke tests; incomplete findings need human review. Not full accessibility certification.'}
-    (OUT/'accessibility_validation.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+    (dest/'accessibility_validation.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     summary={page:[{'rule':r['id'],'impact':r['impact'],'nodes':len(r['nodes']),'examples':[n['target'] for n in r['nodes'][:6]]} for r in data['violations']] for page,data in reports.items()}
     print(json.dumps({'violations':summary,'interaction_checks':checks,'errors':errors},indent=2))
     if errors:raise AssertionError(errors)

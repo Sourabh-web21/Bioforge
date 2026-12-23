@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "source_sha256": "9452917dba66045d1f284c089565ce5757c9a6b26362bb98279629ce56aa45bf",
+  "m1_artifact_hashes": {
+    "protocol.json": "4abfbc707031cb87e875582b41106d534859f12a530f8806b7c95b5c960a1d96",
+    "split_manifest.json": "907285402391a363fd4b4a13e5cca8983d3ff7c688b208bfbc1cd2853ac2c0a9",
+    "row_decisions.json": "7484bc2d1f1f72fd0db08c86d2fcd50a8361b5a124e9ae92cd33c9d8a38bfde3",
+    "audit.json": "bdc4dee739760a2b34e132f740bcbca3c77932499803ddf6518760a74bb710ee",
+    "source_inventory.json": "e58eba536dcb68338354308b7d200b6f36350d13851979815f60fee1cef5182e"
+  },
+  "foundation_metadata_hashes": {
+    "study_context.json": "ec79de78467baaf5351708a00160b1dde7cc07aac93fecc7e4989cf10cb3c187",
+    "experiment_record.schema.json": "a9140e658ab320f7ae1895aa14f34488ea9d6e20c9933c6c721427b47fecc4bf"
+  },
+  "feature_columns": [
+    "Ara",
+    "Cho",
+    "Cuma",
+    "IPTG"
+  ],
+  "target_column": "target_mg_L",
+  "target_unit": "mg/L",
+  "splits": {
+    "development": {
+      "design_groups": 57,
+      "validated_observations": 382,
+      "label_access": "available"
+    },
+    "calibration": {
+      "design_groups": 12,
+      "validated_observations": 80,
+      "label_access": "available"
+    },
+    "final_test": {
+      "design_groups": 12,
+      "validated_observations": 78,
+      "label_access": "withheld for later controlled scorer"
+    }
+  },
+  "control_rows_excluded": 24,
+  "missing_observations_excluded": 108,
+  "group_disjointness_verified": true,
+  "final_test_targets_materialized": false,
+  "label_access_policy": "M1 and M2 public workbook eligibility inspection only; final labels are reserved for a later controlled M4 scorer after freezing checkpoints/calibration and predictions.",
+  "derived_files": {
+    "calibration_features.csv": {
+      "sha256": "5290a026113c78421a3bff9e026f0cf40aa7ade6adbe99bfeced6a577aa5e57b",
+      "bytes": 370
+    },
+    "calibration_labels.csv": {
+      "sha256": "55c6b4802cec5adb274f98bc41f3ca1c3fbbe06eae3a6db97c0fab4e6b4204b1",
+      "bytes": 434
+    },
+    "calibration_records.jsonl": {
+      "sha256": "81e8bdf7625e2ac64e3c8b0c3e668f6b0ca354b95f2249ad551681df9d8dd241",
+      "bytes": 383104
+    },
+    "development_features.csv": {
+      "sha256": "51caf82ef5ceaededd3eda97123352df9580481d1caf0eddfbe969a6f412e6fc",
+      "bytes": 1656
+    },
+    "development_labels.csv": {
+      "sha256": "23302e9a0e303b4857304a0e5518f0ad8e7878424a364448a3828592750c0390",
+      "bytes": 1990
+    },
+    "development_records.jsonl": {
+      "sha256": "2844a7fc8689ad92a64099e60e261558a9206ede0ede0609beea0b8b03cc9cb6",
+      "bytes": 1829508
+    },
+    "final_test_features.csv": {
+      "sha256": "40cf5bb03190c3c26d349dd6a0f5befa4f519cf39373a71bff74eca4d96f03f6",
+      "bytes": 380
+    }
+  }
+}

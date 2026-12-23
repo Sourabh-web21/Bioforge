@@ -1,0 +1,454 @@
+[
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/mcf_mcf.tsv",
+    "url": "https://storage.computbiol.com/downloads/mcf2chem/mcf_mcf.tsv",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:12:19.029220+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/mcf_mcf.jsonl",
+    "url": "https://storage.computbiol.com/downloads/mcf2chem/mcf_mcf.jsonl",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:12:19.030090+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/mcf_chem.jsonl",
+    "url": "https://storage.computbiol.com/downloads/mcf2chem/mcf_chem.jsonl",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:12:19.030516+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/mcf_org.jsonl",
+    "url": "https://storage.computbiol.com/downloads/mcf2chem/mcf_org.jsonl",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:12:19.031084+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/mcf_ref.tsv",
+    "url": "https://storage.computbiol.com/downloads/mcf2chem/mcf_ref.tsv",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:12:19.031400+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "BiGG/iML1515.json",
+    "url": "https://bigg.ucsd.edu/static/models/iML1515.json",
+    "source": "https://bigg.ucsd.edu/models/iML1515",
+    "retrieved_utc": "2026-12-22T09:12:19.045710+00:00",
+    "status": "downloaded",
+    "bytes": 3062491,
+    "sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "BiGG/iJO1366.json",
+    "url": "https://bigg.ucsd.edu/static/models/iJO1366.json",
+    "source": "https://bigg.ucsd.edu/models/iJO1366",
+    "retrieved_utc": "2026-12-22T09:12:19.111561+00:00",
+    "status": "downloaded",
+    "bytes": 2948407,
+    "sha256": "9376a93f62ad430719f23e612154dd94c67e0d7c9545ed9d17a4d0c347672313"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "BiGG/iJN1463.json",
+    "url": "https://bigg.ucsd.edu/static/models/iJN1463.json",
+    "source": "https://bigg.ucsd.edu/models/iJN1463",
+    "retrieved_utc": "2026-12-22T09:12:19.113767+00:00",
+    "status": "downloaded",
+    "bytes": 2926878,
+    "sha256": "8232a1ea39af9b9b0313601a3cefca1028e50e53b2ca2c06002c1a9adf7568bf"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "BiGG/iYO844.json",
+    "url": "https://bigg.ucsd.edu/static/models/iYO844.json",
+    "source": "https://bigg.ucsd.edu/models/iYO844",
+    "retrieved_utc": "2026-12-22T09:12:20.986883+00:00",
+    "status": "downloaded",
+    "bytes": 1646638,
+    "sha256": "77d071d179ebecfe59fa16db1ef112391070e0b05c8e18421d89ab1c51af9855"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "BiGG/iNF517.json",
+    "url": "https://bigg.ucsd.edu/static/models/iNF517.json",
+    "source": "https://bigg.ucsd.edu/models/iNF517",
+    "retrieved_utc": "2026-12-22T09:12:21.022190+00:00",
+    "status": "downloaded",
+    "bytes": 914348,
+    "sha256": "b441089ef21a388ec605215a13824cd6b59e422a87a282f147f589cd94a0ef6d"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "BiGG/iMM904.json",
+    "url": "https://bigg.ucsd.edu/static/models/iMM904.json",
+    "source": "https://bigg.ucsd.edu/models/iMM904",
+    "retrieved_utc": "2026-12-22T09:12:21.038335+00:00",
+    "status": "downloaded",
+    "bytes": 1919345,
+    "sha256": "1f7c573c2cf3da104fe48c49d6ae8e5a4a3472e7dc03c173c660e8bd9bb2557f"
+  },
+  {
+    "role": "model index",
+    "file": "BiGG/models.json",
+    "url": "https://bigg.ucsd.edu/api/v2/models",
+    "source": "https://bigg.ucsd.edu/",
+    "retrieved_utc": "2026-12-22T09:12:21.098570+00:00",
+    "status": "downloaded",
+    "bytes": 15129,
+    "sha256": "bb833d94075004f1875ca3e9c423262383c2a267525e9f9d5f5703ef482b4e53"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "yeast-GEM/yeast-GEM.xml",
+    "url": "https://raw.githubusercontent.com/SysBioChalmers/yeast-GEM/v9.1.1/model/yeast-GEM.xml",
+    "source": "https://github.com/SysBioChalmers/yeast-GEM",
+    "retrieved_utc": "2026-12-22T09:12:21.168856+00:00",
+    "status": "downloaded",
+    "bytes": 11568534,
+    "sha256": "30842b15eefb0ef7e36cbdea86a9efddfacf69a871c8b054165faa9af9f6c8eb"
+  },
+  {
+    "role": "curated metabolic model",
+    "file": "Yarrowia/iYali.xml",
+    "url": "https://raw.githubusercontent.com/SysBioChalmers/Yarrowia_lipolytica_W29-GEM/8e08e807cad59e265d751f0e2357f5af0ba30e67/model/iYali.xml",
+    "source": "https://github.com/SysBioChalmers/Yarrowia_lipolytica_W29-GEM",
+    "retrieved_utc": "2026-12-22T09:12:22.173750+00:00",
+    "status": "downloaded",
+    "bytes": 3721334,
+    "sha256": "c0b54165301bfba7edc7083efee1106309f049494f3a3f35fb436306d4fc86ae"
+  },
+  {
+    "role": "experimental production",
+    "file": "ART/Limonene_data_for_ART.csv",
+    "url": "https://raw.githubusercontent.com/JBEI/ART/ef660900d0419274e161b48bf7d90b25a10d4577/data/Limonene_data_for_ART.csv",
+    "source": "https://art.lbl.gov/tutorials",
+    "retrieved_utc": "2026-12-22T09:12:22.175997+00:00",
+    "status": "downloaded",
+    "bytes": 80417,
+    "sha256": "92f9a9cf766175afca652c197960a34bb91b358ef5da0ab90c083c57f40df5c1"
+  },
+  {
+    "role": "literature strain design index",
+    "file": "ELISER/ELISER_DB_v3.csv",
+    "url": "https://raw.githubusercontent.com/emarquezz/ELISER-StrainDesignDB/160ebdb308bcad525eab32f75963452c5551ef8c/files/Output/ELISER_DB_v3.csv",
+    "source": "https://github.com/emarquezz/ELISER-StrainDesignDB",
+    "retrieved_utc": "2026-12-22T09:12:22.312701+00:00",
+    "status": "downloaded",
+    "bytes": 3342816,
+    "sha256": "0b5b25d6002c5d0e59438f97cd8a35bc9ad0f00b12ab57efc33fa1081a325eab"
+  },
+  {
+    "role": "draft model index",
+    "file": "EMBL/model_list.tsv",
+    "url": "https://raw.githubusercontent.com/cdanielmachado/embl_gems/260d0f133802adbc151de4d7b14fb34722e1d9f4/model_list.tsv",
+    "source": "https://github.com/cdanielmachado/embl_gems",
+    "retrieved_utc": "2026-12-22T09:12:22.425820+00:00",
+    "status": "downloaded",
+    "bytes": 732267,
+    "sha256": "721acc2404b482eb29cbe93fce8845ec7713e41010cd92c542d74a69476f328b"
+  },
+  {
+    "role": "identifier mapping",
+    "file": "ModelSEED/compounds.tsv",
+    "url": "https://raw.githubusercontent.com/ModelSEED/ModelSEEDDatabase/76aa70f9c370b2f016221c6e00bbbfc960c5dc2f/Biochemistry/compounds.tsv",
+    "source": "https://github.com/ModelSEED/ModelSEEDDatabase",
+    "retrieved_utc": "2026-12-22T09:12:23.046163+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "role": "identifier mapping",
+    "file": "ModelSEED/reactions.tsv",
+    "url": "https://raw.githubusercontent.com/ModelSEED/ModelSEEDDatabase/76aa70f9c370b2f016221c6e00bbbfc960c5dc2f/Biochemistry/reactions.tsv",
+    "source": "https://github.com/ModelSEED/ModelSEEDDatabase",
+    "retrieved_utc": "2026-12-22T09:12:23.079646+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "role": "production evidence / source list",
+    "file": "Oyetunde/S1.xlsx",
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0210558.s001",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210558",
+    "retrieved_utc": "2026-12-22T09:13:05.003088+00:00",
+    "status": "downloaded",
+    "bytes": 31113,
+    "sha256": "508e05b179d9d9b1e4f58291534b521a6958204e8ccf1d1903f8349b965d2d2e"
+  },
+  {
+    "role": "production evidence / mirror",
+    "file": "Oyetunde/Oyetunde_et_al_data.xlsx",
+    "url": "https://raw.githubusercontent.com/adfdzly/ml-batch-fermentation/main/Dataset/Oyetunde_et_al_data.xlsx",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210558",
+    "retrieved_utc": "2026-12-22T09:13:05.003751+00:00",
+    "status": "downloaded",
+    "bytes": 370313,
+    "sha256": "418f20f950638909de98cdab69fd86e258c385470ac815f1d304ee4048a3c9ac",
+    "verified_pinned_url": "https://raw.githubusercontent.com/adfdzly/ml-batch-fermentation/f8ffb5dc1162328150c11288e430caf4dee83f90/Dataset/Oyetunde_et_al_data.xlsx"
+  },
+  {
+    "role": "experimental context",
+    "file": "NOMAD/batch_experiments_biomass.csv",
+    "url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/master/ME-p-coumaric-acid/data/batch_experiments_biomass.csv",
+    "source": "https://doi.org/10.5281/zenodo.15721286",
+    "retrieved_utc": "2026-12-22T09:13:05.004518+00:00",
+    "status": "downloaded",
+    "bytes": 2564,
+    "sha256": "e31fa58fe0acc46e04d24a8d149dc8fac82cddb4b8d316bd3d93c4911df18575",
+    "verified_pinned_url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/68b792a88e741db4877513d1a0b98f5da6fd3b28/ME-p-coumaric-acid/data/batch_experiments_biomass.csv"
+  },
+  {
+    "role": "experimental context",
+    "file": "NOMAD/batch_experiments_glucose.csv",
+    "url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/master/ME-p-coumaric-acid/data/batch_experiments_glucose.csv",
+    "source": "https://doi.org/10.5281/zenodo.15721286",
+    "retrieved_utc": "2026-12-22T09:13:05.004844+00:00",
+    "status": "downloaded",
+    "bytes": 1120,
+    "sha256": "d79b83004777dd532ffe47aff7c5e7a8eb1d62c030c4bbe5499e91c6c1812d54",
+    "verified_pinned_url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/68b792a88e741db4877513d1a0b98f5da6fd3b28/ME-p-coumaric-acid/data/batch_experiments_glucose.csv"
+  },
+  {
+    "role": "experimental context",
+    "file": "NOMAD/batch_experiments_pca.csv",
+    "url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/master/ME-p-coumaric-acid/data/batch_experiments_pca.csv",
+    "source": "https://doi.org/10.5281/zenodo.15721286",
+    "retrieved_utc": "2026-12-22T09:13:05.005179+00:00",
+    "status": "downloaded",
+    "bytes": 2369,
+    "sha256": "6219387b62d80666f2c7f94a798e4dc04d385db840edffcbffebdea123662fe0",
+    "verified_pinned_url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/68b792a88e741db4877513d1a0b98f5da6fd3b28/ME-p-coumaric-acid/data/batch_experiments_pca.csv"
+  },
+  {
+    "role": "experimental context",
+    "file": "NOMAD/ST10284_cons_relations_annotated.csv",
+    "url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/master/ME-p-coumaric-acid/data/ST10284_cons_relations_annotated.csv",
+    "source": "https://doi.org/10.5281/zenodo.15721286",
+    "retrieved_utc": "2026-12-22T09:13:05.005723+00:00",
+    "status": "downloaded",
+    "bytes": 19097,
+    "sha256": "5393187c902705c7e89420a74ab3ca41033035ffa7a69dfc1612bbff0f216a55",
+    "verified_pinned_url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/68b792a88e741db4877513d1a0b98f5da6fd3b28/ME-p-coumaric-acid/data/ST10284_cons_relations_annotated.csv"
+  },
+  {
+    "role": "experimental context",
+    "file": "NOMAD/reaction_ec_pairing.csv",
+    "url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/master/ME-p-coumaric-acid/data/reaction_ec_pairing.csv",
+    "source": "https://doi.org/10.5281/zenodo.15721286",
+    "retrieved_utc": "2026-12-22T09:13:05.018087+00:00",
+    "status": "downloaded",
+    "bytes": 20902,
+    "sha256": "971ad3530b81e41acf35f2cb7fe27aa47a56ad0357d1e0a0b2f531b68d155b8b",
+    "verified_pinned_url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/68b792a88e741db4877513d1a0b98f5da6fd3b28/ME-p-coumaric-acid/data/reaction_ec_pairing.csv"
+  },
+  {
+    "role": "metabolic model",
+    "file": "NOMAD/constraint_based_model_scaffold.json",
+    "url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/master/ME-p-coumaric-acid/models/constraint_based_model_scaffold.json",
+    "source": "https://doi.org/10.5281/zenodo.15721286",
+    "retrieved_utc": "2026-12-22T09:13:05.060260+00:00",
+    "status": "downloaded",
+    "bytes": 2189470,
+    "sha256": "a4bad42f8c208fd9d40b0f65f11ef1d300e28158edb133534ed452a3125b9781",
+    "verified_pinned_url": "https://raw.githubusercontent.com/EPFL-LCSB/NOMAD/68b792a88e741db4877513d1a0b98f5da6fd3b28/ME-p-coumaric-acid/models/constraint_based_model_scaffold.json"
+  },
+  {
+    "role": "literature strain design evidence",
+    "file": "LASER/parsed_LASER_DB.json",
+    "url": "https://raw.githubusercontent.com/emarquezz/ELISER-StrainDesignDB/160ebdb308bcad525eab32f75963452c5551ef8c/files/Input/LASER/parsed_LASER_DB.json",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5779719/",
+    "retrieved_utc": "2026-12-22T09:13:05.501532+00:00",
+    "status": "downloaded",
+    "bytes": 1721838,
+    "sha256": "e91c11409a8398d052decba69dd843d0eb3438d7b6cec7d55456e2eeed4893d1"
+  },
+  {
+    "role": "identifier mapping",
+    "file": "ModelSEED/Compounds_Aliases.tsv",
+    "url": "https://raw.githubusercontent.com/ModelSEED/ModelSEEDDatabase/76aa70f9c370b2f016221c6e00bbbfc960c5dc2f/Biochemistry/Provenance/Archived_Files/Compounds_Aliases.tsv",
+    "source": "https://github.com/ModelSEED/ModelSEEDDatabase",
+    "retrieved_utc": "2026-12-22T09:13:05.507574+00:00",
+    "status": "downloaded",
+    "bytes": 3109758,
+    "sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+  },
+  {
+    "role": "identifier mapping",
+    "file": "ModelSEED/Reactions_Aliases.tsv",
+    "url": "https://raw.githubusercontent.com/ModelSEED/ModelSEEDDatabase/76aa70f9c370b2f016221c6e00bbbfc960c5dc2f/Biochemistry/Provenance/Archived_Files/Reactions_Aliases.tsv",
+    "source": "https://github.com/ModelSEED/ModelSEEDDatabase",
+    "retrieved_utc": "2026-12-22T09:13:05.543524+00:00",
+    "status": "downloaded",
+    "bytes": 4144788,
+    "sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+  },
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/legacy_mcf_mcf.tsv",
+    "url": "https://mcf.lifesynther.com/downloads/mcf_mcf.tsv",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:13:05.544456+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "role": "production evidence",
+    "file": "MCF2Chem/legacy_mcf_mcf.jsonl",
+    "url": "https://mcf.lifesynther.com/downloads/mcf_mcf.jsonl",
+    "source": "https://mcf.computbiol.com/downloads.html",
+    "retrieved_utc": "2026-12-22T09:13:05.558453+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "role": "production evidence / original linked workbook",
+    "file": "Oyetunde/Supp1_d.xlsx",
+    "url": "https://tang.eece.wustl.edu/Supp1_d.xlsx",
+    "source": "https://doi.org/10.1371/journal.pone.0210558.s001",
+    "retrieved_utc": "2026-12-22T09:13:42.588689+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "role": "production evidence / original linked workbook",
+    "file": "Oyetunde/Supp1_d.xlsx",
+    "url": "http://tang.eece.wustl.edu/Supp1_d.xlsx",
+    "source": "https://doi.org/10.1371/journal.pone.0210558.s001",
+    "retrieved_utc": "2026-12-22T09:13:43.170429+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "role": "reference genome and annotations",
+    "file": "NCBI/Ecoli_K12_GCF_000005845.2.zip",
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000005845.2/download?include_annotation_type=GENOME_FASTA&include_annotation_type=PROT_FASTA&include_annotation_type=GENOME_GFF",
+    "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000005845.2/",
+    "retrieved_utc": "2026-12-22T09:14:09.066573+00:00",
+    "archive_files": [
+      "README.md",
+      "ncbi_dataset/data/assembly_data_report.jsonl",
+      "ncbi_dataset/data/GCF_000005845.2/GCF_000005845.2_ASM584v2_genomic.fna",
+      "ncbi_dataset/data/GCF_000005845.2/genomic.gff",
+      "ncbi_dataset/data/GCF_000005845.2/protein.faa",
+      "ncbi_dataset/data/dataset_catalog.json",
+      "md5sum.txt"
+    ],
+    "status": "downloaded",
+    "bytes": 2673870,
+    "sha256": "12be463b03adf836122fa627c4319e70015944e5602953e84586e147356857a5"
+  },
+  {
+    "role": "reference genome and annotations",
+    "file": "NCBI/Yeast_S288C_GCF_000146045.2.zip",
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000146045.2/download?include_annotation_type=GENOME_FASTA&include_annotation_type=PROT_FASTA&include_annotation_type=GENOME_GFF",
+    "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146045.2/",
+    "retrieved_utc": "2026-12-22T09:14:09.067164+00:00",
+    "archive_files": [
+      "README.md",
+      "ncbi_dataset/data/assembly_data_report.jsonl",
+      "ncbi_dataset/data/GCF_000146045.2/GCF_000146045.2_R64_genomic.fna",
+      "ncbi_dataset/data/GCF_000146045.2/genomic.gff",
+      "ncbi_dataset/data/GCF_000146045.2/protein.faa",
+      "ncbi_dataset/data/dataset_catalog.json",
+      "md5sum.txt"
+    ],
+    "status": "downloaded",
+    "bytes": 7899582,
+    "sha256": "aa55b8e094b4738e45eda4f325b19c2bed98b73c92615dbc75181479b67d1529"
+  },
+  {
+    "role": "reference genome and annotations",
+    "file": "NCBI/Bsubtilis_168_GCF_000009045.1.zip",
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000009045.1/download?include_annotation_type=GENOME_FASTA&include_annotation_type=PROT_FASTA&include_annotation_type=GENOME_GFF",
+    "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000009045.1/",
+    "retrieved_utc": "2026-12-22T09:14:09.067703+00:00",
+    "archive_files": [
+      "README.md",
+      "ncbi_dataset/data/assembly_data_report.jsonl",
+      "ncbi_dataset/data/GCF_000009045.1/GCF_000009045.1_ASM904v1_genomic.fna",
+      "ncbi_dataset/data/GCF_000009045.1/genomic.gff",
+      "ncbi_dataset/data/GCF_000009045.1/protein.faa",
+      "ncbi_dataset/data/dataset_catalog.json",
+      "md5sum.txt"
+    ],
+    "status": "downloaded",
+    "bytes": 2641944,
+    "sha256": "b36f5ea8d90e25866bc5725bbf1c0a37541064bd58638e01244e40d8fb1e8c53"
+  },
+  {
+    "role": "reference genome and annotations",
+    "file": "NCBI/Pputida_KT2440_GCF_000007565.2.zip",
+    "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000007565.2/download?include_annotation_type=GENOME_FASTA&include_annotation_type=PROT_FASTA&include_annotation_type=GENOME_GFF",
+    "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000007565.2/",
+    "retrieved_utc": "2026-12-22T09:14:09.068170+00:00",
+    "archive_files": [
+      "README.md",
+      "ncbi_dataset/data/assembly_data_report.jsonl",
+      "ncbi_dataset/data/GCF_000007565.2/GCF_000007565.2_ASM756v2_genomic.fna",
+      "ncbi_dataset/data/GCF_000007565.2/genomic.gff",
+      "ncbi_dataset/data/GCF_000007565.2/protein.faa",
+      "ncbi_dataset/data/dataset_catalog.json",
+      "md5sum.txt"
+    ],
+    "status": "downloaded",
+    "bytes": 3471069,
+    "sha256": "b184908bb4eee75095721438792f0d4b2c9161a0bf80362b79e528c147c07f86"
+  },
+  {
+    "role": "proteomics sample metadata",
+    "file": "PRIDE/PXD000498.sdrf.tsv",
+    "url": "https://raw.githubusercontent.com/bigbio/sdrf-annotated-datasets/refs/heads/master/datasets/PXD000498/PXD000498.sdrf.tsv",
+    "source": "https://proteomecentral.proteomexchange.org/ui?pxid=PXD000498",
+    "retrieved_utc": "2026-12-22T09:14:09.068366+00:00",
+    "status": "blocked",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "role": "primary measured production data",
+    "file": "Marionette/ao2c00483_si_002.xlsx",
+    "url": "https://ndownloader.figshare.com/files/35315749",
+    "source": "https://doi.org/10.1021/acsomega.2c00483.s002",
+    "retrieved_utc": "2026-12-22T09:31:54.924690+00:00",
+    "status": "downloaded",
+    "bytes": 73793,
+    "sha256": "9452917dba66045d1f284c089565ce5757c9a6b26362bb98279629ce56aa45bf",
+    "publisher_md5": "f8ad9107b32a5280532c2976568dff39",
+    "license": {
+      "value": 10,
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  },
+  {
+    "role": "publisher dataset metadata",
+    "file": "Marionette/figshare_metadata.json",
+    "url": "https://api.figshare.com/v2/articles/19896280",
+    "source": "https://doi.org/10.1021/acsomega.2c00483.s002",
+    "retrieved_utc": "2026-12-22T09:31:54.924690+00:00",
+    "status": "downloaded",
+    "bytes": 8080,
+    "sha256": "bc273e8671259549a85f4b27c24f09e6e46004a9729a57e564d564a29ad30683",
+    "license": {
+      "value": 10,
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  }
+]

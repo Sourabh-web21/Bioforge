@@ -1,8 +1,14 @@
 # Bioforge
 
-**Interactive workbench:** run `& ./.venv/Scripts/python.exe -m bioforge_ui` and open **http://127.0.0.1:8765**. On Windows, `./Start-Bioforge.ps1` starts the local server and opens your browser. The interface provides nutrient and knockout controls, executed FBA/pFBA/FVA calculations, a rotatable 3D reaction map, the frozen reporter predictors, evidence pages, and a downloadable run notebook. See the [UI guide](docs/ui_guide.md), [design and image credits](docs/ui_design.md), and [UI verification](docs/ui_validation_report.md).
+**Project planning and progress** — [development roadmap](docs/roadmap.md) and [living progress tracker](docs/progress.md). These record the final research goal, milestones, current priorities, completed work, evidence, blockers and decision history.
 
-![Bioforge metabolic workbench](results/ui/workbench-desktop.png)
+**M0–M1 completed:** [completion report](docs/m0_m1_report.md). The archived reporter benchmark is operational again, and the first production protocol is frozen for 81 distinct limonene induction profiles from one E. coli study. See the [protocol](data/production_v1/protocol.json) and [audit](data/production_v1/audit.json) for its scope, source terms, data quality, group assignments and limitations. Production model training is part of the subsequent milestones.
+
+**M2 completed:** [biological data foundation](docs/m2_foundation.md). The versioned registry supports iML1515, iJN1463 and the archived yeast reconstruction. The limonene dataset uses a common experiment schema, verified identifier mappings and the frozen profile partitions, with final labels withheld. The registry-backed CLI is available through `uv run --locked python -m bioforge.foundation` after data recovery and the `build` subcommand.
+
+**Interactive workbench:** run `uv run --locked python -m bioforge_ui` and open **http://127.0.0.1:8765**. On Windows, `./Start-Bioforge.ps1` synchronizes the UV-managed environment, starts the local server and opens your browser. Guided mode provides example settings, readable simulation results, trade-off charts and contextual explanations. Detailed mode expands the scientific controls and evidence. Both provide nutrient and knockout controls, executed FBA/pFBA/FVA calculations, a rotatable 3D reaction map, the frozen reporter predictors, evidence pages, and a downloadable run notebook. See the [UI guide](docs/ui_guide.md), [design and image credits](docs/ui_design.md), [current browser checks](results/ui_guided/browser_validation.json), and [archived UI verification](docs/ui_validation_report.md).
+
+![Bioforge guided metabolic workbench](results/ui_guided/workbench-desktop.png)
 
 Reference microscopy imagery supplies species context. The 3D network is a schematic model view, not physical whole-cell dynamics. Explanatory overlays distinguish flux, growth, reporter fluorescence, uncertainty, and measured production. The original scientific limitations remain visible.
 
@@ -16,12 +22,14 @@ The source yeast GEM runs FBA, pFBA, selected FVA, perturbations, a production e
 
 Read the [validation report](docs/validation_report.md), [dataset decisions](docs/dataset_decisions.md), [biology guide](docs/biology_for_beginners.md), [leakage audit](docs/leakage_audit.md), [methods and metrics](docs/methods_and_metrics.md), [model card](docs/model_card.md), [related work](docs/related_work.md) and [reproduction instructions](docs/reproducibility.md). Original catalogues under outputs/ were preserved.
 
-Quick start in PowerShell, with the existing environment:
+Quick start in PowerShell with [UV](https://docs.astral.sh/uv/getting-started/installation/) and the tested Python 3.14 series. UV manages the local `.venv` using the committed [lockfile](uv.lock).
 
 ```powershell
-& ./.venv/Scripts/python.exe -m bioforge all
-& ./.venv/Scripts/python.exe -m pytest -q
+uv sync --locked --all-groups
+uv run --locked python -m bioforge_ui
 ```
+
+To restore the data and verify the current benchmark, see the [reproducibility guide](docs/reproducibility.md). Run the Python tests with `uv run --locked python -m pytest -q` after restoring the required raw inputs.
 
 Fresh installation/data acquisition and bounded MEMOTE commands are in the reproduction guide. No paid API key is required. Dependencies and raw files are bounded; no large omics or pretrained-weight download is needed. The CLI supports audit, metabolic, train, infer, score, replay, reason and plot separately. Eligible checkpoints live under results/checkpoints; raw source data are under data/raw and excluded from Git. File-level licensing restrictions and uncertainties are retained in data/dataset_decisions.json.
 

@@ -1,0 +1,461 @@
+{
+  "$defs": {
+    "Organism": {
+      "additionalProperties": false,
+      "properties": {
+        "scientific_name": {
+          "title": "Scientific Name",
+          "type": "string"
+        },
+        "taxon_id": {
+          "exclusiveMinimum": 0,
+          "title": "Taxon Id",
+          "type": "integer"
+        },
+        "strain": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Strain"
+        },
+        "assembly_accession": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Assembly Accession"
+        },
+        "parent_reference_strain": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Parent Reference Strain"
+        },
+        "parent_reference_taxon_id": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Reference Taxon Id"
+        },
+        "parent_reference_assembly": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Parent Reference Assembly"
+        },
+        "identity_evidence": {
+          "title": "Identity Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scientific_name",
+        "taxon_id",
+        "strain",
+        "assembly_accession",
+        "parent_reference_strain",
+        "parent_reference_assembly",
+        "identity_evidence"
+      ],
+      "title": "Organism",
+      "type": "object"
+    },
+    "Outcome": {
+      "additionalProperties": false,
+      "properties": {
+        "outcome_type": {
+          "enum": [
+            "assay_concentration",
+            "growth_rate",
+            "metabolic_flux",
+            "reporter_slope"
+          ],
+          "title": "Outcome Type",
+          "type": "string"
+        },
+        "measurement_kind": {
+          "enum": [
+            "measured",
+            "estimated",
+            "simulated"
+          ],
+          "title": "Measurement Kind",
+          "type": "string"
+        },
+        "quantity": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "measurement_time": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Quantity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "time_basis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Time Basis"
+        },
+        "measurement_basis": {
+          "title": "Measurement Basis",
+          "type": "string"
+        }
+      },
+      "required": [
+        "outcome_type",
+        "measurement_kind",
+        "quantity",
+        "measurement_time",
+        "time_basis",
+        "measurement_basis"
+      ],
+      "title": "Outcome",
+      "type": "object"
+    },
+    "Product": {
+      "additionalProperties": false,
+      "properties": {
+        "original_name": {
+          "title": "Original Name",
+          "type": "string"
+        },
+        "namespace": {
+          "title": "Namespace",
+          "type": "string"
+        },
+        "identifier": {
+          "title": "Identifier",
+          "type": "string"
+        },
+        "identity_scope": {
+          "title": "Identity Scope",
+          "type": "string"
+        },
+        "reference": {
+          "title": "Reference",
+          "type": "string"
+        }
+      },
+      "required": [
+        "original_name",
+        "namespace",
+        "identifier",
+        "identity_scope",
+        "reference"
+      ],
+      "title": "Product",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source_file": {
+          "title": "Source File",
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "source_sheet": {
+          "title": "Source Sheet",
+          "type": "string"
+        },
+        "source_row": {
+          "exclusiveMinimum": 0,
+          "title": "Source Row",
+          "type": "integer"
+        },
+        "source_doi": {
+          "title": "Source Doi",
+          "type": "string"
+        },
+        "source_version": {
+          "exclusiveMinimum": 0,
+          "title": "Source Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "source_file",
+        "source_sha256",
+        "source_sheet",
+        "source_row",
+        "source_doi",
+        "source_version"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Quantity": {
+      "additionalProperties": false,
+      "properties": {
+        "original_value": {
+          "title": "Original Value",
+          "type": "number"
+        },
+        "original_unit": {
+          "title": "Original Unit",
+          "type": "string"
+        },
+        "standardized_value": {
+          "title": "Standardized Value",
+          "type": "number"
+        },
+        "standardized_unit": {
+          "title": "Standardized Unit",
+          "type": "string"
+        },
+        "conversion_factor": {
+          "title": "Conversion Factor",
+          "type": "number"
+        }
+      },
+      "required": [
+        "original_value",
+        "original_unit",
+        "standardized_value",
+        "standardized_unit",
+        "conversion_factor"
+      ],
+      "title": "Quantity",
+      "type": "object"
+    },
+    "ReportedCondition": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Unit"
+        },
+        "interpretation": {
+          "title": "Interpretation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "value",
+        "unit",
+        "interpretation"
+      ],
+      "title": "ReportedCondition",
+      "type": "object"
+    },
+    "StudyContext": {
+      "additionalProperties": false,
+      "properties": {
+        "study_id": {
+          "title": "Study Id",
+          "type": "string"
+        },
+        "paper_doi": {
+          "title": "Paper Doi",
+          "type": "string"
+        },
+        "dataset_doi": {
+          "title": "Dataset Doi",
+          "type": "string"
+        },
+        "organism": {
+          "$ref": "#/$defs/Organism"
+        },
+        "genetic_context": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Genetic Context",
+          "type": "array"
+        },
+        "medium": {
+          "title": "Medium",
+          "type": "string"
+        },
+        "conditions": {
+          "items": {
+            "$ref": "#/$defs/ReportedCondition"
+          },
+          "title": "Conditions",
+          "type": "array"
+        },
+        "product": {
+          "$ref": "#/$defs/Product"
+        },
+        "prediction_moment": {
+          "title": "Prediction Moment",
+          "type": "string"
+        },
+        "license": {
+          "title": "License",
+          "type": "string"
+        }
+      },
+      "required": [
+        "study_id",
+        "paper_doi",
+        "dataset_doi",
+        "organism",
+        "genetic_context",
+        "medium",
+        "conditions",
+        "product",
+        "prediction_moment",
+        "license"
+      ],
+      "title": "StudyContext",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "benchmark_id": {
+      "title": "Benchmark Id",
+      "type": "string"
+    },
+    "context": {
+      "$ref": "#/$defs/StudyContext"
+    },
+    "design_id": {
+      "title": "Design Id",
+      "type": "string"
+    },
+    "observation_id": {
+      "title": "Observation Id",
+      "type": "string"
+    },
+    "biological_replicate_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Biological Replicate Id"
+    },
+    "batch_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Batch Id"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "calibration",
+        "final_test"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "inputs": {
+      "additionalProperties": {
+        "$ref": "#/$defs/Quantity"
+      },
+      "title": "Inputs",
+      "type": "object"
+    },
+    "outcome": {
+      "$ref": "#/$defs/Outcome"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    }
+  },
+  "required": [
+    "record_id",
+    "benchmark_id",
+    "context",
+    "design_id",
+    "observation_id",
+    "biological_replicate_id",
+    "batch_id",
+    "split",
+    "inputs",
+    "outcome",
+    "provenance"
+  ],
+  "title": "ExperimentRecord",
+  "type": "object"
+}

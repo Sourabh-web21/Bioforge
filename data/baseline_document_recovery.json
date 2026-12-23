@@ -1,0 +1,12 @@
+{
+  "file": "yeast_article.html",
+  "original_source": "https://www.nature.com/articles/s41467-020-17910-1",
+  "original_sha256": "2505a46ba2f0211b4f4a56b32e23f390aab9b30007fa88e38c2316596db54890",
+  "recovered_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7519671/",
+  "recovered_file": "recovered/yeast_article.html",
+  "recovered_sha256": "30153b81538c1a095a2c6e081277b122ace2adc0f9b64b1d05a9de8b96685b61",
+  "bytes": 275394,
+  "retrieved_utc": "2026-12-22T09:33:15.656396+00:00",
+  "status": "original publisher HTML unavailable; alternate primary text for same DOI verified",
+  "role": "primary paper documentary evidence, not a numerical training or simulation input"
+}

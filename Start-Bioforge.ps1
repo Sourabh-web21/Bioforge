@@ -2,9 +2,6 @@ param([int]$Port = 8765)
 $ErrorActionPreference = 'Stop'
 $taskRoot = $PSScriptRoot
 $taskPython = Join-Path $taskRoot '.venv\Scripts\python.exe'
-if (-not (Test-Path -LiteralPath $taskPython)) {
-    throw 'Create the local Python environment first. See docs/ui_guide.md for installation commands.'
-}
 $taskUrl = "http://127.0.0.1:$Port"
 $taskReady = $false
 try {
@@ -12,6 +9,14 @@ try {
     $taskReady = $taskHealth.service -eq 'Bioforge local workbench'
 } catch { }
 if (-not $taskReady) {
+    $taskUv = Get-Command uv -CommandType Application -ErrorAction SilentlyContinue
+    if (-not $taskUv) {
+        throw 'Install UV first. See docs/ui_guide.md for installation commands.'
+    }
+    & $taskUv.Source sync --project $taskRoot --locked --inexact
+    if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $taskPython)) {
+        throw 'UV could not synchronize the local environment. Check the output above.'
+    }
     $taskLogDir = Join-Path $taskRoot 'runs\ui'
     New-Item -ItemType Directory -Force -Path $taskLogDir | Out-Null
     $taskProcess = Start-Process -FilePath $taskPython -ArgumentList '-m','bioforge_ui','--port',$Port -WorkingDirectory $taskRoot -WindowStyle Hidden -RedirectStandardOutput (Join-Path $taskLogDir 'server_stdout.log') -RedirectStandardError (Join-Path $taskLogDir 'server_stderr.log') -PassThru

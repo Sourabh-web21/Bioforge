@@ -1,0 +1,4013 @@
+{
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "rows": [
+    {
+      "source_row": 2,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 3,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 4,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 5,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 6,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 7,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 8,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 9,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 10,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 11,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 12,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 13,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 14,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 15,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 16,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 17,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 18,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 19,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 20,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 21,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 22,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 23,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 24,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 25,
+      "design_id": null,
+      "decision": "positive-control construct excluded"
+    },
+    {
+      "source_row": 26,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 27,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 28,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 29,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 30,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 31,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 32,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 33,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 34,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 35,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 36,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 37,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 38,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 39,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 40,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 41,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 42,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 43,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 44,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 45,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 46,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 47,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 48,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 49,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 50,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 51,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 52,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 53,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 54,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 55,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 56,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 57,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 58,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 59,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 60,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 61,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 62,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 63,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 64,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 65,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 66,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 67,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 68,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 69,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 70,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 71,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 72,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 73,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 74,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 75,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 76,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 77,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 78,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 79,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 80,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 81,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 82,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 83,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 84,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 85,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 86,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 87,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 88,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 89,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 90,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 91,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 92,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 93,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 94,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 95,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 96,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 97,
+      "decision": "eligible",
+      "design_id": "MVA-2-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 98,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 99,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 100,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 101,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 102,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 103,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 104,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 105,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 106,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 107,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 108,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 109,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 110,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 111,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 112,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 113,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 114,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 115,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 116,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 117,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 118,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 119,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 120,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 121,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 122,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 123,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 124,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 125,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 126,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 127,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 128,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 129,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 130,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 131,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 132,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 133,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 134,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 135,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 136,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 137,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 138,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 139,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 140,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 141,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 142,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 143,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 144,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 145,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 146,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 147,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 148,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 149,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 150,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 151,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 152,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 153,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 154,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 155,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 156,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 157,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 158,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 159,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 160,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 161,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 162,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 163,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 164,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 165,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 166,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 167,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 168,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 169,
+      "decision": "eligible",
+      "design_id": "MVA-2-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 170,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 171,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 172,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 173,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 174,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 175,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 176,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 177,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 178,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 179,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 180,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 181,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 182,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 183,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 184,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 185,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 186,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 187,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 188,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 189,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 190,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 191,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 192,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 193,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 194,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 195,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 196,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 197,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 198,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 199,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 200,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 201,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 202,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 203,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 204,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 205,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 206,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 207,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 208,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 209,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 210,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 211,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 212,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 213,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 214,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 215,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 216,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 217,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 218,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 219,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 220,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 221,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 222,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 223,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 224,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 225,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 226,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 227,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 228,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 229,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 230,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 231,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 232,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 233,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 234,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 235,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 236,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 237,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 238,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 239,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 240,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 241,
+      "decision": "eligible",
+      "design_id": "MVA-2-500-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 242,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 243,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 244,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 245,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 246,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 247,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 248,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 249,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 250,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 251,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 252,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 253,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 254,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 255,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 256,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 257,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 258,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 259,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 260,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 261,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 262,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 263,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 264,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 265,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 266,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 267,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 268,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 269,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 270,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 271,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 272,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 273,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 274,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 275,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 276,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 277,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 278,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 279,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 280,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 281,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 282,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 283,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 284,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 285,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 286,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 287,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 288,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 289,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-5-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 290,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 291,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 292,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 293,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 294,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 295,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 296,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 297,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-25",
+      "split": "final_test"
+    },
+    {
+      "source_row": 298,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 299,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 300,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 301,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 302,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 303,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 304,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 305,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 306,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 307,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 308,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 309,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 310,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 311,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 312,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 313,
+      "decision": "eligible",
+      "design_id": "MVA-10-50-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 314,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 315,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 316,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 317,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 318,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 319,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 320,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 321,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 322,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 323,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 324,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 325,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 326,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 327,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 328,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 329,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 330,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 331,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 332,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 333,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 334,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 335,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 336,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 337,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 338,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 339,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 340,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 341,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 342,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 343,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 344,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 345,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 346,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 347,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 348,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 349,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 350,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 351,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 352,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 353,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 354,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 355,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 356,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 357,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 358,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 359,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 360,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 361,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 362,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 363,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 364,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 365,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 366,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 367,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 368,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 369,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 370,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 371,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 372,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 373,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 374,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 375,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 376,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 377,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 378,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 379,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 380,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 381,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 382,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 383,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 384,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 385,
+      "decision": "eligible",
+      "design_id": "MVA-10-200-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 386,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 387,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 388,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 389,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 390,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 391,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 392,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 393,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 394,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 395,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 396,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 397,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 398,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 399,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 400,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 401,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 402,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 403,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 404,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 405,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 406,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 407,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 408,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 409,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-2-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 410,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 411,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 412,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 413,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 414,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 415,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 416,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 417,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 418,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 419,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 420,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 421,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 422,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 423,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 424,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 425,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 426,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 427,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 428,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 429,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 430,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 431,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 432,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 433,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 434,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 435,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 436,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 437,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 438,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 439,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 440,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 441,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 442,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 443,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 444,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 445,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 446,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 447,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 448,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 449,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 450,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 451,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 452,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 453,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 454,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 455,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 456,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 457,
+      "decision": "eligible",
+      "design_id": "MVA-10-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 458,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 459,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 460,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 461,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 462,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 463,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 464,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 465,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 466,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 467,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 468,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 469,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 470,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 471,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 472,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 473,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 474,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 475,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 476,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 477,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 478,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 479,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 480,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 481,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-2-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 482,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 483,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 484,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 485,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 486,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 487,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 488,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 489,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 490,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 491,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 492,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 493,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 494,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 495,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 496,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 497,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 498,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 499,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 500,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 501,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 502,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 503,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 504,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 505,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 506,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 507,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 508,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 509,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 510,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 511,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 512,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 513,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 514,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 515,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 516,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 517,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 518,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 519,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 520,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 521,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 522,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 523,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 524,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 525,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 526,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 527,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 528,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 529,
+      "decision": "eligible",
+      "design_id": "MVA-50-50-20-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 530,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 531,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 532,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 533,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 534,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 535,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 536,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 537,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 538,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 539,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 540,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 541,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 542,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 543,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 544,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 545,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 546,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 547,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 548,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 549,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 550,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 551,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 552,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 553,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 554,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 555,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 556,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 557,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 558,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 559,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 560,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 561,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 562,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 563,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 564,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 565,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 566,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 567,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 568,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 569,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-100",
+      "split": "development"
+    },
+    {
+      "source_row": 570,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 571,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 572,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 573,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 574,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 575,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 576,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 577,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-5-200",
+      "split": "calibration"
+    },
+    {
+      "source_row": 578,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 579,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 580,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 581,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 582,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 583,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 584,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 585,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-25",
+      "split": "calibration"
+    },
+    {
+      "source_row": 586,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 587,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 588,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 589,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 590,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 591,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 592,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 593,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-100",
+      "split": "calibration"
+    },
+    {
+      "source_row": 594,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 595,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 596,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 597,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 598,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 599,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 600,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 601,
+      "decision": "eligible",
+      "design_id": "MVA-50-200-20-200",
+      "split": "final_test"
+    },
+    {
+      "source_row": 602,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 603,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 604,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 605,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 606,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 607,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 608,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 609,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-25",
+      "split": "development"
+    },
+    {
+      "source_row": 610,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 611,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 612,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 613,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 614,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 615,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 616,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 617,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-100",
+      "split": "development"
+    },
+    {
+      "source_row": 618,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 619,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 620,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 621,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 622,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 623,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 624,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 625,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-2-200",
+      "split": "development"
+    },
+    {
+      "source_row": 626,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 627,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 628,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 629,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 630,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 631,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 632,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 633,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-25",
+      "split": "development"
+    },
+    {
+      "source_row": 634,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 635,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 636,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 637,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 638,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 639,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 640,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 641,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-100",
+      "split": "final_test"
+    },
+    {
+      "source_row": 642,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 643,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 644,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 645,
+      "decision": "missing observation, excluded",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 646,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 647,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 648,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 649,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-5-200",
+      "split": "development"
+    },
+    {
+      "source_row": 650,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 651,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 652,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 653,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 654,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 655,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 656,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 657,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-25",
+      "split": "development"
+    },
+    {
+      "source_row": 658,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 659,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 660,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 661,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 662,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 663,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 664,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 665,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-100",
+      "split": "development"
+    },
+    {
+      "source_row": 666,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 667,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 668,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 669,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 670,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 671,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 672,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    },
+    {
+      "source_row": 673,
+      "decision": "eligible",
+      "design_id": "MVA-50-500-20-200",
+      "split": "development"
+    }
+  ]
+}

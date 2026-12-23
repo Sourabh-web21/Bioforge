@@ -11,3 +11,4 @@ tmp_price_edit/
 runs/
 data/prepared_yeast.mat
 results/ui/diagnostics/
+results/ui_guided/diagnostics/

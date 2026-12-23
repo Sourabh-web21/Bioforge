@@ -1,0 +1,41 @@
+{
+  "study_id": "marionette_limonene_2022",
+  "paper_doi": "10.1021/acsomega.2c00483",
+  "dataset_doi": "10.1021/acsomega.2c00483.s002",
+  "organism": {
+    "scientific_name": "Escherichia coli",
+    "taxon_id": 562,
+    "strain": "MG1655-derived engineered marionette strain carrying JBEI-6409-marionette-01",
+    "assembly_accession": null,
+    "parent_reference_strain": "E. coli K-12 MG1655",
+    "parent_reference_taxon_id": 511145,
+    "parent_reference_assembly": "GCF_000005845.2",
+    "identity_evidence": "Engineered strain and construct described by the study; reference assembly is a parent-background candidate, not a sequence accession for the engineered strain. https://doi.org/10.1021/acsomega.2c00483"
+  },
+  "genetic_context": [
+    "Engineered marionette strain derived from MG1655; the study reports removal of cat from its genome.",
+    "JBEI-6409-marionette-01 derived from the study's positive-control plasmid; four orthogonal inducible promoters regulate the heterologous production pathway.",
+    "Induction profile varies between designs. No measured enzyme activity or justified expression-to-flux relationship is supplied by the selected workbook."
+  ],
+  "medium": "Study-reported M9 medium supplemented with glucose, casamino acids, thiamine, salts and chloramphenicol. Model uptake bounds require separate condition mapping.",
+  "conditions": [
+    {"name":"culture medium","value":"M9 supplemented medium","unit":null,"interpretation":"Fixed study condition; see Materials and Methods of source paper."},
+    {"name":"glucose","value":1.0,"unit":"% as reported","interpretation":"Medium composition; percent basis retained as reported and not converted to an uptake rate."},
+    {"name":"casamino acids","value":0.2,"unit":"% as reported","interpretation":"Complex supplement retained as reported."},
+    {"name":"OD600 at induction","value":"0.80–1","unit":null,"interpretation":"Study protocol range, not a per-row observed predictor."},
+    {"name":"post-induction temperature","value":30,"unit":"degC","interpretation":"Fixed reported condition."},
+    {"name":"post-induction agitation","value":250,"unit":"rpm","interpretation":"Fixed reported condition; no oxygen uptake inferred."},
+    {"name":"dodecane overlay","value":20,"unit":"% as reported","interpretation":"Reported extraction overlay, concentration-volume basis for Table S2 cannot be assumed to be aqueous broth."},
+    {"name":"post-induction duration","value":48,"unit":"h","interpretation":"Measurement after the fixed induction duration."},
+    {"name":"batch/day identifier","value":null,"unit":null,"interpretation":"No row-linked batch/day identifier in Table S2."}
+  ],
+  "product": {
+    "original_name": "Limonene",
+    "namespace": "PubChem CID",
+    "identifier": "22311",
+    "identity_scope": "Connectivity-level limonene identity; the selected assay column does not establish stereochemistry. No model metabolite assigned.",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/compound/22311"
+  },
+  "prediction_moment": "Four planned inducer concentrations before the specified profile is tested under the fixed study protocol.",
+  "license": "CC BY-NC 4.0, publisher supplemental dataset version 1. Local noncommercial research; attribution and applicable conditions retained."
+}

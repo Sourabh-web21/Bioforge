@@ -1,0 +1,29 @@
+{
+  "uv_version": "uv 0.11.14 (3fdfdc7d4 2026-05-12 x86_64-pc-windows-msvc)",
+  "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": ".venv\\Scripts\\python.exe",
+  "python_constraint": "==3.14.*",
+  "uv_lock_sha256": "8fbda9389c05db448869971f289dd9697b0ad66d1479c5e05c4709bcd1b63bb8",
+  "historical_requirements_sha256": "5b4d4920e185003bb2dbc457ba218f7e0d2e356b085c0a8a3d8cb16e26ef8106",
+  "dependency_versions_verified": 115,
+  "all_locked_versions_match_archived_environment": true,
+  "all_installed_versions_match_lock": true,
+  "lock_check": "passed",
+  "sync_all_groups": "passed, all 115 existing packages retained at their previous versions",
+  "dependency_compatibility_check": "passed",
+  "launcher_powershell_syntax_and_uv_sync": "passed",
+  "frozen_production_audit": "re-executed successfully with unchanged outputs",
+  "historical_artifact_hashes_verified": 18,
+  "regression_tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "46",
+    "time": "10.036",
+    "timestamp": "2026-12-22T15:22:06.782491+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "warnings": "Two pre-existing dependency SWIG deprecation warnings emitted",
+  "new_training_or_scoring": false
+}

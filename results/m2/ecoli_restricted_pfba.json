@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "request": {
+    "model_id": "iML1515",
+    "objective": "growth",
+    "method": "pfba",
+    "glucose_cap": 5.0,
+    "oxygen_cap": null,
+    "include_fva": true,
+    "fva_fraction": 0.9
+  },
+  "model_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+  "organism": {
+    "name": "Escherichia coli K-12 MG1655",
+    "strain": "MG1655",
+    "taxon_id": 511145,
+    "assembly_accession": "GCF_000005845.2",
+    "source": "https://bigg.bio/models/iML1515"
+  },
+  "applicability": "Parent-background model candidate for the marionette study. Does not encode the engineered limonene system, measured study medium, or induction-to-enzyme-activity calibration.",
+  "medium_basis": "published model default with optional uptake restrictions",
+  "published_uptake_caps": {
+    "EX_ca2_e": 1000.0,
+    "EX_cl_e": 1000.0,
+    "EX_co2_e": 1000.0,
+    "EX_cobalt2_e": 1000.0,
+    "EX_cu2_e": 1000.0,
+    "EX_fe2_e": 1000.0,
+    "EX_fe3_e": 1000.0,
+    "EX_glc__D_e": 10.0,
+    "EX_h2o_e": 1000.0,
+    "EX_h_e": 1000.0,
+    "EX_k_e": 1000.0,
+    "EX_mg2_e": 1000.0,
+    "EX_mn2_e": 1000.0,
+    "EX_mobd_e": 1000.0,
+    "EX_na1_e": 1000.0,
+    "EX_nh4_e": 1000.0,
+    "EX_ni2_e": 1000.0,
+    "EX_o2_e": 1000.0,
+    "EX_pi_e": 1000.0,
+    "EX_sel_e": 1000.0,
+    "EX_slnt_e": 1000.0,
+    "EX_so4_e": 1000.0,
+    "EX_tungs_e": 1000.0,
+    "EX_zn2_e": 1000.0
+  },
+  "effective_uptake_caps": {
+    "EX_ca2_e": 1000.0,
+    "EX_cl_e": 1000.0,
+    "EX_co2_e": 1000.0,
+    "EX_cobalt2_e": 1000.0,
+    "EX_cu2_e": 1000.0,
+    "EX_fe2_e": 1000.0,
+    "EX_fe3_e": 1000.0,
+    "EX_glc__D_e": 5.0,
+    "EX_h2o_e": 1000.0,
+    "EX_h_e": 1000.0,
+    "EX_k_e": 1000.0,
+    "EX_mg2_e": 1000.0,
+    "EX_mn2_e": 1000.0,
+    "EX_mobd_e": 1000.0,
+    "EX_na1_e": 1000.0,
+    "EX_nh4_e": 1000.0,
+    "EX_ni2_e": 1000.0,
+    "EX_o2_e": 1000.0,
+    "EX_pi_e": 1000.0,
+    "EX_sel_e": 1000.0,
+    "EX_slnt_e": 1000.0,
+    "EX_so4_e": 1000.0,
+    "EX_tungs_e": 1000.0,
+    "EX_zn2_e": 1000.0
+  },
+  "applied_exchange_bounds": {
+    "glucose": {
+      "reaction_id": "EX_glc__D_e",
+      "original_bounds": [
+        -10.0,
+        1000.0
+      ],
+      "applied_bounds": [
+        -5.0,
+        1000.0
+      ],
+      "requested_uptake_cap": 5.0
+    },
+    "oxygen": {
+      "reaction_id": "EX_o2_e",
+      "original_bounds": [
+        -1000.0,
+        1000.0
+      ],
+      "applied_bounds": [
+        -1000.0,
+        1000.0
+      ],
+      "requested_uptake_cap": null
+    }
+  },
+  "objective_reaction": "BIOMASS_Ec_iML1515_core_75p37M",
+  "objective_unit": "1/h",
+  "exchange_flux_unit": "mmol/gDW/h",
+  "evidence": "model-supported computational scenario; measured accuracy is unassessed",
+  "limitations": [
+    "No experimental medium conversion, engineered pathway integration or production concentration estimate.",
+    "A mathematically feasible solution does not establish biological performance."
+  ],
+  "status": "optimal",
+  "growth": 0.42559605747735196,
+  "maximum_growth": 0.4255960574773465,
+  "numerical_consistency": {
+    "status": "optimal",
+    "max_abs_Sv": 1.4921397450962104e-13,
+    "max_bound_exceedance": 1.162187224365391e-16,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "exchange_fluxes": {
+    "glucose": -5.0,
+    "oxygen": -11.623006317467384,
+    "ammonium": -4.596401245090229
+  },
+  "exchange_ranges": [
+    {
+      "reaction_id": "EX_glc__D_e",
+      "minimum": -5.0,
+      "maximum": -4.528583333333378
+    },
+    {
+      "reaction_id": "EX_o2_e",
+      "minimum": -263.45916769860787,
+      "maximum": -9.979417402093654
+    },
+    {
+      "reaction_id": "EX_nh4_e",
+      "minimum": -7.489057416877433,
+      "maximum": -4.136761120581423
+    }
+  ]
+}

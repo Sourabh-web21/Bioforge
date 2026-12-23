@@ -2,8 +2,32 @@
 name = "bioforge-research"
 version = "0.1.0"
 description = "Auditable computational biology baselines"
-requires-python = ">=3.11"
-dependencies = ["cobra", "memote", "scikit-learn", "pandas", "numpy", "scipy", "matplotlib", "openpyxl", "joblib", "pydantic", "pytest"]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "cobra",
+    "memote",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "openpyxl",
+    "joblib",
+    "pydantic",
+]
+
+[dependency-groups]
+# Preserve the original research environment's authentication and testing tools.
+dev = ["cryptography", "pytest"]
+documents = ["pypdf", "pymupdf", "pymupdf4llm", "pymupdf-layout"]
+ui-dev = [
+    "playwright",
+]
+
+[tool.uv]
+# Both application modules run directly from the repository and use project data.
+package = false
+default-groups = ["dev", "documents"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

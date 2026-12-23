@@ -1,0 +1,178 @@
+{
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "inventory": {
+    "downloaded": 29,
+    "unsuccessful_requests": 12,
+    "bytes": 61260274
+  },
+  "candidate_profiles": {
+    "Oyetunde": {
+      "rows": 1209,
+      "finite_nonnegative_titer_rows": 1128,
+      "paper_ids_all": 107,
+      "paper_ids_with_titer": 101,
+      "products_with_titer": 31,
+      "exact_duplicate_rows": 0,
+      "missing_by_field": {
+        "paper_number": 0,
+        "product_name": 0,
+        "strain_background": 79,
+        "reactor_type": 129,
+        "media": 7,
+        "temp": 50,
+        "oxygen": 112,
+        "cs1": 18,
+        "cs_conc1": 34,
+        "strain_background_genotype": 121,
+        "genes_modified": 473,
+        "titer": 81,
+        "rate": 427,
+        "yield": 440,
+        "fermentation_time": 234
+      },
+      "publisher_title_ids": 71,
+      "mirror_title_ids": 71,
+      "matching_title_ids": 71,
+      "independent_eligible_training_groups": 0,
+      "decision": "Reject for v1. Paper-title concordance supports lineage of the mirror but cannot establish its measured cell-level values or measurement-versus-estimate status. Original workbook access returned 403. Revisit with original source or audited primary measurements."
+    },
+    "ART": {
+      "rows": 330,
+      "target_rows": 30,
+      "valid_target_rows": 30,
+      "unique_line_ids": 30,
+      "study_ids": 1,
+      "target_units": [
+        "mg/L"
+      ],
+      "missing_strain_field_rows": 330,
+      "duplicate_target_line_ids": 0,
+      "decision": "Retain as comparison lead: small DH1 study; line-level titer at 24h; protein abundances and OD are post-treatment; separate reuse terms and precise pre-treatment condition codes not resolved."
+    },
+    "NOMAD": {
+      "files": {
+        "batch_experiments_biomass.csv": {
+          "rows": 77,
+          "strain_ids": [
+            "ST10284",
+            "ST14186",
+            "ST14195",
+            "ST14201",
+            "ST14204",
+            "ST14205",
+            "ST14206",
+            "ST14207",
+            "ST14210",
+            "ST14211",
+            "ST14212"
+          ],
+          "rows_missing_any_column": 0,
+          "columns": [
+            "Time",
+            "Strain",
+            "Mean",
+            "SD"
+          ]
+        },
+        "batch_experiments_glucose.csv": {
+          "rows": 55,
+          "strain_ids": [
+            "ST10284",
+            "ST14186",
+            "ST14195",
+            "ST14201",
+            "ST14204",
+            "ST14205",
+            "ST14206",
+            "ST14207",
+            "ST14210",
+            "ST14211",
+            "ST14212"
+          ],
+          "rows_missing_any_column": 0,
+          "columns": [
+            "Time (h)",
+            "Strain",
+            "Glucose (g/L)",
+            "sd"
+          ]
+        },
+        "batch_experiments_pca.csv": {
+          "rows": 66,
+          "strain_ids": [
+            "ST10284",
+            "ST14186",
+            "ST14195",
+            "ST14201",
+            "ST14204",
+            "ST14205",
+            "ST14206",
+            "ST14207",
+            "ST14210",
+            "ST14211",
+            "ST14212"
+          ],
+          "rows_missing_any_column": 0,
+          "columns": [
+            "Time",
+            "Strain",
+            "Mean",
+            "SD"
+          ]
+        }
+      },
+      "decision": "Retain as model and experiment context. Published time-series summaries of 11 named yeast strains. Measurement times and repeated design observations are dependent; the source tables alone cannot supply enough independent endpoint design labels for a three-way benchmark."
+    },
+    "ELISER": {
+      "rows": 15798,
+      "distinct_pmid": 15798,
+      "missing_by_field": {
+        "PMID": 0,
+        "Title": 0,
+        "Year": 0,
+        "Organism": 1360,
+        "Product": 1580,
+        "Genes_and_modifications": 7739
+      },
+      "decision": "Literature index only in v1, no quantitative production column."
+    },
+    "LASER": {
+      "top_level_year_keys": [
+        "2014",
+        "2015"
+      ],
+      "decision": "Parsed source mirror. Original 622 designs reported by publication, not verified as independent measured records in this mirror; exclude from v1."
+    },
+    "MCF2Chem": {
+      "decision": "Exclude due to failed bulk data access (HTTP 502, legacy 404), recorded previous and current attempt. Candidate for future expansion."
+    }
+  },
+  "selected": {
+    "source_rows": 672,
+    "control_rows_excluded": 24,
+    "complete_profile_rows": 648,
+    "eligible_measured_observations": 540,
+    "missing_observations_excluded": 108,
+    "distinct_profiles": 81,
+    "study_count": 1,
+    "independent_study_holdout": false,
+    "measured_observations_per_profile": {
+      "6": 54,
+      "8": 27
+    },
+    "groups_by_split": {
+      "development": 57,
+      "calibration": 12,
+      "final_test": 12
+    },
+    "observations_by_split": {
+      "development": 382,
+      "calibration": 80,
+      "final_test": 78
+    },
+    "development_covers_every_input_level": true,
+    "source_integrity": "SHA-256 plus publisher MD5 and dataset DOI/version verified",
+    "batch_or_day_groups": "Unavailable; repeated observations and shared experimental conditions may be correlated. Within-study design-group protocol only.",
+    "label_access": "M1 inspected public workbook for row validity and aggregate quality; no new fit, prediction or final scoring."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "m1_frozen_hashes": {
+    "protocol.json": "4abfbc707031cb87e875582b41106d534859f12a530f8806b7c95b5c960a1d96",
+    "split_manifest.json": "907285402391a363fd4b4a13e5cca8983d3ff7c688b208bfbc1cd2853ac2c0a9",
+    "row_decisions.json": "7484bc2d1f1f72fd0db08c86d2fcd50a8361b5a124e9ae92cd33c9d8a38bfde3",
+    "audit.json": "bdc4dee739760a2b34e132f740bcbca3c77932499803ddf6518760a74bb710ee",
+    "source_inventory.json": "e58eba536dcb68338354308b7d200b6f36350d13851979815f60fee1cef5182e"
+  },
+  "archived_result_hashes_verified": 18,
+  "model_source_hashes_verified": {
+    "iML1515": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "iJN1463": "8232a1ea39af9b9b0313601a3cefca1028e50e53b2ca2c06002c1a9adf7568bf",
+    "yeast_7_6_archive": "e8f5e057a89a61c4f7f8c47e637b3ffcf42f5de2df9249536acde99a02c54e30"
+  },
+  "foundation_artifacts": {
+    "experiment_record.schema.json": "a9140e658ab320f7ae1895aa14f34488ea9d6e20c9933c6c721427b47fecc4bf",
+    "identifier_mappings.json": "46857d40ec707ed040dbb87a837ac7eace26c9aa43b33bca60dcb5b792edf32f",
+    "ingestion_manifest.json": "83934c2adcb8c1d829b8ab41f057647be85b7b037c44309033c2f9a60e65317c",
+    "model_sources.json": "547e7f0407ec3eec4ead3cadb07ecbc5dfdd5d102baa9809ad332eb8ea4955fb",
+    "registry.json": "07d7ac1a9bfb3a876f730a5b6e17bff17b27ecef70d060c5da4d0e04945b8384",
+    "study_context.json": "ec79de78467baaf5351708a00160b1dde7cc07aac93fecc7e4989cf10cb3c187"
+  },
+  "repeated_build": "passed; frozen artifacts reproduced without drift",
+  "split_summaries": {
+    "development": {
+      "design_groups": 57,
+      "validated_observations": 382,
+      "label_access": "available"
+    },
+    "calibration": {
+      "design_groups": 12,
+      "validated_observations": 80,
+      "label_access": "available"
+    },
+    "final_test": {
+      "design_groups": 12,
+      "validated_observations": 78,
+      "label_access": "withheld for later controlled scorer"
+    }
+  },
+  "final_test_targets_materialized": false,
+  "source_controls_excluded": 24,
+  "source_missing_excluded": 108,
+  "scenarios": {
+    "ecoli_growth.json": {
+      "status": "optimal",
+      "growth": 0.876997214426967,
+      "unit": "1/h",
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.263256414560601e-14,
+        "max_bound_exceedance": 1.001644291044063e-15,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "sha256": "5c85c6567a9b6bc70704498cf3236c1f938a49107d164d7e9c800b8652295113"
+    },
+    "putida_growth.json": {
+      "status": "optimal",
+      "growth": 0.5861175448479794,
+      "unit": "1/h",
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.9895196601282805e-13,
+        "max_bound_exceedance": 2.472463633239266e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "sha256": "77295c7bfd44bdd20db74e920afc035cb3e032188967668af95582c2bb8e1f0a"
+    },
+    "yeast_growth.json": {
+      "status": "optimal",
+      "growth": 0.09469406484137327,
+      "unit": "1/h",
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 9.469406484137325e-08,
+        "max_bound_exceedance": 9.469406484137328e-08,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "sha256": "ab8d5332d842a87cf9071a66e3ef75598afc3cf00cc1f0a2bb1dd0ccf4daa209"
+    },
+    "ecoli_restricted_pfba.json": {
+      "status": "optimal",
+      "growth": 0.42559605747735196,
+      "unit": "1/h",
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4921397450962104e-13,
+        "max_bound_exceedance": 1.162187224365391e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "sha256": "267117384e4e12023032623cec076ebbbcf2e27d6722ab3a7a76e40487268237"
+    },
+    "putida_oxygen_restricted.json": {
+      "status": "infeasible",
+      "growth": null,
+      "unit": "1/h",
+      "consistency": null,
+      "sha256": "61a9e1084c80d6091ebd81c42857870ad0515edfc9e81a9392a10de753b155da"
+    }
+  },
+  "regression_test_summary": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "52",
+    "time": "18.361",
+    "timestamp": "2026-12-22T15:43:30.881506+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "scientific_training_or_new_scoring": false
+}

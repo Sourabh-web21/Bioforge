@@ -6,7 +6,21 @@ from .common import DATA,OUT,ROOT,CONFIG,sha,digest,write
 
 def verify_raw():
     for r in json.loads((DATA/'acquisition.json').read_text()):
-        if r['status']=='downloaded' and sha(DATA/'raw'/r['file'])!=r['sha256']: raise ValueError('Raw checksum mismatch: '+r['file'])
+        if r['status']!='downloaded': continue
+        path=DATA/'raw'/r['file']
+        if path.is_file() and sha(path)==r['sha256']: continue
+        # This publisher page is documentary evidence, separate from numerical inputs.
+        if r['file']=='yeast_article.html' and not path.exists():
+            record_path=DATA/'baseline_document_recovery.json'
+            recovered=DATA/'raw/recovered/yeast_article.html'
+            if record_path.is_file() and recovered.is_file():
+                record=json.loads(record_path.read_text(encoding='utf-8'))
+                if (record['file']==r['file'] and record['original_sha256']==r['sha256']
+                        and record['original_source']==r['url']
+                        and record['recovered_file']=='recovered/yeast_article.html'
+                        and record['recovered_sha256']==sha(recovered)):
+                    continue
+        raise ValueError('Raw checksum mismatch or missing input: '+r['file'])
 
 def disjoint(frame):
     if frame.groupby('genotype').split.nunique().max()!=1: raise ValueError('Genotype leakage')

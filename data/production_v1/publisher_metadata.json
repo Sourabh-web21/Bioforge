@@ -1,0 +1,220 @@
+{
+  "files": [
+    {
+      "id": 35315749,
+      "name": "ao2c00483_si_002.xlsx",
+      "size": 73793,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/35315749",
+      "supplied_md5": "f8ad9107b32a5280532c2976568dff39",
+      "computed_md5": "f8ad9107b32a5280532c2976568dff39",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 2042128,
+      "full_name": "Jonghyeon Shin",
+      "first_name": "Jonghyeon",
+      "last_name": "Shin",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 12648421,
+      "full_name": "Eric J. South",
+      "first_name": "Eric J.",
+      "last_name": "South",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 463579,
+      "full_name": "Mary J. Dunlop",
+      "first_name": "Mary J.",
+      "last_name": "Dunlop",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://acs.figshare.com/articles/dataset/Transcriptional_Tuning_of_Mevalonate_Pathway_Enzymes_to_Identify_the_Impact_on_Limonene_Production_in_Escherichia_coli/19896280",
+  "download_disabled": false,
+  "description": "Heterologous production\nof limonene in microorganisms through the\nmevalonate (MVA) pathway has traditionally imposed metabolic burden\nand reduced cell fitness, where imbalanced stoichiometries among sequential\nenzymes result in the accumulation of toxic intermediates. Although\nprior studies have shown that changes to mRNA stability, RBS strength,\nand protein homology can be effective strategies for balancing enzyme\nlevels in the MVA pathway, testing different variations of these parameters\noften requires distinct genetic constructs, which can exponentially\nincrease assembly costs as pathways increase in size. Here, we developed\na multi-input transcriptional circuit to regulate the MVA pathway,\nwhere four chemical inducers, l-arabinose (Ara), choline\nchloride (Cho), cuminic acid (Cuma), and isopropyl \u03b2-d-1-thiogalactopyranoside (IPTG), each regulate one of four orthogonal\npromoters. We tested modular transcriptional regulation of the MVA\npathway by placing this circuit in an engineered Escherichia\ncoli \u201cmarionette\u201d strain, which enabled\nsystematic and independent tuning of the first three enzymes (AtoB,\nHMGS, and HMGR) in the MVA pathway. By systematically testing combinations\nof chemical inducers as inputs, we investigated relationships between\nthe expressions of different MVA pathway submodules, finding that\nlimonene yields are sensitive to the coordinated transcriptional regulation\nof HMGS and HMGR.",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 73793,
+  "created_date": "2022-05-26T21:04:02Z",
+  "modified_date": "2023-06-09T00:32:17Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 10,
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "tags": [
+    "testing different variations",
+    "systematically testing combinations",
+    "reduced cell fitness",
+    "four orthogonal promoters",
+    "first three enzymes",
+    "balancing enzyme levels",
+    "although prior studies",
+    "coordinated transcriptional regulation",
+    "four chemical inducers",
+    "input transcriptional circuit",
+    "mevalonate pathway enzymes",
+    "chemical inducers",
+    "transcriptional tuning",
+    "toxic intermediates",
+    "rbs strength",
+    "protein homology",
+    "pathways increase",
+    "mrna stability",
+    "isopropyl \u03b2",
+    "iptg ),",
+    "investigated relationships",
+    "independent tuning",
+    "enabled systematic",
+    "effective strategies",
+    "cuma ),"
+  ],
+  "keywords": [
+    "testing different variations",
+    "systematically testing combinations",
+    "reduced cell fitness",
+    "four orthogonal promoters",
+    "first three enzymes",
+    "balancing enzyme levels",
+    "although prior studies",
+    "coordinated transcriptional regulation",
+    "four chemical inducers",
+    "input transcriptional circuit",
+    "mevalonate pathway enzymes",
+    "chemical inducers",
+    "transcriptional tuning",
+    "toxic intermediates",
+    "rbs strength",
+    "protein homology",
+    "pathways increase",
+    "mrna stability",
+    "isopropyl \u03b2",
+    "iptg ),",
+    "investigated relationships",
+    "independent tuning",
+    "enabled systematic",
+    "effective strategies",
+    "cuma ),"
+  ],
+  "categories": [
+    {
+      "id": 4,
+      "title": "Biochemistry",
+      "parent_id": 38,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 8,
+      "title": "Microbiology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 13,
+      "title": "Genetics",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 46,
+      "title": "Immunology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 734,
+      "title": "Biological Sciences not elsewhere classified",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 132,
+      "title": "Infectious Diseases",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 135,
+      "title": "Computational  Biology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1021/acsomega.2c00483"
+  ],
+  "has_linked_file": false,
+  "citation": "Shin, Jonghyeon; South, Eric J.; Dunlop, Mary J. (2022). Transcriptional Tuning of Mevalonate Pathway Enzymes\nto Identify the Impact on Limonene Production in Escherichia\ncoli. ACS Publications. Dataset. https://doi.org/10.1021/acsomega.2c00483.s002",
+  "related_materials": [
+    {
+      "id": 60663818,
+      "identifier": "10.1021/acsomega.2c00483",
+      "title": "Transcriptional Tuning of Mevalonate Pathway Enzymes\nto Identify the Impact on Limonene Production in Escherichia\ncoli",
+      "relation": "IsSupplementTo",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1021/acsomega.2c00483"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 19896280,
+  "title": "Transcriptional Tuning of Mevalonate Pathway Enzymes\nto Identify the Impact on Limonene Production in Escherichia\ncoli",
+  "doi": "10.1021/acsomega.2c00483.s002",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/19896280",
+  "published_date": "2022-05-26T21:04:02Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 6050,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/19896280",
+  "url_public_api": "https://api.figshare.com/v2/articles/19896280",
+  "url_private_html": "https://figshare.com/account/articles/19896280",
+  "url_public_html": "https://acs.figshare.com/articles/dataset/Transcriptional_Tuning_of_Mevalonate_Pathway_Enzymes_to_Identify_the_Impact_on_Limonene_Production_in_Escherichia_coli/19896280",
+  "timeline": {
+    "posted": "2022-05-26T21:04:02",
+    "publisherPublication": "2022-05-26T00:00:00",
+    "firstOnline": "2022-05-26"
+  },
+  "resource_title": "Transcriptional Tuning of Mevalonate Pathway Enzymes\nto Identify the Impact on Limonene Production in Escherichia\ncoli",
+  "resource_doi": "10.1021/acsomega.2c00483"
+}

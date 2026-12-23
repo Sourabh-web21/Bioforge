@@ -18,6 +18,12 @@ export class NetworkView{
   }
   resize(){const parent=this.canvas.parentElement,w=parent.clientWidth,h=parent.clientHeight;if(!w||!h)return;const old=this.fitDistance||29;this.fitDistance=Math.max(29,32/(w/h));if(Math.abs(this.fitDistance-old)>.01&&this.controls){this.camera.position.sub(this.controls.target).multiplyScalar(this.fitDistance/old).add(this.controls.target)}this.camera.aspect=w/h;this.camera.updateProjectionMatrix();this.renderer.setSize(w,h,false)}
   reset(){this.camera.position.set(0,2,this.fitDistance||29);this.controls.target.set(0,0,0);this.controls.update()}
+  zoom(factor){
+    const offset=this.camera.position.clone().sub(this.controls.target);
+    const distance=THREE.MathUtils.clamp(offset.length()*factor,this.controls.minDistance,this.controls.maxDistance);
+    this.camera.position.copy(this.controls.target).add(offset.setLength(distance));
+    this.controls.update();
+  }
   disposeGraph(){while(this.group.children.length){const child=this.group.children[0];this.group.remove(child);child.traverse(obj=>{obj.geometry?.dispose();if(obj.material){const materials=Array.isArray(obj.material)?obj.material:[obj.material];materials.forEach(m=>{m.map?.dispose();m.dispose()})}})}this.items=[];this.labels=[];this.particles=[]}
   label(text,position,color){const c=document.createElement('canvas');c.width=512;c.height=64;const ctx=c.getContext('2d');ctx.font='500 26px Segoe UI, sans-serif';ctx.fillStyle=color;ctx.textAlign='center';ctx.fillText(text.length>32?text.slice(0,30)+'…':text,256,38);const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;const sprite=new THREE.Sprite(new THREE.SpriteMaterial({map:texture,transparent:true,depthTest:false,opacity:.9}));sprite.position.copy(position);sprite.position.y+=.55;sprite.scale.set(6.4,.8,1);this.group.add(sprite);this.labels.push(sprite)}
   positions(graph){

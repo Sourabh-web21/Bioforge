@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "checks": {
+    "webgl": {
+      "calls": 206,
+      "triangles": 12986,
+      "graph": {
+        "nodes": 51,
+        "edges": 52,
+        "activeEdges": 38
+      }
+    },
+    "guided_presets_and_mode_switch": true,
+    "envelope_exact_values": true,
+    "changed_inputs_executed": {
+      "run_id": "a97b888407094fb9b741e1eafd4e1514",
+      "growth": 0.09469403102366108,
+      "export": 0.4527751015169421
+    },
+    "fva_ranges": [
+      {
+        "reaction": "r_1912",
+        "minimum": 0.44824705457285013,
+        "maximum": 0.452774802598834
+      },
+      {
+        "reaction": "r_1714",
+        "minimum": -2.0,
+        "maximum": -1.9899963857716434
+      },
+      {
+        "reaction": "r_1992",
+        "minimum": -2.793462833172505,
+        "maximum": -2.7148257192225813
+      }
+    ],
+    "flux_download_rows": 3493,
+    "predictor": {
+      "run_id": "6bf255cc895a457d90fcabbb15b64a24",
+      "prediction": 143.10476190476192,
+      "units": "AU/h"
+    },
+    "prediction_edit_marked_stale": true,
+    "checkpoint_download_hash": "matched",
+    "evidence_decisions": 20,
+    "history_restores_without_execution": true,
+    "keyboard_equivalent_network_zoom": true,
+    "webgl_context_restored": true,
+    "mobile_no_horizontal_overflow": true,
+    "mobile_all_pages_no_overflow": true,
+    "page_errors": []
+  },
+  "browser": "Installed Chrome via Playwright; headless software WebGL",
+  "scope": "UI/software integration only; not biological validation",
+  "diagnostic_screenshots": "results/ui_guided/diagnostics",
+  "preview": "results/ui_guided/workbench-desktop.png"
+}

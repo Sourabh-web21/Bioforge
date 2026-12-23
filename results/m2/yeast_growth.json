@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "request": {
+    "model_id": "yeast_7_6_archive",
+    "objective": "growth",
+    "method": "fba",
+    "glucose_cap": null,
+    "oxygen_cap": null,
+    "include_fva": false,
+    "fva_fraction": 0.9
+  },
+  "model_sha256": "e8f5e057a89a61c4f7f8c47e637b3ffcf42f5de2df9249536acde99a02c54e30",
+  "organism": {
+    "name": "Saccharomyces cerevisiae",
+    "strain": null,
+    "taxon_id": 4932,
+    "assembly_accession": null,
+    "source": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4932"
+  },
+  "applicability": "Original yeast model, preserved for compatibility. Generic study-supplied network with known model consistency limitations and no engineered-strain match.",
+  "medium_basis": "published model default with optional uptake restrictions",
+  "published_uptake_caps": {
+    "r_1654": 1000.0,
+    "r_1714": 1.0,
+    "r_1832": 1000.0,
+    "r_1861": 1000.0,
+    "r_1992": 1000.0,
+    "r_2005": 1000.0,
+    "r_2020": 1000.0,
+    "r_2049": 1000.0,
+    "r_2060": 1000.0,
+    "r_2100": 1000.0
+  },
+  "effective_uptake_caps": {
+    "r_1654": 1000.0,
+    "r_1714": 1.0,
+    "r_1832": 1000.0,
+    "r_1861": 1000.0,
+    "r_1992": 1000.0,
+    "r_2005": 1000.0,
+    "r_2020": 1000.0,
+    "r_2049": 1000.0,
+    "r_2060": 1000.0,
+    "r_2100": 1000.0
+  },
+  "applied_exchange_bounds": {
+    "glucose": {
+      "reaction_id": "r_1714",
+      "original_bounds": [
+        -1.0,
+        1000.0
+      ],
+      "applied_bounds": [
+        -1.0,
+        1000.0
+      ],
+      "requested_uptake_cap": null
+    },
+    "oxygen": {
+      "reaction_id": "r_1992",
+      "original_bounds": [
+        -1000.0,
+        1000.0
+      ],
+      "applied_bounds": [
+        -1000.0,
+        1000.0
+      ],
+      "requested_uptake_cap": null
+    }
+  },
+  "objective_reaction": "r_2111",
+  "objective_unit": "1/h",
+  "exchange_flux_unit": "mmol/gDW/h",
+  "evidence": "model-supported computational scenario; measured accuracy is unassessed",
+  "limitations": [
+    "No experimental medium conversion, engineered pathway integration or production concentration estimate.",
+    "A mathematically feasible solution does not establish biological performance."
+  ],
+  "status": "optimal",
+  "growth": 0.09469406484137327,
+  "maximum_growth": 0.09469406484137327,
+  "numerical_consistency": {
+    "status": "optimal",
+    "max_abs_Sv": 9.469406484137325e-08,
+    "max_bound_exceedance": 9.469406484137328e-08,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "exchange_fluxes": {
+    "glucose": -1.0,
+    "oxygen": -1.9477009896574837,
+    "tryptophan": 0.0
+  }
+}

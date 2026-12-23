@@ -1,0 +1,720 @@
+{
+  "version": 1,
+  "source_hashes": {
+    "compound_aliases": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb",
+    "reaction_aliases": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+  },
+  "product": {
+    "reported_name": "Limonene",
+    "identifier": "PubChem:22311",
+    "identity_scope": "connectivity-level, unspecified stereochemistry",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/compound/22311",
+    "stereospecific_alternatives": [
+      {
+        "kind": "compound",
+        "source_namespace": "KEGG",
+        "source_id": "C06099",
+        "status": "resolved",
+        "candidates": [
+          "cpd03638"
+        ],
+        "resolved_id": "cpd03638",
+        "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+      },
+      {
+        "kind": "compound",
+        "source_namespace": "KEGG",
+        "source_id": "C00521",
+        "status": "resolved",
+        "candidates": [
+          "cpd00407"
+        ],
+        "resolved_id": "cpd00407",
+        "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+      }
+    ],
+    "stereospecific_references": [
+      "https://www.kegg.jp/entry/C06099",
+      "https://www.kegg.jp/entry/C00521"
+    ],
+    "assignment": "unresolved at stereochemical/model-reaction level; do not substitute a specific enantiomer or add a sink/exchange"
+  },
+  "planned_inputs": [
+    {
+      "source_id": "Ara",
+      "name": "L-arabinose",
+      "chemical_alias": {
+        "kind": "compound",
+        "source_namespace": "BiGG",
+        "source_id": "arab__L",
+        "status": "resolved",
+        "candidates": [
+          "cpd00224"
+        ],
+        "resolved_id": "cpd00224",
+        "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+      },
+      "constraint_mapping": "unresolved; inducer concentration is not an uptake or enzyme bound"
+    },
+    {
+      "source_id": "Cho",
+      "name": "choline chloride",
+      "chemical_alias": {
+        "status": "unresolved"
+      },
+      "constraint_mapping": "unresolved; salt is not automatically equivalent to model choline ion"
+    },
+    {
+      "source_id": "Cuma",
+      "name": "cuminic acid",
+      "chemical_alias": {
+        "status": "unresolved"
+      },
+      "constraint_mapping": "unresolved"
+    },
+    {
+      "source_id": "IPTG",
+      "name": "isopropyl beta-D-1-thiogalactopyranoside",
+      "chemical_alias": {
+        "status": "unresolved"
+      },
+      "constraint_mapping": "unresolved"
+    }
+  ],
+  "models": {
+    "iML1515": {
+      "model_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+      "compounds": [
+        {
+          "model_metabolite_id": "glc__D_e",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "glc__D",
+            "status": "resolved",
+            "candidates": [
+              "cpd00027"
+            ],
+            "resolved_id": "cpd00027",
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        },
+        {
+          "model_metabolite_id": "o2_e",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "o2",
+            "status": "resolved",
+            "candidates": [
+              "cpd00007"
+            ],
+            "resolved_id": "cpd00007",
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        },
+        {
+          "model_metabolite_id": "nh4_e",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "nh4",
+            "status": "ambiguous",
+            "candidates": [
+              "cpd00013",
+              "cpd03811",
+              "cpd19013"
+            ],
+            "resolved_id": null,
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        },
+        {
+          "model_metabolite_id": "arab__L_c",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "arab__L",
+            "status": "resolved",
+            "candidates": [
+              "cpd00224"
+            ],
+            "resolved_id": "cpd00224",
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        }
+      ],
+      "reactions": [
+        {
+          "model_reaction_id": "ACACT1r",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "ACACT1r",
+            "status": "resolved",
+            "candidates": [
+              "rxn00178"
+            ],
+            "resolved_id": "rxn00178",
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "PGI",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "PGI",
+            "status": "resolved",
+            "candidates": [
+              "rxn00558"
+            ],
+            "resolved_id": "rxn00558",
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "EX_glc__D_e",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "EX_glc__D_e",
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null,
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "EX_o2_e",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "EX_o2_e",
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null,
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "GLCptspp",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "GLCptspp",
+            "status": "resolved",
+            "candidates": [
+              "rxn08612"
+            ],
+            "resolved_id": "rxn08612",
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        }
+      ],
+      "genes": [
+        {
+          "reported_name": "atoB",
+          "model_identity": {
+            "status": "resolved",
+            "candidates": [
+              "b2224"
+            ],
+            "resolved_id": "b2224"
+          },
+          "native_symbol_lookup": {
+            "status": "resolved",
+            "candidates": [
+              "b2224"
+            ],
+            "resolved_id": "b2224"
+          },
+          "reference_symbol_links": [
+            {
+              "reference_locus": "b2224",
+              "model_loci": [
+                "b2224"
+              ]
+            }
+          ],
+          "reference_links": [
+            {
+              "model_locus": "b2224",
+              "reference": {
+                "status": "resolved",
+                "candidates": [
+                  "b2224"
+                ],
+                "resolved_id": "b2224",
+                "assembly": "GCF_000005845.2",
+                "annotation_archive_sha256": "12be463b03adf836122fa627c4319e70015944e5602953e84586e147356857a5"
+              }
+            }
+          ],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "pgi",
+          "model_identity": {
+            "status": "resolved",
+            "candidates": [
+              "b4025"
+            ],
+            "resolved_id": "b4025"
+          },
+          "native_symbol_lookup": {
+            "status": "resolved",
+            "candidates": [
+              "b4025"
+            ],
+            "resolved_id": "b4025"
+          },
+          "reference_symbol_links": [
+            {
+              "reference_locus": "b4025",
+              "model_loci": [
+                "b4025"
+              ]
+            }
+          ],
+          "reference_links": [
+            {
+              "model_locus": "b4025",
+              "reference": {
+                "status": "resolved",
+                "candidates": [
+                  "b4025"
+                ],
+                "resolved_id": "b4025",
+                "assembly": "GCF_000005845.2",
+                "annotation_archive_sha256": "12be463b03adf836122fa627c4319e70015944e5602953e84586e147356857a5"
+              }
+            }
+          ],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "hmgs",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "hmgr",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "glvC",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [
+            {
+              "reference_locus": "b3683",
+              "model_loci": []
+            }
+          ],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "cat",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "limonene synthase",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        }
+      ],
+      "limonene_model_candidates": []
+    },
+    "iJN1463": {
+      "model_sha256": "8232a1ea39af9b9b0313601a3cefca1028e50e53b2ca2c06002c1a9adf7568bf",
+      "compounds": [
+        {
+          "model_metabolite_id": "glc__D_e",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "glc__D",
+            "status": "resolved",
+            "candidates": [
+              "cpd00027"
+            ],
+            "resolved_id": "cpd00027",
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        },
+        {
+          "model_metabolite_id": "o2_e",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "o2",
+            "status": "resolved",
+            "candidates": [
+              "cpd00007"
+            ],
+            "resolved_id": "cpd00007",
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        },
+        {
+          "model_metabolite_id": "nh4_e",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "nh4",
+            "status": "ambiguous",
+            "candidates": [
+              "cpd00013",
+              "cpd03811",
+              "cpd19013"
+            ],
+            "resolved_id": null,
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        },
+        {
+          "model_metabolite_id": "arab__L_c",
+          "present_in_model": true,
+          "chemical_alias": {
+            "kind": "compound",
+            "source_namespace": "BiGG",
+            "source_id": "arab__L",
+            "status": "resolved",
+            "candidates": [
+              "cpd00224"
+            ],
+            "resolved_id": "cpd00224",
+            "alias_table_sha256": "5ea219d31f845b56a9c73353098cd0078762ce28105e8ad7e20a07d2a15e72eb"
+          },
+          "scope": "chemical identity only; no compartment or bound inference"
+        }
+      ],
+      "reactions": [
+        {
+          "model_reaction_id": "ACACT1r",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "ACACT1r",
+            "status": "resolved",
+            "candidates": [
+              "rxn00178"
+            ],
+            "resolved_id": "rxn00178",
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "PGI",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "PGI",
+            "status": "resolved",
+            "candidates": [
+              "rxn00558"
+            ],
+            "resolved_id": "rxn00558",
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "EX_glc__D_e",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "EX_glc__D_e",
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null,
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "EX_o2_e",
+          "present_in_model": true,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "EX_o2_e",
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null,
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        },
+        {
+          "model_reaction_id": "GLCptspp",
+          "present_in_model": false,
+          "alias": {
+            "kind": "reaction",
+            "source_namespace": "BiGG",
+            "source_id": "GLCptspp",
+            "status": "resolved",
+            "candidates": [
+              "rxn08612"
+            ],
+            "resolved_id": "rxn08612",
+            "alias_table_sha256": "db5b5914ab913685447118f9d928774b988869f0d170860b0e19003e40928fa6"
+          }
+        }
+      ],
+      "genes": [
+        {
+          "reported_name": "atoB",
+          "model_identity": {
+            "status": "resolved",
+            "candidates": [
+              "PP_3123"
+            ],
+            "resolved_id": "PP_3123"
+          },
+          "native_symbol_lookup": {
+            "status": "resolved",
+            "candidates": [
+              "PP_3123"
+            ],
+            "resolved_id": "PP_3123"
+          },
+          "reference_symbol_links": [],
+          "reference_links": [
+            {
+              "model_locus": "PP_3123",
+              "reference": {
+                "status": "resolved",
+                "candidates": [
+                  "PP_RS16285"
+                ],
+                "resolved_id": "PP_RS16285",
+                "assembly": "GCF_000007565.2",
+                "annotation_archive_sha256": "b184908bb4eee75095721438792f0d4b2c9161a0bf80362b79e528c147c07f86"
+              }
+            }
+          ],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "pgi",
+          "model_identity": {
+            "status": "ambiguous",
+            "candidates": [
+              "PP_1808",
+              "PP_4701"
+            ],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [
+            {
+              "reference_locus": "PP_RS09295",
+              "model_loci": [
+                "PP_1808"
+              ]
+            },
+            {
+              "reference_locus": "PP_RS24510",
+              "model_loci": [
+                "PP_4701"
+              ]
+            }
+          ],
+          "reference_links": [
+            {
+              "model_locus": "PP_1808",
+              "reference": {
+                "status": "resolved",
+                "candidates": [
+                  "PP_RS09295"
+                ],
+                "resolved_id": "PP_RS09295",
+                "assembly": "GCF_000007565.2",
+                "annotation_archive_sha256": "b184908bb4eee75095721438792f0d4b2c9161a0bf80362b79e528c147c07f86"
+              }
+            },
+            {
+              "model_locus": "PP_4701",
+              "reference": {
+                "status": "resolved",
+                "candidates": [
+                  "PP_RS24510"
+                ],
+                "resolved_id": "PP_RS24510",
+                "assembly": "GCF_000007565.2",
+                "annotation_archive_sha256": "b184908bb4eee75095721438792f0d4b2c9161a0bf80362b79e528c147c07f86"
+              }
+            }
+          ],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "hmgs",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "hmgr",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "glvC",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "cat",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        },
+        {
+          "reported_name": "limonene synthase",
+          "model_identity": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "native_symbol_lookup": {
+            "status": "unresolved",
+            "candidates": [],
+            "resolved_id": null
+          },
+          "reference_symbol_links": [],
+          "reference_links": [],
+          "scope": "native reference gene lookup only; engineered construct identity or activity is unverified"
+        }
+      ],
+      "limonene_model_candidates": []
+    }
+  },
+  "limitations": [
+    "Exact ModelSEED archived aliases only; ambiguous results remain candidate lists.",
+    "A model-native gene or metabolite match is not evidence that its engineered counterpart is present or active.",
+    "The measured concentration cannot be represented directly as a steady-state metabolic flux."
+  ]
+}

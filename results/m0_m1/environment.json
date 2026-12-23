@@ -1,0 +1,47 @@
+{
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "locked_requirements_count": 113,
+  "locked_requirement_versions_match": true,
+  "requirements_sha256": "5b4d4920e185003bb2dbc457ba218f7e0d2e356b085c0a8a3d8cb16e26ef8106",
+  "ui_dev_dependencies": {
+    "playwright": "1.66.0",
+    "greenlet": "3.5.6"
+  },
+  "pip_check": "No broken requirements found.",
+  "historical_file_checks": {
+    "results/checkpoints/mean.joblib": "9c3b888873d72792cd867957c60ac462b3bcc77e7b80ecefb6abd2b964f38436",
+    "results/checkpoints/ridge.joblib": "a9b7ed819f524ac071e4bbcf8ec6c5a7426a426aebf8b793b92b58b35a7d892b",
+    "results/checkpoints/trees.joblib": "d4a77c417fdf5d9d393715f8a79f6e0689507466846a86d8bea7c1ea5656e90b",
+    "config.json": "7d21eff6bc524fe83c1b9afe329fdca0bf7142f82a17524fd1b01c3ee9703156",
+    "data/split_manifest.json": "9306ab41e563034c80ec8a5544bf1950e885ec6b90b6c6648182cf9cab8881df",
+    "data/derived_manifest.json": "3ffab3dfe8ecb3c6bbed1990ecac9ddca670e79607c3a8cbfa5d9ca11f47513e",
+    "results/calibration.json": "0ca5c60153e23cde0d191de6c9dab9bd1f923b6fb86b60cb8308e9e658092f38",
+    "data/final_test_labels.csv": "1ab6af40a25a1374be8555d39062a0cf9bbfbd7ca00cf64666def9126fe825a8",
+    "results/final_predictions.csv": "cbf2b70d8f64a28585b2fb872974aca4e2ae2b0c279c6738a795dce797dd3155",
+    "results/yeast_model.xml": "e8f5e057a89a61c4f7f8c47e637b3ffcf42f5de2df9249536acde99a02c54e30",
+    "results/frozen_training.json": "2d2897d83120cf960c1e96fadd2c9204e5a50a6e549695ac29c7f92378940827",
+    "results/test_access.json": "91d24866b11ee01308c60c27cb8889714bcfd1e548b82ef6ae1a1cb538b85037",
+    "results/final_metrics.json": "9f2f0db9b03f2b416301ac97be01b7f2ffe84810eea5702fb369656a9e1bc8be",
+    "results/prediction_manifest.json": "91f0530ece3149162ff4a469e49f52f1fd640c2320df3e9f440f5b72dd1f4872",
+    "results/replay_summary.json": "f321529b98a8b90728d75cf3e5d539eff5d4538eb495d87abcc443d9fb487bf3",
+    "results/ui/all_tests.xml": "26b31b4d8d3026a7b3c10a511c3dc3bfca11e58d0dfc4391cd7fb2d480102c1c",
+    "results/ui/browser_validation.json": "d49a1b70736d5a41c9bffd61fa417e148d8110c9a89ca37c165afa6745e6047f",
+    "results/ui/accessibility_validation.json": "7c9c4b9fa26c9948eb2eefd699c0449f38b0d7bda9a686e223ed04543b0f05c0"
+  },
+  "historical_results_all_match": true,
+  "regression_test_summary": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "46",
+    "time": "11.130",
+    "timestamp": "2026-12-22T15:09:40.352894+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "current_runtime_compatibility_sha256": "11759a61cfdd448f62b35bddfae13f8fc4257a8128e5aeed24600dbb149a3383",
+  "original_runtime_record_sha256": "c434315e385ed79678a0248122a92e18c98750524f24714ff8057fc5d4829cc4",
+  "new_training": false,
+  "new_scoring": false
+}

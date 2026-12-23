@@ -1,5 +1,28 @@
 # Reproducibility
 
+## Current checkout recovery (M0–M1, 2026-12-22)
+
+The [M0 and M1 completion report](m0_m1_report.md) records the verified environment and raw input recovery. Bioforge now uses [UV](https://docs.astral.sh/uv/getting-started/installation/) with Python 3.14 and the committed `uv.lock`. The project uses `pyproject.toml` for dependencies, with groups for development tests, document utilities, and optional browser testing. The historical `requirements.lock.txt` and `requirements-ui-dev.txt` remain as provenance for the archived results. The UV migration retained their 113 scientific environment versions and both installed browser packages. See the [migration verification](../results/uv_migration/verification.json).
+
+For an existing checkout containing the frozen benchmark manifests, the following commands preserve their historical bytes and restore their checksummed data. They also restore and audit the separate measured-production dataset.
+
+```powershell
+uv sync --locked --all-groups
+uv run --locked python scripts/restore_baseline.py
+uv run --locked python scripts/restore_phase1.py
+uv run --locked python scripts/audit_phase1.py
+uv run --locked python -m bioforge.foundation build
+uv run --locked python -m pytest -q
+```
+
+If a compatible Python interpreter is unavailable, `uv python install 3.14` prepares one. `uv sync --locked` synchronizes the default development and document groups, while `--all-groups` also includes the browser tooling. Use `uv add` for intentional dependency additions and keep `pyproject.toml` and `uv.lock` together in version control. Locked execution prevents an unrecorded re-resolution during research runs. A dependency upgrade affecting an archived scientific model requires a documented compatibility check against its frozen training record.
+
+The original publisher HTML was unavailable during recovery. An alternate primary copy for the same DOI is recorded in [baseline_document_recovery.json](../data/baseline_document_recovery.json). The numerical inputs retain their original hashes. The archived first-release instructions below describe its original acquisition workflow and should be used only in an isolated fresh reproduction context when regenerating artifacts intentionally.
+
+The [M2 data foundation report](m2_foundation.md) describes the schema, registry, identifier evidence, locally derived partitions and model scenario commands. The `build` command checks the frozen source and derived file hashes, reproduces the design split and validates the existing versioned registry. The final-test partition contains features only until controlled evaluation is implemented in M4.
+
+## Archived first-benchmark environment and procedure
+
 Execution host: Windows, Python 3.14.7, 16 logical processors. Free disk at inspection approximately 348 GB. CIM hardware memory query was denied; no GPU assumed or used. Environment and run hashes: results/frozen_training.json; complete packages: requirements.lock.txt. Scientific dependencies were installed in workspace-local .venv. Solver: GLPK via swiglpk. CPU-only, no paid APIs. Initial bounded download budget 500 MB and workspace budget 2 GB; scientific training does not use the optional PDF-rendering packages. Full first-run installs may take several minutes; analyses take minutes on this host. Library deprecation warnings are retained and not counted as biological failures.
 
 Raw sources: data/acquisition.json, data/supplement_acquisition.json. Main study commit f95f7d103c4a9990446ad6ff7b1a883a0b11db07 and model commit ca4ac44ea8d4ab6f2cc42b227fbbf58e7d29a6dd. Raw files are never silently replaced. Sources include blocked iML1515 URL (404) and metadata failures; these are reported, not replaced with fabricated content. Raw acquired files are excluded from Git. The three small locally trained final checkpoints are included in results/checkpoints, as requested for sharing; their hashes and provenance are retained. Acquisition requires network access. This environment required an unsandboxed network permission for public downloads; no credentials were used.

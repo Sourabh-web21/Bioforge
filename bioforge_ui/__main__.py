@@ -5,7 +5,7 @@ from pydantic import ValidationError
 from .service import Workbench,evidence,ROOT,RESULTS
 
 STATIC=pathlib.Path(__file__).parent/'static'
-REPORTS={'validation_report.md','biology_for_beginners.md','dataset_decisions.md','leakage_audit.md','model_card.md','methods_and_metrics.md','related_work.md','reproducibility.md','model_artifacts.md','ui_guide.md'}
+REPORTS={'validation_report.md','biology_for_beginners.md','dataset_decisions.md','leakage_audit.md','model_card.md','methods_and_metrics.md','related_work.md','reproducibility.md','model_artifacts.md','ui_guide.md','roadmap.md','progress.md'}
 
 def handler_for(workbench):
     class Handler(BaseHTTPRequestHandler):

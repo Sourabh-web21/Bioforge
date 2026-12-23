@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "registry_id": "iML1515",
+      "model_id": "iML1515",
+      "version": "BiGG JSON version 1, recorded snapshot",
+      "file": "data/raw/phase1/BiGG/iML1515.json",
+      "format": "cobra_json",
+      "source": "https://bigg.ucsd.edu/models/iML1515",
+      "license": "BiGG published research/noncommercial model data terms; see M1 source inventory and source notice.",
+      "genome_archive": "data/raw/phase1/NCBI/Ecoli_K12_GCF_000005845.2.zip",
+      "organism": {"name": "Escherichia coli K-12 MG1655", "strain": "MG1655", "taxon_id": 511145, "assembly_accession": "GCF_000005845.2", "source": "https://bigg.bio/models/iML1515"},
+      "identifier_namespaces": {"reactions": "BiGG", "metabolites": "BiGG compartment-specific IDs", "genes": "model-specific E. coli locus tags (b numbers)"},
+      "exchange_roles": {"glucose": "EX_glc__D_e", "oxygen": "EX_o2_e", "ammonium": "EX_nh4_e"},
+      "objectives": {"growth": {"reaction_id": "BIOMASS_Ec_iML1515_core_75p37M", "unit": "1/h"}},
+      "applicability": "Parent-background model candidate for the marionette study. Does not encode the engineered limonene system, measured study medium, or induction-to-enzyme-activity calibration.",
+      "benchmark_id": "ecoli_marionette_limonene_v1"
+    },
+    {
+      "registry_id": "iJN1463",
+      "model_id": "iJN1463",
+      "version": "BiGG JSON version 1, recorded snapshot",
+      "file": "data/raw/phase1/BiGG/iJN1463.json",
+      "format": "cobra_json",
+      "source": "https://bigg.ucsd.edu/models/iJN1463",
+      "license": "BiGG published research/noncommercial model data terms; see M1 source inventory and source notice.",
+      "genome_archive": "data/raw/phase1/NCBI/Pputida_KT2440_GCF_000007565.2.zip",
+      "organism": {"name": "Pseudomonas putida KT2440", "strain": "KT2440", "taxon_id": 160488, "assembly_accession": "GCF_000007565.2", "source": "https://bigg.bio/models/iJN1463"},
+      "identifier_namespaces": {"reactions": "BiGG", "metabolites": "BiGG compartment-specific IDs", "genes": "model-specific KT2440 locus tags (PP identifiers)"},
+      "exchange_roles": {"glucose": "EX_glc__D_e", "oxygen": "EX_o2_e", "ammonium": "EX_nh4_e"},
+      "objectives": {"growth": {"reaction_id": "BIOMASS_KT2440_WT3", "unit": "1/h"}},
+      "applicability": "Second reference organism for verifying model-specific loading and scenario execution. No condition-matched measured P. putida prediction dataset selected.",
+      "benchmark_id": null
+    },
+    {
+      "registry_id": "yeast_7_6_archive",
+      "model_id": "model",
+      "version": "Study-supplied yeast 7.6, archived SBML export",
+      "file": "results/yeast_model.xml",
+      "format": "sbml",
+      "source": "https://doi.org/10.1038/s41467-020-17910-1",
+      "license": "See docs/third_party_model_license.txt; historical reconstruction and metadata repair described in docs/validation_report.md.",
+      "genome_archive": null,
+      "organism": {"name": "Saccharomyces cerevisiae", "strain": null, "taxon_id": 4932, "assembly_accession": null, "source": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4932"},
+      "identifier_namespaces": {"reactions": "archived reconstruction r_ IDs", "metabolites": "archived reconstruction s_ IDs", "genes": "archived yeast gene identifiers"},
+      "exchange_roles": {"glucose": "r_1714", "oxygen": "r_1992", "tryptophan": "r_1912"},
+      "objectives": {"growth": {"reaction_id": "r_2111", "unit": "1/h"}},
+      "applicability": "Original yeast model, preserved for compatibility. Generic study-supplied network with known model consistency limitations and no engineered-strain match.",
+      "benchmark_id": null
+    }
+  ]
+}
