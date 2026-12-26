@@ -13,7 +13,7 @@
     "guided_presets_and_mode_switch": true,
     "envelope_exact_values": true,
     "changed_inputs_executed": {
-      "run_id": "a97b888407094fb9b741e1eafd4e1514",
+      "run_id": "9493edb12f6f4602952b711e3c1f2193",
       "growth": 0.09469403102366108,
       "export": 0.4527751015169421
     },
@@ -36,7 +36,7 @@
     ],
     "flux_download_rows": 3493,
     "predictor": {
-      "run_id": "6bf255cc895a457d90fcabbb15b64a24",
+      "run_id": "f252029a1c2848f7912f0e39bf897fc5",
       "prediction": 143.10476190476192,
       "units": "AU/h"
     },
@@ -52,6 +52,6 @@
   },
   "browser": "Installed Chrome via Playwright; headless software WebGL",
   "scope": "UI/software integration only; not biological validation",
-  "diagnostic_screenshots": "results/ui_guided/diagnostics",
+  "diagnostic_screenshots": "temporary; automatically removed",
   "preview": "results/ui_guided/workbench-desktop.png"
 }

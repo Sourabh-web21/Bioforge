@@ -6,7 +6,7 @@ async function api(path,payload){const response=await fetch(path,payload===undef
 function toast(message){const node=$('#toast');node.textContent=message;node.hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>node.hidden=true,4000)}
 function errorBox(id,error){const node=$(id);node.hidden=!error;node.textContent=error?.message||String(error||'')}
 function downloadLink(id,run,format){const a=$(id);a.href=`/api/download/${run.id}${format?'?format='+format:''}`;a.classList.remove('disabled');a.setAttribute('aria-disabled','false')}
-function navigate(){const requested=location.hash.slice(1)||'workbench';const page=['workbench','predictor','evidence','notebook'].includes(requested)?requested:'workbench';document.querySelectorAll('.page').forEach(n=>n.classList.toggle('active',n.id==='page-'+page));document.querySelectorAll('.nav-item').forEach(n=>n.classList.toggle('active',n.dataset.page===page));$('#breadcrumb-current').textContent=$(`.nav-item[data-page="${page}"]`).textContent.replace(/\d+/g,'').trim();document.querySelectorAll('.nav-item').forEach(n=>{if(n.dataset.page===page)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current')});if(page==='workbench')requestAnimationFrame(()=>state.network?.resize());if(page==='notebook')refreshHistory();window.scrollTo({top:0,behavior:'instant'})}
+function navigate(){const requested=location.hash.slice(1)||'home';const page=['home','lab','team'].includes(requested)?requested:'home';document.querySelectorAll('.page').forEach(n=>n.classList.toggle('active',n.id==='page-'+page));document.querySelectorAll('.nav-item').forEach(n=>n.classList.toggle('active',n.dataset.page===page));$('#breadcrumb-current').textContent=$(`.nav-item[data-page="${page}"]`).textContent.replace(/\d+/g,'').trim();document.querySelectorAll('.nav-item').forEach(n=>{if(n.dataset.page===page)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current')});if(page==='lab'){requestAnimationFrame(()=>state.network?.resize());refreshHistory()}window.scrollTo({top:0,behavior:'instant'})}
 window.addEventListener('hashchange',navigate);navigate();
 
 function inspect(node){const panel=$('#node-inspector');panel.hidden=false;$('#node-kind').textContent=node.kind==='reaction'?'REACTION · MODEL ANNOTATION':'METABOLITE · MODEL STRUCTURE';$('#node-title').textContent=node.label;const content=$('#node-info');content.replaceChildren();if(node.kind==='reaction'){content.append(element('p',null,`${node.short} · Flux ${fmt(node.flux,6)} mmol/gDW/h`),element('p',null,`Bounds: ${node.lower} to ${node.upper}`),element('p',null,`Gene rule: ${node.gpr||'No annotated gene rule'}`),element('code',null,node.equation),element('p',null,'Model-supported prediction; enzyme activity is unverified.'))}else{content.append(element('p',null,`Identifier: ${node.id.slice(2)}`),element('p',null,`Compartment: ${node.compartment}`),element('p',null,'Presence in the network does not establish a measured concentration.'))}}
@@ -99,7 +99,7 @@ function fillEvidence(data){state.evidence=data;const stats=$('#evidence-stats')
 
 async function refreshHistory(){try{const runs=await api('/api/history');state.history=runs;$('#run-count').textContent=runs.length;$('#notebook-total').textContent=runs.length+' RUNS';const list=$('#history-list');list.replaceChildren();if(!runs.length){const empty=element('div','empty-state');empty.append(element('strong',null,'An open page, ready for discovery.'),element('p',null,'Run a metabolic analysis or a reporter prediction to start your notebook.'));list.append(empty)}runs.forEach(run=>{const b=element('button','history-item');const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');const use=document.createElementNS('http://www.w3.org/2000/svg','use');use.setAttribute('href',run.kind==='simulation'?'#i-flask':'#i-spark');icon.append(use);const info=element('div');const title=run.kind==='simulation'?`${run.inputs.objective==='growth'?'Growth':'Product'} · glucose ${run.inputs.glucose} · oxygen ${run.inputs.oxygen}`:run.kind==='prediction'?`Reporter · ${run.inputs.model} · ${run.inputs.p1}_${run.inputs.p2}_${run.inputs.p3}_${run.inputs.p4}_${run.inputs.p5}`:'Failed scientific tool';info.append(element('strong',null,title),element('small',null,`${new Date(run.created_utc).toLocaleString()} · ${run.id.slice(0,8)}`));b.append(icon,info,element('span','history-status',run.status));b.addEventListener('click',()=>{document.querySelectorAll('.history-item').forEach(n=>n.classList.remove('selected'));b.classList.add('selected');loadHistoryDetail(run.id)});list.append(b)});return runs}catch(error){toast('Notebook could not be loaded: '+error.message);return[]}}
 $('#refresh-history').addEventListener('click',refreshHistory);
-async function loadHistoryDetail(id){try{const run=await api('/api/run/'+id);const panel=$('#history-detail');panel.replaceChildren();panel.append(element('h3',null,run.kind==='simulation'?'Metabolic scenario':run.kind==='prediction'?'Reporter prediction':'Failed tool'),element('p',null,run.result.explanation||run.result.error));const grid=element('div','detail-data');const cells=run.kind==='simulation'?[[run.inputs.glucose,'Glucose cap · mmol/gDW/h'],[run.inputs.oxygen,'Oxygen cap · mmol/gDW/h'],[fmt(run.result.growth),'Growth · 1/h'],[fmt(run.result.tryptophan_export),'Tryptophan export · mmol/gDW/h']]:[[run.inputs.model||'—','Frozen predictor'],[fmt(run.result.prediction,2),'Reporter slope · AU/h'],[fmt(run.result.lower,2),'80% interval lower · AU/h'],[fmt(run.result.upper,2),'80% interval upper · AU/h']];cells.forEach(([value,label])=>{const cell=element('div');cell.append(element('span',null,label),element('strong',null,value));grid.append(cell)});panel.append(grid,element('p',null,`Scientific status: ${run.scientific_status}`));const provenance=element('details','detail-panel');provenance.dataset.detailPanel='';provenance.open=document.body.dataset.view==='detailed';provenance.append(element('summary',null,'Technical record and hashes'),element('p',null,'Model or checkpoint SHA-256'),element('code','hash-code',run.result.model_sha256||run.result.checkpoint_sha256||'Not applicable'),element('p',null,'Application source SHA-256'),element('code','hash-code',run.ui_source_sha256));panel.append(provenance);const actions=element('div','run-detail-actions');const download=element('a','secondary-button','Download JSON');download.href='/api/download/'+id;actions.append(download);if(['simulation','prediction'].includes(run.kind)){const load=element('button','secondary-button','Open this exploration →');load.addEventListener('click',()=>{location.hash=run.kind==='simulation'?'workbench':'predictor';if(run.kind==='simulation'){restoreInputs(run.inputs);showSimulation(run)}else{Object.keys(state.metadata.promoter_options).forEach(k=>$('#'+k).value=run.inputs[k]);$('#predictor-model').value=run.inputs.model;showPrediction(run)}toast('Loaded recorded results. No new calculation was run.')});actions.append(load)}panel.append(actions)}catch(error){toast(error.message)}}
+async function loadHistoryDetail(id){try{const run=await api('/api/run/'+id);const panel=$('#history-detail');panel.replaceChildren();panel.append(element('h3',null,run.kind==='simulation'?'Metabolic scenario':run.kind==='prediction'?'Reporter prediction':'Failed tool'),element('p',null,run.result.explanation||run.result.error));const grid=element('div','detail-data');const cells=run.kind==='simulation'?[[run.inputs.glucose,'Glucose cap · mmol/gDW/h'],[run.inputs.oxygen,'Oxygen cap · mmol/gDW/h'],[fmt(run.result.growth),'Growth · 1/h'],[fmt(run.result.tryptophan_export),'Tryptophan export · mmol/gDW/h']]:[[run.inputs.model||'—','Frozen predictor'],[fmt(run.result.prediction,2),'Reporter slope · AU/h'],[fmt(run.result.lower,2),'80% interval lower · AU/h'],[fmt(run.result.upper,2),'80% interval upper · AU/h']];cells.forEach(([value,label])=>{const cell=element('div');cell.append(element('span',null,label),element('strong',null,value));grid.append(cell)});panel.append(grid,element('p',null,`Scientific status: ${run.scientific_status}`));const provenance=element('details','detail-panel');provenance.dataset.detailPanel='';provenance.open=document.body.dataset.view==='detailed';provenance.append(element('summary',null,'Technical record and hashes'),element('p',null,'Model or checkpoint SHA-256'),element('code','hash-code',run.result.model_sha256||run.result.checkpoint_sha256||'Not applicable'),element('p',null,'Application source SHA-256'),element('code','hash-code',run.ui_source_sha256));panel.append(provenance);const actions=element('div','run-detail-actions');const download=element('a','secondary-button','Download JSON');download.href='/api/download/'+id;actions.append(download);if(['simulation','prediction'].includes(run.kind)){const load=element('button','secondary-button','Open this exploration →');load.addEventListener('click',()=>{location.hash='lab';$(run.kind==='simulation'?'#page-lab':'#page-predictor').scrollIntoView({block:'start'});if(run.kind==='simulation'){restoreInputs(run.inputs);showSimulation(run)}else{Object.keys(state.metadata.promoter_options).forEach(k=>$('#'+k).value=run.inputs[k]);$('#predictor-model').value=run.inputs.model;showPrediction(run)}toast('Loaded recorded results. No new calculation was run.')});actions.append(load)}panel.append(actions)}catch(error){toast(error.message)}}
 
 async function boot(){try{const networkModule=import('/network.js').then(({NetworkView})=>{try{state.network=new NetworkView($('#network-canvas'),inspect)}catch(error){console.warn('3D unavailable:',error.message);toast('3D graphics unavailable; scientific tools remain usable.')}}).catch(error=>console.warn(error));const [metadata,data]=await Promise.all([api('/api/metadata'),api('/api/evidence')]);fillMetadata(metadata);fillEvidence(data);await networkModule;const runs=await refreshHistory();const previous=runs.find(r=>r.kind==='simulation'&&r.status==='optimal');if(previous){const run=await api('/api/run/'+previous.id);restoreInputs(run.inputs);showSimulation(run)}else await simulate();$('#run-simulation').disabled=false;syncEnvironment();window.bioforgeReady=true}catch(error){$('#connection-text').textContent='Connection needs attention';$('.status-dot').style.background='#c58a58';errorBox('#simulation-error',error);$('#network-empty strong').textContent='Workspace could not finish loading';$('#network-empty span').textContent='Check that the local server and saved model artifacts are available.'}}
 boot();
@@ -118,7 +118,7 @@ function fillReactionPicker(graph){
  if(graph)graph.nodes.filter(n=>n.kind==='reaction').forEach(n=>{const option=document.createElement('option');option.value=n.id;option.textContent=n.short+' · '+n.label;picker.append(option)});
 }
 $('#reaction-inspector').addEventListener('change',event=>{const node=state.lastRun?.result.graph?.nodes.find(n=>n.id===event.target.value);if(node)inspect(node)});
-document.addEventListener('bioforge:example',()=>{location.hash='workbench';restoreInputs({glucose:1,oxygen:10,growth_fraction:.5,objective:'tryptophan',gene_knockouts:[],include_fva:false});toast('Starting inputs loaded. Choose Run experiment when you are ready.')});
+document.addEventListener('bioforge:example',()=>{location.hash='lab';restoreInputs({glucose:1,oxygen:10,growth_fraction:.5,objective:'tryptophan',gene_knockouts:[],include_fva:false});toast('Starting inputs loaded. Choose Run experiment when you are ready.')});
 
 const defaultScenario={glucose:1,oxygen:10,growth_fraction:.5,objective:'tryptophan',gene_knockouts:[],include_fva:false};
 const exampleScenarios={
@@ -225,3 +225,46 @@ $('#prediction-change-one').addEventListener('click',()=>{
 let savedMode='guided';
 try{if(localStorage.getItem('bioforge:view')==='detailed')savedMode='detailed'}catch{}
 setMode(savedMode);
+
+// Home scenes run edge to edge, so they cancel whatever padding the layout gives <main>.
+const mainRegion=$('#main-content');
+function syncBleed(){
+  const box=getComputedStyle(mainRegion);
+  document.documentElement.style.setProperty('--bleed',box.paddingLeft);
+  document.documentElement.style.setProperty('--bleed-top',box.paddingTop);
+}
+syncBleed();addEventListener('resize',syncBleed,{passive:true});
+
+// Scroll position drives --p (0 to 1) on each Home scene; the CSS decides what moves.
+const scenes=[...document.querySelectorAll('[data-scene]')];
+const reveals=[...document.querySelectorAll('.reveal')];
+const stillMotion=matchMedia('(prefers-reduced-motion: reduce)');
+
+function paintScenes(){
+  for(const scene of scenes){
+    const box=scene.getBoundingClientRect();
+    if(box.bottom<0||box.top>innerHeight*1.4){continue}
+    const progress=Math.min(Math.max(1-box.top/Math.max(innerHeight,1),0),1);
+    scene.style.setProperty('--p',progress.toFixed(3));
+  }
+}
+function showNearby(){
+  for(const node of reveals){
+    if(node.closest('.page.active')&&node.getBoundingClientRect().top<innerHeight)node.classList.add('shown');
+  }
+}
+
+if(stillMotion.matches||!('IntersectionObserver' in window)){
+  scenes.forEach(scene=>scene.style.setProperty('--p','1'));
+  reveals.forEach(node=>node.classList.add('shown'));
+}else{
+  let pending=false;
+  const schedule=()=>{if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;paintScenes()})};
+  addEventListener('scroll',schedule,{passive:true});
+  addEventListener('resize',schedule,{passive:true});
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('shown');observer.unobserve(entry.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.05});
+  reveals.forEach(node=>observer.observe(node));
+  // A page that was display:none has no layout, so re-measure once it becomes visible.
+  addEventListener('hashchange',()=>setTimeout(()=>{paintScenes();showNearby()},60));
+  paintScenes();showNearby();
+}

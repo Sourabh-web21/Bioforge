@@ -20,6 +20,9 @@ def main():
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.goto(args.url.rstrip('/')+'/',wait_until='networkidle')
         page.wait_for_function('() => window.bioforgeReady === true',timeout=120000)
+        # The site opens on Home; the 3D map only draws once the Lab tab is visible.
+        page.screenshot(path=str(dest/'home-desktop.png'),full_page=True)
+        page.locator('a[data-page=lab]').click()
         page.wait_for_function('() => window.renderer?.info.render.calls > 0',timeout=30000)
         checks['webgl']=page.evaluate('({calls:window.renderer.info.render.calls,triangles:window.renderer.info.render.triangles,graph:window.bioforgeGraphStats})')
         page.locator('#toast').wait_for(state='hidden')
@@ -74,7 +77,7 @@ def main():
         download.value.save_as(str(scratch/'smoke-fluxes.csv'))
         checks['flux_download_rows']=len((scratch/'smoke-fluxes.csv').read_text().splitlines())-1
         assert checks['flux_download_rows']==3493
-        page.locator('a[data-page=predictor]').click()
+        page.locator('#page-predictor').scroll_into_view_if_needed()
         page.locator('#p1').select_option('03');page.locator('#p4').select_option('22')
         with page.expect_response(lambda r:'/api/predict' in r.url and r.request.method=='POST',timeout=60000) as response:page.locator('#run-prediction').click()
         prediction=response.value.json();assert response.value.ok and prediction['result']['status']=='predicted'
@@ -90,18 +93,18 @@ def main():
         import hashlib
         assert hashlib.sha256((scratch/'downloaded-trees.joblib').read_bytes()).digest()==hashlib.sha256((ROOT/'results/checkpoints/trees.joblib').read_bytes()).digest()
         checks['checkpoint_download_hash']='matched'
-        page.locator('a[data-page=evidence]').click();assert page.locator('#metrics-body tr').count()==3
+        page.get_by_text('How much should you trust these numbers?',exact=True).click();assert page.locator('#metrics-body tr').count()==3
         assert page.request.get(args.url.rstrip('/')+'/reports/roadmap.md').ok
         page.get_by_text('Dataset selection details',exact=True).click()
         page.get_by_role('button',name='Show all 20 resource decisions').click();assert page.locator('.dataset-table').evaluate('(e)=>e.classList.contains("expanded")')
         page.screenshot(path=str(screenshots/'evidence-desktop.png'),full_page=True)
         checks['evidence_decisions']=page.locator('#dataset-body tr').count()
-        page.locator('a[data-page=notebook]').click();page.wait_for_function('() => document.querySelectorAll(".history-item").length > 0');page.locator('.history-item').first.click();page.get_by_role('button',name='Open this exploration').wait_for()
+        page.get_by_text('Your saved experiments',exact=True).click();page.wait_for_function('() => document.querySelectorAll(".history-item").length > 0');page.locator('.history-item').first.click();page.get_by_role('button',name='Open this exploration').wait_for()
         history_before=page.request.get(args.url.rstrip('/')+'/api/history').json()
         page.get_by_role('button',name='Open this exploration').click()
         assert len(page.request.get(args.url.rstrip('/')+'/api/history').json())==len(history_before)
         checks['history_restores_without_execution']=True
-        page.locator('a[data-page=workbench]').click()
+        page.locator('#reaction-map').scroll_into_view_if_needed()
         page.locator('#network-color').select_option('flux');page.locator('#reset-camera').click();page.locator('#toggle-motion').click()
         distance=page.evaluate('window.bioforgeNetwork.camera.position.distanceTo(window.bioforgeNetwork.controls.target)')
         page.locator('#zoom-in').click();assert page.evaluate('window.bioforgeNetwork.camera.position.distanceTo(window.bioforgeNetwork.controls.target)')<distance
@@ -116,9 +119,10 @@ def main():
         page.locator('#toast').wait_for(state='hidden')
         page.screenshot(path=str(screenshots/'workbench-mobile.png'),full_page=True)
         checks['mobile_no_horizontal_overflow']=True
-        for name in ['predictor','evidence','notebook']:
-            page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
+        for name in ['home','team','lab']:
+            page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(200)
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'),f'Mobile overflow: {name}'
+            page.screenshot(path=str(screenshots/f'{name}-mobile.png'),full_page=True)
         checks['mobile_all_pages_no_overflow']=True
         checks['page_errors']=errors
         browser.close()

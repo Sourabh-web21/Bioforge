@@ -19,13 +19,13 @@ def main():
         page.goto(args.url.rstrip('/')+'/',wait_until='networkidle');page.wait_for_function('() => window.bioforgeReady===true',timeout=120000)
         page.add_script_tag(content=(ROOT/'tests/assets/axe.min.js').read_text(encoding='utf-8'))
         for mode in ['Guided','Detailed']:
-            page.get_by_role('button',name=mode,exact=True).click()
-            for name in ['workbench','predictor','evidence','notebook']:
+            page.locator('a[data-page=lab]').click();page.get_by_role('button',name=mode,exact=True).click()
+            for name in ['home','lab','team']:
                 page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
                 report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
                 reports[f'{mode.lower()}_{name}']={'violations':report['violations'],'incomplete':report['incomplete'],'passes':len(report['passes'])}
         page.get_by_role('button',name='Guided',exact=True).click()
-        page.locator('a[data-page=workbench]').click()
+        page.locator('a[data-page=lab]').click()
         page.get_by_role('button',name='New to this? Take a quick tour').click();assert page.locator('#help-dialog').evaluate('(e)=>e.open')
         page.wait_for_timeout(100)
         report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
@@ -36,7 +36,7 @@ def main():
         page.get_by_role('button',name='Units',exact=True).click();assert 'gDW' in page.locator('#help-content').inner_text()
         page.get_by_role('button',name='3D map',exact=True).click();assert 'Spheres' in page.locator('#help-content').inner_text()
         page.get_by_role('button',name='Image credits',exact=True).click();page.wait_for_selector('.media-credits-grid img')
-        assert page.locator('.media-credits-grid img').count()==2
+        assert page.locator('.media-credits-grid img').count()==3
         assert page.locator('.media-credits-grid').evaluate('(e)=>[...e.querySelectorAll("img")].every(i=>i.complete&&i.naturalWidth>0)')
         page.screenshot(path=str(screenshots/'image-credits-overlay.png'),full_page=True)
         checks['licensed_image_credits_and_loaded_images']=True

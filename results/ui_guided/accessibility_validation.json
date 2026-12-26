@@ -1,7 +1,766 @@
 {
   "axe_version": "4.14.1",
   "pages": {
-    "guided_workbench": {
+    "guided_home": {
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<strong id=\"breadcrumb-current\">Home</strong>",
+              "target": [
+                "#breadcrumb-current"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" data-mode=\"guided\" aria-pressed=\"true\">Guided</button>",
+              "target": [
+                "button[data-mode=\"guided\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" data-mode=\"detailed\" aria-pressed=\"false\">Detailed</button>",
+              "target": [
+                "button[data-mode=\"detailed\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span id=\"connection-text\">Local solver ready</span>",
+              "target": [
+                "#connection-text"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"micro hero-micro\">Runs on this computer \u00b7 yeast \u00b7 no physical experiment</p>",
+              "target": [
+                ".hero-micro"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "178.2pt (237.6px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h1 id=\"home-title\" class=\"display display-xl\">Bioforge</h1>",
+              "target": [
+                "#home-title"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "19.5pt (26px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"statement\">Try an experiment on a cell<br>before you grow one.</p>",
+              "target": [
+                ".hero-foot > .statement"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dt>Reactions mapped</dt>",
+              "target": [
+                "div:nth-child(1) > dt"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "18.8pt (25px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dd>3,493</dd>",
+              "target": [
+                "div:nth-child(1) > dd"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dt>Designs measured</dt>",
+              "target": [
+                "div:nth-child(2) > dt"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "18.8pt (25px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dd>250</dd>",
+              "target": [
+                "div:nth-child(2) > dd"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dt>Stages finished</dt>",
+              "target": [
+                "div:nth-child(3) > dt"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "18.8pt (25px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dd>3 of 9</dd>",
+              "target": [
+                "div:nth-child(3) > dd"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<a class=\"scene-cta\" href=\"#lab\">Open the Lab</a>",
+              "target": [
+                ".scene-hero > .scene-inner > .scene-cta[href$=\"#lab\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "15.8pt (21px)",
+                    "fontWeight": "bold",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "3:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<article class=\"organism-card\">",
+                      "target": [
+                        ".organism-card:nth-child(3)"
+                      ]
+                    },
+                    {
+                      "html": "<img src=\"/media/ecoli-sem.jpg\" alt=\"Electron microscope photograph of many rod-shaped E. coli bacteria lying across each other\" loading=\"lazy\">",
+                      "target": [
+                        "img[src$=\"ecoli-sem.jpg\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" class=\"term\" aria-describedby=\"tip-putida\">P. putida<span class=\"tip\" id=\"tip-putida\" role=\"tooltip\">A soil bacterium that copes well with harsh chemicals, so industry uses it to make things that would poison other cells.</span></button>",
+              "target": [
+                "button[aria-describedby=\"tip-putida\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "10.1pt (13.5px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<article class=\"organism-card\">",
+                      "target": [
+                        ".organism-card:nth-child(3)"
+                      ]
+                    },
+                    {
+                      "html": "<img src=\"/media/ecoli-sem.jpg\" alt=\"Electron microscope photograph of many rod-shaped E. coli bacteria lying across each other\" loading=\"lazy\">",
+                      "target": [
+                        "img[src$=\"ecoli-sem.jpg\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p>A tough soil bacterium, used when the product is hard on the cell.</p>",
+              "target": [
+                ".organism-card:nth-child(3) > p"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<img src=\"/media/ecoli-sem.jpg\" alt=\"Electron microscope photograph of many rod-shaped E. coli bacteria lying across each other\" loading=\"lazy\">",
+                      "target": [
+                        "img[src$=\"ecoli-sem.jpg\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<figcaption class=\"micro\">E. coli under an electron microscope</figcaption>",
+              "target": [
+                "section[aria-labelledby=\"home-factory\"] > .scene-plate > figcaption"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"micro\">04 \u00b7 The measurement</p>",
+              "target": [
+                ".scene-glow > .scene-inner > .micro"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "87.0pt (116px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h2 id=\"home-glow\" class=\"display\">The answer<br>is a glow</h2>",
+              "target": [
+                "#home-glow"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "19.5pt (26px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"statement\">Weighing the product is slow, so the cells carry a borrowed jellyfish gene that makes them <span class=\"glow-word\">glow green</span> when it appears. A plate reader watches that light from six to twelve hours and reports how fast it climbs.</p>",
+              "target": [
+                ".scene-glow > .scene-inner > .statement"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "19.5pt (26px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span class=\"glow-word\">glow green</span>",
+              "target": [
+                ".glow-word"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"aside\">That reading is a brightness, not a weight. It tells you which design looks promising. It does not tell you how many grams come out of a tank, and Bioforge does not pretend otherwise.</p>",
+              "target": [
+                ".scene-glow > .scene-inner > .aside"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<figcaption class=\"micro\">Yeast under an ordinary light microscope</figcaption>",
+              "target": [
+                ".plate-right > figcaption"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            }
+          ]
+        }
+      ],
+      "passes": 27
+    },
+    "guided_lab": {
       "violations": [],
       "incomplete": [
         {
@@ -206,9 +965,9 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"30\" text-anchor=\"end\">0.979</text>",
+              "html": "<text x=\"52\" y=\"30\" text-anchor=\"end\">0.489</text>",
               "target": [
-                "text[y=\"30\"]"
+                "text[y=\"30\"][x=\"52\"][text-anchor=\"end\"]"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
             },
@@ -278,7 +1037,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"73.25\" text-anchor=\"end\">0.734</text>",
+              "html": "<text x=\"52\" y=\"73.25\" text-anchor=\"end\">0.367</text>",
               "target": [
                 "text[y=\"73.25\"]"
               ],
@@ -314,7 +1073,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"179.5\" y=\"217\" text-anchor=\"middle\">0.047</text>",
+              "html": "<text x=\"179.5\" y=\"217\" text-anchor=\"middle\">0.024</text>",
               "target": [
                 "text[x=\"179.5\"]"
               ],
@@ -350,7 +1109,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"116.5\" text-anchor=\"end\">0.489</text>",
+              "html": "<text x=\"52\" y=\"116.5\" text-anchor=\"end\">0.245</text>",
               "target": [
                 "text[y=\"116.5\"]"
               ],
@@ -386,7 +1145,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"297\" y=\"217\" text-anchor=\"middle\">0.095</text>",
+              "html": "<text x=\"297\" y=\"217\" text-anchor=\"middle\">0.047</text>",
               "target": [
                 "text[x=\"297\"][y=\"217\"][text-anchor=\"middle\"]"
               ],
@@ -422,7 +1181,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"159.75\" text-anchor=\"end\">0.245</text>",
+              "html": "<text x=\"52\" y=\"159.75\" text-anchor=\"end\">0.122</text>",
               "target": [
                 "text[y=\"159.75\"]"
               ],
@@ -458,7 +1217,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"414.5\" y=\"217\" text-anchor=\"middle\">0.142</text>",
+              "html": "<text x=\"414.5\" y=\"217\" text-anchor=\"middle\">0.071</text>",
               "target": [
                 "text[x=\"414.5\"]"
               ],
@@ -530,7 +1289,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"532\" y=\"217\" text-anchor=\"middle\">0.189</text>",
+              "html": "<text x=\"532\" y=\"217\" text-anchor=\"middle\">0.095</text>",
               "target": [
                 "text[x=\"532\"]"
               ],
@@ -855,24 +1614,773 @@
           ]
         }
       ],
-      "passes": 30
+      "passes": 29
     },
-    "guided_predictor": {
+    "guided_team": {
       "violations": [],
       "incomplete": [],
-      "passes": 24
+      "passes": 22
     },
-    "guided_evidence": {
+    "detailed_home": {
       "violations": [],
-      "incomplete": [],
-      "passes": 23
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<strong id=\"breadcrumb-current\">Home</strong>",
+              "target": [
+                "#breadcrumb-current"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" data-mode=\"guided\" aria-pressed=\"false\">Guided</button>",
+              "target": [
+                "button[data-mode=\"guided\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" data-mode=\"detailed\" aria-pressed=\"true\">Detailed</button>",
+              "target": [
+                "button[data-mode=\"detailed\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span id=\"connection-text\">Local solver ready</span>",
+              "target": [
+                "#connection-text"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"micro hero-micro\">Runs on this computer \u00b7 yeast \u00b7 no physical experiment</p>",
+              "target": [
+                ".hero-micro"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "178.2pt (237.6px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h1 id=\"home-title\" class=\"display display-xl\">Bioforge</h1>",
+              "target": [
+                "#home-title"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "19.5pt (26px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"statement\">Try an experiment on a cell<br>before you grow one.</p>",
+              "target": [
+                ".hero-foot > .statement"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dt>Reactions mapped</dt>",
+              "target": [
+                "div:nth-child(1) > dt"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "18.8pt (25px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dd>3,493</dd>",
+              "target": [
+                "div:nth-child(1) > dd"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dt>Designs measured</dt>",
+              "target": [
+                "div:nth-child(2) > dt"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "18.8pt (25px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dd>250</dd>",
+              "target": [
+                "div:nth-child(2) > dd"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dt>Stages finished</dt>",
+              "target": [
+                "div:nth-child(3) > dt"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "18.8pt (25px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<dd>3 of 9</dd>",
+              "target": [
+                "div:nth-child(3) > dd"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-hero\" data-scene=\"\" style=\"--p: 0.941;\">",
+                      "target": [
+                        ".scene-hero"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<a class=\"scene-cta\" href=\"#lab\">Open the Lab</a>",
+              "target": [
+                ".scene-hero > .scene-inner > .scene-cta[href$=\"#lab\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "15.8pt (21px)",
+                    "fontWeight": "bold",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "3:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<article class=\"organism-card\">",
+                      "target": [
+                        ".organism-card:nth-child(3)"
+                      ]
+                    },
+                    {
+                      "html": "<img src=\"/media/ecoli-sem.jpg\" alt=\"Electron microscope photograph of many rod-shaped E. coli bacteria lying across each other\" loading=\"lazy\">",
+                      "target": [
+                        "img[src$=\"ecoli-sem.jpg\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" class=\"term\" aria-describedby=\"tip-putida\">P. putida<span class=\"tip\" id=\"tip-putida\" role=\"tooltip\">A soil bacterium that copes well with harsh chemicals, so industry uses it to make things that would poison other cells.</span></button>",
+              "target": [
+                "button[aria-describedby=\"tip-putida\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "10.1pt (13.5px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<article class=\"organism-card\">",
+                      "target": [
+                        ".organism-card:nth-child(3)"
+                      ]
+                    },
+                    {
+                      "html": "<img src=\"/media/ecoli-sem.jpg\" alt=\"Electron microscope photograph of many rod-shaped E. coli bacteria lying across each other\" loading=\"lazy\">",
+                      "target": [
+                        "img[src$=\"ecoli-sem.jpg\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p>A tough soil bacterium, used when the product is hard on the cell.</p>",
+              "target": [
+                ".organism-card:nth-child(3) > p"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": null,
+                    "bgColor": null,
+                    "contrastRatio": 0,
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1",
+                    "shadowColor": null,
+                    "colorParse": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<img src=\"/media/ecoli-sem.jpg\" alt=\"Electron microscope photograph of many rod-shaped E. coli bacteria lying across each other\" loading=\"lazy\">",
+                      "target": [
+                        "img[src$=\"ecoli-sem.jpg\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<figcaption class=\"micro\">E. coli under an electron microscope</figcaption>",
+              "target": [
+                "section[aria-labelledby=\"home-factory\"] > .scene-plate > figcaption"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"micro\">04 \u00b7 The measurement</p>",
+              "target": [
+                ".scene-glow > .scene-inner > .micro"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "87.0pt (116px)",
+                    "fontWeight": "bold",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h2 id=\"home-glow\" class=\"display\">The answer<br>is a glow</h2>",
+              "target": [
+                "#home-glow"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "19.5pt (26px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"statement\">Weighing the product is slow, so the cells carry a borrowed jellyfish gene that makes them <span class=\"glow-word\">glow green</span> when it appears. A plate reader watches that light from six to twelve hours and reports how fast it climbs.</p>",
+              "target": [
+                ".scene-glow > .scene-inner > .statement"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "19.5pt (26px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span class=\"glow-word\">glow green</span>",
+              "target": [
+                ".glow-word"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p class=\"aside\">That reading is a brightness, not a weight. It tells you which design looks promising. It does not tell you how many grams come out of a tank, and Bioforge does not pretend otherwise.</p>",
+              "target": [
+                ".scene-glow > .scene-inner > .aside"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": "pseudoContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"scene scene-dark scene-glow\" data-scene=\"\" aria-labelledby=\"home-glow\" style=\"--p: 1.000;\">",
+                      "target": [
+                        ".scene-glow"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined due to a pseudo element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<figcaption class=\"micro\">Yeast under an ordinary light microscope</figcaption>",
+              "target": [
+                ".plate-right > figcaption"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+            }
+          ]
+        }
+      ],
+      "passes": 27
     },
-    "guided_notebook": {
-      "violations": [],
-      "incomplete": [],
-      "passes": 21
-    },
-    "detailed_workbench": {
+    "detailed_lab": {
       "violations": [],
       "incomplete": [
         {
@@ -1077,9 +2585,9 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"30\" text-anchor=\"end\">0.979</text>",
+              "html": "<text x=\"52\" y=\"30\" text-anchor=\"end\">0.489</text>",
               "target": [
-                "text[y=\"30\"]"
+                "text[y=\"30\"][x=\"52\"][text-anchor=\"end\"]"
               ],
               "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
             },
@@ -1149,7 +2657,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"73.25\" text-anchor=\"end\">0.734</text>",
+              "html": "<text x=\"52\" y=\"73.25\" text-anchor=\"end\">0.367</text>",
               "target": [
                 "text[y=\"73.25\"]"
               ],
@@ -1185,7 +2693,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"179.5\" y=\"217\" text-anchor=\"middle\">0.047</text>",
+              "html": "<text x=\"179.5\" y=\"217\" text-anchor=\"middle\">0.024</text>",
               "target": [
                 "text[x=\"179.5\"]"
               ],
@@ -1221,7 +2729,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"116.5\" text-anchor=\"end\">0.489</text>",
+              "html": "<text x=\"52\" y=\"116.5\" text-anchor=\"end\">0.245</text>",
               "target": [
                 "text[y=\"116.5\"]"
               ],
@@ -1257,7 +2765,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"297\" y=\"217\" text-anchor=\"middle\">0.095</text>",
+              "html": "<text x=\"297\" y=\"217\" text-anchor=\"middle\">0.047</text>",
               "target": [
                 "text[x=\"297\"][y=\"217\"][text-anchor=\"middle\"]"
               ],
@@ -1293,7 +2801,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"52\" y=\"159.75\" text-anchor=\"end\">0.245</text>",
+              "html": "<text x=\"52\" y=\"159.75\" text-anchor=\"end\">0.122</text>",
               "target": [
                 "text[y=\"159.75\"]"
               ],
@@ -1329,7 +2837,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"414.5\" y=\"217\" text-anchor=\"middle\">0.142</text>",
+              "html": "<text x=\"414.5\" y=\"217\" text-anchor=\"middle\">0.071</text>",
               "target": [
                 "text[x=\"414.5\"]"
               ],
@@ -1401,7 +2909,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<text x=\"532\" y=\"217\" text-anchor=\"middle\">0.189</text>",
+              "html": "<text x=\"532\" y=\"217\" text-anchor=\"middle\">0.095</text>",
               "target": [
                 "text[x=\"532\"]"
               ],
@@ -1722,34 +3230,7 @@
                 ".network-bottom-label > span:nth-child(2)"
               ],
               "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
-            }
-          ]
-        }
-      ],
-      "passes": 30
-    },
-    "detailed_predictor": {
-      "violations": [],
-      "incomplete": [
-        {
-          "id": "color-contrast",
-          "impact": "serious",
-          "tags": [
-            "cat.color",
-            "wcag2aa",
-            "wcag143",
-            "TTv5",
-            "TT13.c",
-            "EN-301-549",
-            "EN-9.1.4.3",
-            "ACT",
-            "RGAAv4",
-            "RGAA-3.2.1"
-          ],
-          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-          "help": "Elements must meet minimum color contrast ratio thresholds",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
-          "nodes": [
+            },
             {
               "any": [
                 {
@@ -1816,17 +3297,12 @@
           ]
         }
       ],
-      "passes": 24
+      "passes": 31
     },
-    "detailed_evidence": {
+    "detailed_team": {
       "violations": [],
       "incomplete": [],
-      "passes": 25
-    },
-    "detailed_notebook": {
-      "violations": [],
-      "incomplete": [],
-      "passes": 21
+      "passes": 22
     },
     "quick_start_overlay": {
       "violations": [],

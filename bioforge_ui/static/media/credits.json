@@ -10,9 +10,9 @@
     "year": 2016,
     "sha256": "1bbacbec00268f941a323867214e746f6237f1d9fddb9d71061552f5aa104067",
     "bytes": 706605,
-    "retrieved_utc": "2026-12-16T08:19:47.589783+00:00",
-    "modification": "Original source bytes preserved. CSS cropping, gradients and contextual labels applied in the interface.",
-    "role": "Species reference only; not a photograph of the experimental clone, a model output, or validation evidence."
+    "retrieved_utc": "2026-12-26T19:05:09.206623+00:00",
+    "role": "Species reference only; not a photograph of the experimental clone, a model output, or validation evidence.",
+    "modification": "Original source bytes preserved. CSS cropping, gradients and contextual labels applied in the interface."
   },
   {
     "file": "yeast-microscopy.jpg",
@@ -25,8 +25,23 @@
     "year": 1965,
     "sha256": "af5ee193f349e88d84e8f48b37f074c56953f260dc22f1b778fafc208ae9dafa",
     "bytes": 30218,
-    "retrieved_utc": "2026-12-16T08:19:48.624869+00:00",
-    "modification": "Original source bytes preserved. CSS cropping, gradients and contextual labels applied in the interface.",
+    "retrieved_utc": "2026-12-26T19:05:09.206822+00:00",
+    "role": "Species reference only; not a photograph of the experimental clone, a model output, or validation evidence.",
+    "modification": "Original source bytes preserved. CSS cropping, gradients and contextual labels applied in the interface."
+  },
+  {
+    "file": "ecoli-sem.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/E._coli_Bacteria_%287316101966%29.jpg/1280px-E._coli_Bacteria_%287316101966%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:EscherichiaColi_NIAID.jpg",
+    "title": "Escherichia coli bacteria, scanning electron micrograph",
+    "author": "NIAID",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:EscherichiaColi_NIAID.jpg",
+    "year": 2002,
+    "modification": "Acquired as the 1280 px wide rescaled version published by the source, not the full-resolution original. CSS cropping and contextual labels applied in the interface.",
+    "sha256": "93627df422c2e31123b6906623ba424fb9bad801d13d3737997b96fd0a71679f",
+    "bytes": 371360,
+    "retrieved_utc": "2026-12-26T19:05:09.207254+00:00",
     "role": "Species reference only; not a photograph of the experimental clone, a model output, or validation evidence."
   }
 ]

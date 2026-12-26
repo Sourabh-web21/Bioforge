@@ -1,0 +1,43 @@
+{
+  "opens_on": "page-home",
+  "scenes": 7,
+  "display_font": "Bahnschrift, \"Segoe UI Variable Display\", \"Franklin Gothic Medium\", \"Segoe UI\", sans-serif @ 237.6px",
+  "scene_progress": [
+    "0.929",
+    "1.000",
+    "1.000",
+    "0.792",
+    "1.000",
+    "1.000",
+    "1.000"
+  ],
+  "tooltip_on_keyboard_focus": true,
+  "simulation": {
+    "ok": true,
+    "status": "optimal",
+    "growth": 0.047347032420686934,
+    "tryptophan_export": 0.2263875507877358
+  },
+  "prediction": {
+    "ok": true,
+    "value": 143.10476190476192,
+    "units": "AU/h"
+  },
+  "team_cards": 3,
+  "mobile_fits_home": true,
+  "mobile_fits_lab": true,
+  "mobile_fits_team": true,
+  "reduced_motion_progress": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "page_errors": [],
+  "console_warnings_errors": [
+    "warning: [.WebGL-0x2d9c003f5a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  ]
+}
