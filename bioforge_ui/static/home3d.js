@@ -3,6 +3,7 @@
    connected cell; it is not a physical model of one, and nothing here is measured. */
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
+import { makeYeast, makeRod, makeSphereMicrobe, makeGenericCell } from '/organisms.js';
 
 const PARTS = [
   { name: 'Cell wall', tip: 'The tough outer shell. It holds the cell in shape and decides what gets in.', colour: 0x9fb48c, radius: 0.52, ring: 0 },
@@ -13,6 +14,12 @@ const PARTS = [
   { name: 'Sugar', tip: 'The food coming in. Its carbon ends up in new cells or in the product.', colour: 0xd9a463, radius: 0.3, ring: 2 },
   { name: 'Product', tip: 'The molecule we want the cell to make and release.', colour: 0xc6de6b, radius: 0.36, ring: 2 },
 ];
+
+
+// Seconds since the scene started, and since the last frame.
+function makeClock(){let last=performance.now()/1000,elapsed=0;
+  return{delta:0,get elapsed(){return elapsed},step(){const now=performance.now()/1000;
+    this.delta=Math.min(now-last,0.1);last=now;elapsed+=this.delta;return this.delta}}}
 
 export class CellScene {
   constructor(canvas, onHover) {
@@ -47,6 +54,8 @@ export class CellScene {
 
     this.build();
 
+    this.addOrganisms();
+
     this.raycaster = new THREE.Raycaster();
     this.pointer = new THREE.Vector2();
     this.hovered = null;
@@ -57,7 +66,7 @@ export class CellScene {
     this.observer.observe(canvas.parentElement);
     this.resize();
 
-    this.clock = new THREE.Clock();
+    this.clock = makeClock();
     this.renderer.setAnimationLoop(() => this.frame());
     window.bioforgeCell = this;
   }
@@ -101,12 +110,31 @@ export class CellScene {
     this.group.add(this.links);
   }
 
+  // Four organisms drift past as the reader scrolls, each one hoverable.
+  addOrganisms() {
+    const placements = [
+      { make: makeYeast, at: [-10.6, 4.4, -3], scale: 1.3, drift: 0.5 },
+      { make: makeRod, at: [10.8, 2.6, -4], scale: 1.2, drift: 0.8 },
+      { make: makeSphereMicrobe, at: [-10.2, -5.4, -5], scale: 1.1, drift: 1.15 },
+      { make: makeGenericCell, at: [9.6, 7.6, -5], scale: 1, drift: 1.5 },
+    ];
+    this.organisms = placements.map(({ make, at, scale, drift }) => {
+      const model = make();
+      model.scale.setScalar(scale);
+      model.userData.base = new THREE.Vector3(...at);
+      model.userData.drift = drift;
+      this.scene.add(model);
+      return model;
+    });
+    this.pickable = this.organisms.flatMap(model => model.children);
+  }
+
   track(event) {
     const rect = this.canvas.getBoundingClientRect();
     this.pointer.set((event.clientX - rect.left) / rect.width * 2 - 1,
                      -(event.clientY - rect.top) / rect.height * 2 + 1);
     this.raycaster.setFromCamera(this.pointer, this.camera);
-    const hit = this.raycaster.intersectObjects(this.nodes)[0];
+    const hit = this.raycaster.intersectObjects([...this.nodes, ...this.pickable], true)[0];
     const part = hit ? hit.object.userData.part : null;
     this.canvas.style.cursor = part ? 'pointer' : 'grab';
     if (part !== this.hovered) {
@@ -128,7 +156,7 @@ export class CellScene {
 
   frame() {
     if (!this.canvas.offsetParent) return;
-    const delta = Math.min(this.clock.getDelta(), 0.1);
+    const delta = this.clock.step();
     // Reduced motion: hold the cell assembled and still, but keep it draggable.
     const gather = this.still ? 1 : this.progress;
     const eased = gather * gather * (3 - 2 * gather);
@@ -138,7 +166,7 @@ export class CellScene {
       mesh.position.lerpVectors(loose, home, eased);
       if (!this.still) {
         mesh.rotation.y += delta * spin * 0.3;
-        mesh.position.y += Math.sin(this.clock.elapsedTime * spin + home.x) * 0.02;
+        mesh.position.y += Math.sin(this.clock.elapsed * spin + home.x) * 0.02;
       }
     }
 
@@ -148,6 +176,15 @@ export class CellScene {
     }
     this.linkGeometry.attributes.position.needsUpdate = true;
     this.links.material.opacity = 0.05 + eased * 0.32;
+
+    // The organisms sit outside the cell group and drift on their own.
+    for (const model of this.organisms) {
+      const { base, drift, tick } = model.userData;
+      const sway = this.still ? 0 : Math.sin(this.clock.elapsed * 0.3 * drift);
+      model.position.set(base.x + sway * 0.7, base.y + sway * 0.5 - eased * drift * 2.4, base.z);
+      if (!this.still) { model.rotation.y += delta * 0.18 * drift; tick?.(this.clock.elapsed); }
+      else tick?.(0);
+    }
 
     if (!this.still) this.group.rotation.y += delta * 0.07;
     this.camera.position.z = 24 - eased * 6;

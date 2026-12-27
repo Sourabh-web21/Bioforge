@@ -38,6 +38,7 @@
 <div class="app-shell">
   
   <main id="main-content" tabindex="-1">
+    <div class="drift-stage" aria-hidden="true"><canvas id="drift-canvas"></canvas></div>
     <section id="page-home" class="page active" aria-labelledby="home-title">
       <div class="cell-stage" aria-hidden="true"><canvas id="cell-canvas"></canvas></div>
       <div id="cell-tip" class="cell-tip" role="status" aria-live="polite" hidden></div>
@@ -62,7 +63,7 @@
         <div class="scene-inner">
           <p class="micro">01 · The cells</p>
           <h2 id="home-factory" class="display">Every cell is a<br>tiny factory</h2>
-          <p class="statement">A cell takes in food, breaks it apart and builds what it needs to live. Along the way it can build things we want too: medicines, flavours, fuels. Point at a cell to see what it is.</p>
+          <p class="statement">Cells eat, and build. Some of what they build, we want. Point at one to see what it is.</p>
         <div class="organism-row">
           <article class="organism-card">
             <svg class="organism-art" viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="36" cy="44" rx="23" ry="26" class="cell-body"/><circle cx="58" cy="24" r="12" class="cell-body"/><circle cx="33" cy="42" r="8" class="cell-core"/></svg>
@@ -97,7 +98,7 @@
             <div class="count"><strong class="display">2,220</strong><span class="micro">molecules</span></div>
             <div class="count"><strong class="display">909</strong><span class="micro">genes</span></div>
           </div>
-          <p class="aside">The Lab works out a speed for every one of them, then shows you the few that matter. You set the sugar and oxygen; the cell has to split what it gets between growing and making the product, so pushing one costs the other.</p>
+          <p class="aside">You set the food. The cell splits it between growing and making. More of one is less of the other.</p>
         </div>
         <figure class="scene-plate plate-right">
           <img src="/media/yeast-sem.jpg" alt="Electron microscope photograph of rounded budding yeast cells packed closely together" loading="lazy">
@@ -113,7 +114,7 @@
           <div class="knob-row" aria-hidden="true">
             <span class="knob" style="--knob:.75"></span><span class="knob" style="--knob:.3"></span><span class="knob" style="--knob:.95"></span><span class="knob" style="--knob:.5"></span><span class="knob" style="--knob:.65"></span>
           </div>
-          <p class="aside">Researchers turned five knobs different ways and measured what happened: <strong>250</strong> designs in all. Bioforge keeps them strictly apart, <strong>175</strong> to learn from, <strong>37</strong> to set the error bars, and <strong>38</strong> locked away until the very end so the final score is honest.</p>
+          <p class="aside"><strong>250</strong> designs were built and measured. <strong>38</strong> were locked away until the end, so the final score is honest.</p>
         </div>
       </section>
 
@@ -121,8 +122,8 @@
         <div class="scene-inner">
           <p class="micro">04 · The measurement</p>
           <h2 id="home-glow" class="display">The answer<br>is a glow</h2>
-          <p class="statement">Weighing the product is slow, so the cells carry a borrowed jellyfish gene that makes them <span class="glow-word">glow green</span> when it appears. A plate reader watches that light from six to twelve hours and reports how fast it climbs.</p>
-          <p class="aside">That reading is a brightness, not a weight. It tells you which design looks promising. It does not tell you how many grams come out of a tank, and Bioforge does not pretend otherwise.</p>
+          <p class="statement">Weighing is slow. So the cells carry a jellyfish gene and <span class="glow-word">glow green</span> instead. A reader watches how fast the light climbs.</p>
+          <p class="aside">That is brightness, not grams. It says which design looks promising, nothing more.</p>
         </div>
         <figure class="scene-plate plate-right">
           <img src="/media/yeast-microscopy.jpg" alt="Light microscope photograph of yeast cells, pale ovals on a blue background" loading="lazy">
@@ -134,13 +135,13 @@
         <div class="scene-inner">
           <p class="micro">05 · The guessing</p>
           <h2 id="home-models" class="display">Three guessers,<br>and how far off</h2>
-          <p class="statement">Bioforge can guess the glow for a design it has never seen. Three methods were checked against the 38 designs held back. Their average miss, in glow units per hour:</p>
+          <p class="statement">Three methods guessed the 38 held back. Average miss, in glow units per hour:</p>
         <ul class="miss-list">
           <li><strong>39.0</strong><span>Ridge, a straight-line method. The closest of the three.</span></li>
           <li><strong>43.3</strong><span>Trees, which splits designs into groups. This is the one the Lab uses by default.</span></li>
           <li><strong>49.8</strong><span>Mean, which ignores the design and guesses the average every time.</span></li>
         </ul>
-          <p class="aside">The gap between the best method and simply guessing the average is small. Five knobs are not much to go on, so treat a prediction as a hint about where to look next, not as an answer.</p>
+          <p class="aside">Barely better than guessing the average. Treat a prediction as a hint, not an answer.</p>
         </div>
       </section>
 
@@ -148,8 +149,8 @@
         <div class="scene-inner">
           <p class="micro">06 · The honest part</p>
           <h2 id="home-limits" class="display">What this<br>cannot do yet</h2>
-          <p class="statement">Bioforge has never run a physical experiment. Every number here comes from a calculation, or from someone else's published measurements.</p>
-          <p class="aside">The cell map is a general yeast model with known gaps, not a copy of any particular strain in any particular flask. All the learning data comes from a single study, so we cannot claim the predictions hold anywhere else.</p>
+          <p class="statement">Nothing here was grown. Every number is a calculation, or someone else's published measurement.</p>
+          <p class="aside">The map is a general yeast model with known gaps. The learning data is one study, so the predictions are not shown to hold elsewhere.</p>
           <a class="scene-cta" href="#lab">Open the Lab</a>
           <p class="home-credits micro">Photographs: yeast electron micrograph by Mogana Das Murtey and Patchamuthu Ramasamy (CC BY 3.0) · E. coli by NIAID (public domain) · yeast light micrograph by CDC / Dr. Hardin (public domain). <button type="button" class="text-link" data-help="credits">Full image credits</button></p>
         </div>
@@ -158,9 +159,9 @@
 
     <section id="page-lab" class="page" aria-labelledby="workbench-title">
       <div class="page-heading workbench-hero"><div class="hero-copy">
-        <div class="context-label">Yeast 7.6 · Constraint-based modelling</div>
-        <h1 id="workbench-title">Metabolic simulation</h1>
-        <p>Change the sugar and oxygen available to yeast. See how its estimated growth and release of an amino acid called tryptophan change.</p>
+        
+        <h1 id="workbench-title">Run an experiment</h1>
+        <p>Set the food. See what the cell grows and what it releases.</p>
         <button class="text-link hero-help" type="button" data-help="start"><svg><use href="#i-info"/></svg>New to this? Take a quick tour</button>
       </div><div class="hero-picture"><img src="/media/yeast-sem.jpg" alt="Reference scanning electron micrograph showing budding Saccharomyces cerevisiae yeast cells"><div class="microscopy-overlay"></div><div class="hero-image-caption"><strong>Yeast cells</strong><small>Reference microscopy · S. cerevisiae</small><button type="button" data-help="credits">Image credits ↗</button></div></div></div>
 
@@ -175,7 +176,7 @@
       <div class="model-strip"><span class="organism-symbol">◉</span><strong>S. cerevisiae</strong><span class="strip-separator"></span><span>Yeast 7.6</span><span class="strip-separator"></span><span><b id="model-reactions">—</b> reactions</span><span class="strip-separator"></span><span><b id="model-genes">—</b> genes</span><span class="strip-right"><span class="amber-dot"></span>Model quality: qualified</span></div>
 
       <div class="workbench-grid learning-workspace">
-        <section class="panel conditions-panel"><div class="panel-title"><h2>Experiment settings</h2><button class="map-help-button" type="button" data-help="units">What do the units mean?</button></div>
+        <section class="panel conditions-panel"><div class="panel-title"><h2>Settings</h2><button class="map-help-button" type="button" data-help="units">Units?</button></div>
           <form id="simulation-form">
             <ol class="wizard-rail" id="wizard-rail" aria-label="Steps">
               <li data-rail="1" class="at">Food</li><li data-rail="2">Goal</li><li data-rail="3">Genes</li><li data-rail="4">Run</li>
@@ -184,24 +185,24 @@
             <fieldset><legend>What the cells get to eat</legend>
               <label class="field-label" for="glucose">Sugar (glucose) <span>mmol/gDW/h</span></label>
               <div class="numeric-row"><input id="glucose" name="glucose" type="number" min="0" max="20" step="0.1" value="1" aria-describedby="glucose-explainer" required><span>maximum uptake</span></div>
-              <p class="input-explainer" id="glucose-explainer">Glucose is the cell's food. Set how fast the model can take it in.</p>
+              <p class="input-explainer" id="glucose-explainer">Their food. How much they can take in.</p>
               <input id="glucose-range" type="range" min="0" max="20" step="0.1" value="1" aria-label="Glucose availability slider"><div class="range-labels"><span>No sugar</span><span>More sugar</span></div>
               <label class="field-label" for="oxygen">Oxygen <span>mmol/gDW/h</span></label>
               <div class="numeric-row"><input id="oxygen" name="oxygen" type="number" min="0" max="1000" step="1" value="10" aria-describedby="oxygen-explainer" required><span>maximum uptake</span></div>
-              <p class="input-explainer" id="oxygen-explainer">Oxygen helps the cell obtain energy. Choose an uptake limit.</p>
+              <p class="input-explainer" id="oxygen-explainer">How much air they get.</p>
               <div class="preset-row"><button type="button" data-oxygen="0">None · 0</button><button type="button" data-oxygen="10" class="selected">Limited · 10</button><button type="button" data-oxygen="1000">High · 1000</button></div>
             </fieldset>
             </div>
             <div class="wizard-step" data-step="2" hidden>
             <fieldset><legend>What you want them to do</legend>
               <div class="objective-options"><label><input type="radio" name="objective" value="tryptophan" checked><span><svg><use href="#i-flask"/></svg>Make tryptophan</span></label><label><input type="radio" name="objective" value="growth"><span><svg><use href="#i-spark"/></svg>Grow the cells</span></label></div>
-              <p class="field-help" id="objective-explainer">Make as much tryptophan as possible while keeping some cell growth.</p>
-              <div id="retention-control"><label class="field-label" for="growth-fraction">Minimum growth to keep <output id="growth-output">50%</output></label><input id="growth-fraction" type="range" min="0" max="100" step="5" value="50"><div class="range-labels"><span>More product</span><span>More growth</span></div><p class="input-explainer">A percentage of the maximum growth possible with these conditions.</p></div>
+              <p class="field-help" id="objective-explainer">Make the product, but keep growing.</p>
+              <div id="retention-control"><label class="field-label" for="growth-fraction">Minimum growth to keep <output id="growth-output">50%</output></label><input id="growth-fraction" type="range" min="0" max="100" step="5" value="50"><div class="range-labels"><span>More product</span><span>More growth</span></div><p class="input-explainer">Share of the fastest growth these settings allow.</p></div>
             </fieldset>
             </div>
             <div class="wizard-step" data-step="3" hidden>
             <fieldset><legend>Genes you want switched off</legend>
-              <p class="field-help">Switching a gene off removes the step it performs, so the cell has to find another route. Leave them all on if you are not sure.</p>
+              <p class="field-help">Each switch closes one route. Leave them alone if unsure.</p>
               <div id="knockout-options"></div>
               <p class="field-help" id="knockout-count">None switched off</p>
             </fieldset>
@@ -232,14 +233,14 @@
             <article class="metric-card"><div class="metric-title">Glucose uptake <svg><use href="#i-grid"/></svg></div><div class="metric-value"><span id="uptake-result">—</span><small>mmol/gDW/h</small></div><p id="uptake-description">The calculated rate of sugar uptake.</p><div class="metric-meter"><span id="uptake-meter"></span></div></article>
           </div>
           <div class="comparison" id="scenario-comparison" hidden></div>
-          <section class="result-chart chart-panel"><div class="panel-title"><div><h2>Growth and product trade-off</h2><p>How the maximum release of tryptophan changes as the growth requirement increases.</p></div></div><div id="envelope-chart" class="chart-placeholder">Run an experiment to calculate this curve.</div><div class="chart-footnote">Growth: 1/h · Export: mmol/gDW/h · Solver optima, without statistical error bars</div><details class="detail-panel" data-detail-panel><summary>Exact envelope values</summary><div class="table-wrap"><table><thead><tr><th>Minimum growth (1/h)</th><th>Maximum export (mmol/gDW/h)</th><th>Solver status</th></tr></thead><tbody id="envelope-values"></tbody></table></div></details></section><div class="result-actions"><button type="button" class="secondary-button" id="show-network"><svg><use href="#i-cube"/></svg>Explore the reaction map</button><button type="button" class="text-link" id="show-analysis-details">Technical results & downloads ↓</button></div>
+          <section class="result-chart chart-panel"><div class="panel-title"><div><h2>Growth and product trade-off</h2><p>Ask for more growth, get less product.</p></div></div><div id="envelope-chart" class="chart-placeholder">Run an experiment to calculate this curve.</div><div class="chart-footnote">Growth: 1/h · Export: mmol/gDW/h · Solver optima, without statistical error bars</div><details class="detail-panel" data-detail-panel><summary>Exact envelope values</summary><div class="table-wrap"><table><thead><tr><th>Minimum growth (1/h)</th><th>Maximum export (mmol/gDW/h)</th><th>Solver status</th></tr></thead><tbody id="envelope-values"></tbody></table></div></details></section><div class="result-actions"><button type="button" class="secondary-button" id="show-network"><svg><use href="#i-cube"/></svg>Explore the reaction map</button><button type="button" class="text-link" id="show-analysis-details">Technical results & downloads ↓</button></div>
           <p id="result-conditions" class="result-conditions" hidden></p><p class="result-caveat"><svg><use href="#i-shield"/></svg>These are calculated rates from a yeast model. Real production needs experimental verification. <a href="#lab">See the evidence below.</a></p>
         </section>
 
-        <section class="panel network-panel" id="reaction-map" aria-labelledby="network-title"><div class="network-header"><div><h2 id="network-title">Explore the cell's reaction map</h2><p>Follow chemical connections between nutrients and products. Select a reaction to learn more.</p></div><div class="view-tag"><svg><use href="#i-cube"/></svg>Interactive 3D</div></div>
+        <section class="panel network-panel" id="reaction-map" aria-labelledby="network-title"><div class="network-header"><div><h2 id="network-title">Explore the cell's reaction map</h2><p>Pick a node to see its reaction.</p></div><div class="view-tag"><svg><use href="#i-cube"/></svg>Interactive 3D</div></div>
           <div id="network-stage" class="network-stage"><canvas id="network-canvas" aria-label="Interactive schematic 3D metabolic reaction network"></canvas><div class="network-grid-overlay"></div><div class="network-top-label"><span class="live-dot"></span><span id="network-status">Waiting for the first calculation</span></div><div class="network-annotation carbon-annotation">CARBON METABOLISM</div><div class="network-annotation product-annotation">TRYPTOPHAN NEIGHBORHOOD</div><div id="network-empty" class="network-empty"><svg><use href="#i-cube"/></svg><strong>Preparing your workspace</strong><span>The first model load takes a few seconds.</span></div><div class="network-toolbar"><button id="zoom-out" type="button" title="Zoom out" aria-label="Zoom out">−</button><button id="zoom-in" type="button" title="Zoom in" aria-label="Zoom in">+</button><button id="reset-camera" title="Reset camera" aria-label="Reset camera"><svg><use href="#i-reset"/></svg></button><button id="toggle-motion" title="Pause visual animation" aria-label="Pause visual animation">Ⅱ</button><select id="network-color" aria-label="Network color mode"><option value="pathway">By pathway</option><option value="flux">By flux</option></select></div><div class="network-bottom-label">Drag to orbit <span>·</span> Scroll to zoom <span>·</span> Click a node to inspect</div><div id="node-inspector" class="node-inspector" hidden><button id="close-inspector" aria-label="Close node details">×</button><div class="eyebrow" id="node-kind"></div><h3 id="node-title"></h3><div id="node-info"></div></div></div>
           <div class="network-caption"><div class="network-legend"><span><i class="legend-carbon"></i>Carbon pathways</span><span><i class="legend-product"></i>Product pathway</span><span><i class="legend-external"></i>External metabolites</span></div><button type="button" class="map-help-button" data-help="map">How to read the map <svg><use href="#i-info"/></svg></button><select id="reaction-inspector" class="reaction-inspector" aria-label="Inspect a reaction without using the 3D canvas"><option value="">Inspect a reaction…</option></select></div>
-          <p class="map-explainer">The map is a simplified view of chemical reactions. Moving dots illustrate calculated flows.</p>
+          <p class="map-explainer">Simplified. The moving dots are calculated rates.</p>
         </section>
       </div>
 
@@ -248,16 +249,16 @@
         <div class="analysis-grid"><section class="panel interpretation-panel"><div class="panel-title"><h2>Technical result</h2><svg class="inline-icon"><use href="#i-info"/></svg></div><p id="scenario-explanation">Detailed results will appear after calculation.</p><div id="numeric-quality" class="subtle-status">Numerical checks pending</div><div id="fva-result" class="fva-result" hidden></div><div class="download-row"><a id="download-run" class="secondary-button disabled" aria-disabled="true"><svg><use href="#i-download"/></svg>Run record</a><a id="download-fluxes" class="secondary-button disabled" aria-disabled="true">Flux CSV</a></div></section></div>
       </details>
 
-      <section id="page-predictor" class="lab-block" aria-labelledby="predictor-title"><div class="page-heading"><div><div class="context-label">Machine learning · yeast reporter</div><h1 id="predictor-title">Promoter design prediction</h1><p>Configure five promoter identities and predict the reporter response with a frozen model.</p></div></div>
-      <div class="task-notice"><svg><use href="#i-info"/></svg><div><strong>Promoter design</strong><p>A promoter helps control gene expression. Here we can choose the promoter attached to each of five genes. The codes identify categories without ranking their strength. The predicted signal is measured in arbitrary fluorescence units per hour (AU/h). <button class="text-link" type="button" data-help="biology">Learn about genes and promoters →</button></p></div></div>
-      <div class="predictor-grid"><section class="panel design-panel"><div class="panel-title"><h2>Choose your gene settings</h2></div><p class="panel-copy">Choose a promoter for each gene. You can start from an example and change individual inputs.</p><form id="prediction-form"><div id="promoter-fields" class="promoter-fields"></div><div class="prediction-example-row"><button type="button" class="secondary-button" id="prediction-example">Load an example design</button><button type="button" class="text-link" id="prediction-change-one">Change one promoter →</button></div><details id="predictor-advanced" class="detail-panel advanced" data-detail-panel><summary>Machine learning model <span id="selected-model-label">Tree ensemble</span></summary><div class="detail-content"><label class="field-label" for="predictor-model">Fitted predictor</label><select id="predictor-model"><option value="trees">Tree ensemble · selected on development data</option><option value="ridge">Ridge regression · additive effects</option><option value="mean">Mean baseline · no genotype effects</option></select><p class="field-help">The tree model was selected during development. Ridge achieved the lower error on the final cohort.</p></div></details><button class="primary-button" id="run-prediction" disabled><span>Predict the signal</span><svg><use href="#i-arrow"/></svg></button></form></section>
-        <section class="panel prediction-result-panel"><div class="panel-title"><h2>Predicted fluorescent signal</h2></div><p id="prediction-stale" class="stale-notice" role="status" hidden>Design changed. Predict again to update the result.</p><div class="prediction-value"><span id="prediction-result">—</span><small>AU/h</small></div><p>Whole-well GFP fluorescence slope from 6 to 12 hours.</p><div id="prediction-interval" class="prediction-interval"><span>Run a prediction to see its interval.</span></div><p class="plain-interval">The range estimates uncertainty in the signal. The calibration used historical designs from the same study.</p><details class="detail-panel prediction-detail" data-detail-panel><summary>Statistical explanation</summary><p id="prediction-explanation" class="prediction-explanation">The interval is calibrated using separate genotype groups. Shared batches and new conditions can invalidate its assumptions.</p></details><p class="result-caveat">Fluorescence is an experimental signal influenced by cell growth and reporter expression. Product concentration requires other measurements.</p><a id="download-prediction" class="secondary-button disabled" aria-disabled="true"><svg><use href="#i-download"/></svg>Download prediction record</a></section></div>
+      <section id="page-predictor" class="lab-block" aria-labelledby="predictor-title"><div class="page-heading"><div><h1 id="predictor-title">Predict the glow</h1><p>Set five promoters. Get a predicted brightness.</p></div></div>
+      <div class="task-notice"><svg><use href="#i-info"/></svg><div><strong>Promoter design</strong><p>A promoter sets how loudly a gene is read. The codes name them; they do not rank them. <button class="text-link" type="button" data-help="biology">Learn about genes and promoters →</button></p></div></div>
+      <div class="predictor-grid"><section class="panel design-panel"><div class="panel-title"><h2>Choose your gene settings</h2></div><p class="panel-copy">One promoter per gene.</p><form id="prediction-form"><div id="promoter-fields" class="promoter-fields"></div><div class="prediction-example-row"><button type="button" class="secondary-button" id="prediction-example">Load an example design</button><button type="button" class="text-link" id="prediction-change-one">Change one promoter →</button></div><details id="predictor-advanced" class="detail-panel advanced" data-detail-panel><summary>Machine learning model <span id="selected-model-label">Tree ensemble</span></summary><div class="detail-content"><label class="field-label" for="predictor-model">Fitted predictor</label><select id="predictor-model"><option value="trees">Tree ensemble · selected on development data</option><option value="ridge">Ridge regression · additive effects</option><option value="mean">Mean baseline · no genotype effects</option></select><p class="field-help">Trees were picked first. Ridge did better on the final test.</p></div></details><button class="primary-button" id="run-prediction" disabled><span>Predict the signal</span><svg><use href="#i-arrow"/></svg></button></form></section>
+        <section class="panel prediction-result-panel"><div class="panel-title"><h2>Predicted fluorescent signal</h2></div><p id="prediction-stale" class="stale-notice" role="status" hidden>Design changed. Predict again to update the result.</p><div class="prediction-value"><span id="prediction-result">—</span><small>AU/h</small></div><p>How fast the green light climbs, hours six to twelve.</p><div id="prediction-interval" class="prediction-interval"><span>Run a prediction to see its interval.</span></div><p class="plain-interval">The range is how unsure the model is.</p><details class="detail-panel prediction-detail" data-detail-panel><summary>Statistical explanation</summary><p id="prediction-explanation" class="prediction-explanation">The interval is calibrated using separate genotype groups. Shared batches and new conditions can invalidate its assumptions.</p></details><p class="result-caveat">Brightness is affected by growth as well as by the reporter. It is not a concentration.</p><a id="download-prediction" class="secondary-button disabled" aria-disabled="true"><svg><use href="#i-download"/></svg>Download prediction record</a></section></div>
       <div id="prediction-error" class="error-banner" role="alert" hidden></div>
       <details class="panel checkpoint-panel disclosure-panel detail-panel" id="checkpoint-details" data-detail-panel><summary>Download trained machine learning models</summary><div class="panel-title detail-content"><p>Each checkpoint includes its fitted encoder and estimator.</p><a class="text-link" href="/reports/model_artifacts.md" target="_blank" rel="noopener">Loading guide ↗</a></div><div class="checkpoint-grid"><a href="/api/checkpoint/trees" aria-label="trees.joblib"><svg><use href="#i-download"/></svg><div><strong>trees.joblib</strong><span>Ensemble of decision trees</span></div><span>↓</span></a><a href="/api/checkpoint/ridge" aria-label="ridge.joblib"><svg><use href="#i-download"/></svg><div><strong>ridge.joblib</strong><span>Straight-line regression</span></div><span>↓</span></a><a href="/api/checkpoint/mean" aria-label="mean.joblib"><svg><use href="#i-download"/></svg><div><strong>mean.joblib</strong><span>Training-mean comparison baseline</span></div><span>↓</span></a></div></details>
     </section>
 
       <details class="lab-extra"><summary>How much should you trust these numbers?</summary>
-      <section id="page-evidence" class="lab-block" aria-labelledby="evidence-title"><div class="page-heading"><div><div class="context-label">Archived yeast benchmark</div><h1 id="evidence-title">Validation and research evidence</h1><p>Understand what Bioforge knows, where its estimates come from and what needs further research.</p></div><a class="secondary-button" href="/reports/validation_report.md" target="_blank" rel="noopener"><svg><use href="#i-book"/></svg>Full validation report</a></div>
+      <section id="page-evidence" class="lab-block" aria-labelledby="evidence-title"><div class="page-heading"><div><h1 id="evidence-title">How far to trust this</h1><p>Understand what Bioforge knows, where its estimates come from and what needs further research.</p></div><a class="secondary-button" href="/reports/validation_report.md" target="_blank" rel="noopener"><svg><use href="#i-book"/></svg>Full validation report</a></div>
       <div class="evidence-overview">
         <article class="panel evidence-explainer"><span class="example-icon"><svg><use href="#i-flask"/></svg></span><h2>Simulated in a computer</h2><p>The growth and tryptophan rates come from a mathematical yeast model. Its reactions have known quality issues, and real cells can behave differently.</p><button type="button" class="text-link" data-open-section="validation-details">See model checks →</button></article>
         <article class="panel evidence-explainer"><span class="example-icon"><svg><use href="#i-spark"/></svg></span><h2>Learned from experiments</h2><p>Our predictor learned from measured yeast fluorescence. It was checked on 38 genetic designs from the same study.</p><button type="button" class="text-link" data-open-section="validation-details">See prediction errors →</button></article>
@@ -279,7 +280,7 @@
     <section id="page-team" class="page" aria-labelledby="team-title">
       <div class="page-heading"><div>
         <h1 id="team-title">The team</h1>
-        <p>Three people build and test Bioforge.</p>
+        <p>Three people build this.</p>
       </div></div>
       <div class="team-grid">
         <article class="team-card reveal">
@@ -301,7 +302,7 @@
           <p class="team-bio" data-placeholder>Swayam, add a sentence or two about what you work on here.</p>
         </article>
       </div>
-      <p class="home-note">The grey text above is waiting to be filled in. Edit <code>bioforge_ui/static/index.html</code> and replace it, then remove the <code>data-placeholder</code> marker.</p>
+      
     </section>
 
     <footer class="site-footer">

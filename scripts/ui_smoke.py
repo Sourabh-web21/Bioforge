@@ -27,22 +27,26 @@ def main():
         checks['webgl']=page.evaluate('({calls:window.renderer.info.render.calls,triangles:window.renderer.info.render.triangles,graph:window.bioforgeGraphStats})')
         page.locator('#toast').wait_for(state='hidden')
         page.screenshot(path=str(dest/'workbench-desktop.png'),full_page=True)
-        assert page.locator('body').get_attribute('data-view')=='guided'
-        assert not page.locator('#simulation-advanced').evaluate('(e)=>e.open')
-        assert page.locator('#analysis-details').evaluate('(e)=>e.open')
+        # The Lab opens on its first step and walks forward; nothing runs on the way.
+        assert page.locator('.wizard-step:not([hidden])').count()==1
+        assert page.locator('.wizard-step[data-step="1"]').is_visible()
         runs_before=page.request.get(args.url.rstrip('/')+'/api/history').json()
-        page.get_by_role('button',name='Detailed',exact=True).click()
-        assert page.locator('#simulation-advanced').evaluate('(e)=>e.open')
-        assert page.locator('#envelope-values').is_visible()
-        page.get_by_role('button',name='Guided',exact=True).click()
+        for _ in range(3):page.locator('#wizard-next').click()
+        assert page.locator('.wizard-step[data-step="4"]').is_visible()
+        assert page.locator('#wizard-next').is_hidden()
+        assert page.locator('#wizard-summary').inner_text().startswith('Sugar ')
+        page.locator('#wizard-back').click()
+        assert page.locator('.wizard-step[data-step="3"]').is_visible()
         assert len(page.request.get(args.url.rstrip('/')+'/api/history').json())==len(runs_before)
+        # An example fills every step, so the flow jumps to the last one.
         page.locator('[data-example=growth]').click()
         assert page.locator('input[name=objective][value=growth]').is_checked()
         assert not page.locator('#retention-control').is_visible()
-        page.locator('#simulation-advanced summary').click()
+        assert page.locator('.wizard-step[data-step="4"]').is_visible()
+        page.locator('#wizard-back').click()
         page.locator('input[name=knockout]').first.check()
-        assert page.locator('#advanced-selection').inner_text()=='1 active'
-        page.locator('#simulation-advanced summary').click()
+        assert page.locator('#knockout-count').inner_text()=='1 switched off'
+        page.locator('input[name=knockout]').first.uncheck()
         # Establish a reproducible baseline even if the test server already has history.
         page.locator('[data-example=balanced]').click()
         if page.locator('#simulation-stale').is_visible():
@@ -51,11 +55,13 @@ def main():
         page.locator('[data-example=more-sugar]').click()
         assert page.locator('#glucose').input_value()=='2'
         assert page.locator('#simulation-stale').is_visible()
-        checks['guided_presets_and_mode_switch']=True
+        checks['guided_presets_and_steps']=True
         first=page.locator('#growth-result').inner_text()
         changed_glucose=2
+        # Sugar lives on the first step, the run button on the last.
+        for _ in range(3):page.locator('#wizard-back').click()
         page.locator('#glucose').fill(str(changed_glucose))
-        page.locator('#simulation-advanced summary').click()
+        for _ in range(3):page.locator('#wizard-next').click()
         page.locator('#include-fva').uncheck()
         with page.expect_response(lambda r:'/api/simulate' in r.url and r.request.method=='POST',timeout=90000) as response:page.locator('#run-simulation').click()
         result=response.value.json();assert response.value.ok and result['result']['status']=='optimal',result
