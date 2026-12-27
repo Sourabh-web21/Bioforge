@@ -18,14 +18,17 @@ def main():
         page.on('pageerror',lambda error:errors.append(str(error)))
         page.goto(args.url.rstrip('/')+'/',wait_until='networkidle');page.wait_for_function('() => window.bioforgeReady===true',timeout=120000)
         page.add_script_tag(content=(ROOT/'tests/assets/axe.min.js').read_text(encoding='utf-8'))
-        for mode in ['Guided','Detailed']:
-            page.locator('a[data-page=lab]').click();page.get_by_role('button',name=mode,exact=True).click()
-            for name in ['home','lab','team']:
-                page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
-                report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
-                reports[f'{mode.lower()}_{name}']={'violations':report['violations'],'incomplete':report['incomplete'],'passes':len(report['passes'])}
-        page.get_by_role('button',name='Guided',exact=True).click()
+        for name in ['home','lab','team']:
+            page.locator(f'a[data-page={name}]').click();page.wait_for_timeout(150)
+            report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
+            reports[name]={'violations':report['violations'],'incomplete':report['incomplete'],'passes':len(report['passes'])}
+        # The Lab's steps are their own check: every one reachable by keyboard.
         page.locator('a[data-page=lab]').click()
+        for step in range(2,5):
+            page.locator('#wizard-next').wait_for(state='visible')
+            page.locator('#wizard-next').focus();page.keyboard.press('Enter');page.wait_for_timeout(200)
+            assert page.locator(f'.wizard-step[data-step="{step}"]').is_visible(),f'step {step} not reachable'
+        checks['keyboard_walks_every_lab_step']=True
         page.get_by_role('button',name='New to this? Take a quick tour').click();assert page.locator('#help-dialog').evaluate('(e)=>e.open')
         page.wait_for_timeout(100)
         report=page.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}})")
@@ -45,7 +48,7 @@ def main():
         checks['escape_closes_and_returns_focus']=True
         page.locator('#reaction-inspector').select_option(index=1);assert page.locator('#node-inspector').is_visible();checks['keyboard_equivalent_reaction_inspection']=True
         page.locator('#close-inspector').click()
-        page.set_viewport_size({'width':390,'height':844});page.get_by_role('button',name='What do the units mean?').click()
+        page.set_viewport_size({'width':390,'height':844});page.get_by_role('button',name='Units?').click()
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
         assert page.locator('#help-dialog').bounding_box()['width']<=390
         page.screenshot(path=str(screenshots/'field-guide-mobile.png'),full_page=True)

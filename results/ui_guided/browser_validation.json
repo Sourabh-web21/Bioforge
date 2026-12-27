@@ -10,10 +10,10 @@
         "activeEdges": 38
       }
     },
-    "guided_presets_and_mode_switch": true,
+    "guided_presets_and_steps": true,
     "envelope_exact_values": true,
     "changed_inputs_executed": {
-      "run_id": "9493edb12f6f4602952b711e3c1f2193",
+      "run_id": "6820ddf8cad84a8c92431d341a9f6d14",
       "growth": 0.09469403102366108,
       "export": 0.4527751015169421
     },
@@ -36,7 +36,7 @@
     ],
     "flux_download_rows": 3493,
     "predictor": {
-      "run_id": "f252029a1c2848f7912f0e39bf897fc5",
+      "run_id": "ec297b7d045a4278b6295efa8eb86e6b",
       "prediction": 143.10476190476192,
       "units": "AU/h"
     },
