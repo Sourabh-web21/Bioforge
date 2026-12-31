@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "completed_date": "2026-12-31",
+  "coverage": "Targeted public-source search, publisher and BioStudies inventories, public lab repository metadata, a pinned related model repository including fetched history, and selected primary external measurements. Search-engine results and public catalogs may be incomplete.",
+  "representative_queries": [
+    "\"10.1021/acsomega.2c00483\" data github repository",
+    "\"JBEI-6409-marionette-01\" data growth",
+    "\"limonene\" \"dunloplab\" gitlab",
+    "\"limonene\" \"MG1655\" \"dry\" \"uptake\"",
+    "\"May_2023_avg_1stPhase.txt\"",
+    "\"s41540-024-00440-7\" \"source data\"",
+    "\"Khanijou\" \"limonene\" \"dataset\"",
+    "\"Predicting microbial growth dynamics in response to nutrient availability\" data",
+    "\"10.1002/bit.26446\" pdf"
+  ],
+  "access_events": [
+    {"url": "https://api.github.com/orgs/DunlopLab/repos?per_page=100", "result": "HTTP 404; public lab repository group later identified on GitLab"},
+    {"url": "https://api.github.com/search/repositories?q=limonene+marionette&per_page=30", "result": "HTTP 403 rate limit, no negative inference about repository existence"},
+    {"url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11445242/unicode", "result": "HTTP 429; publisher full text subsequently acquired"},
+    {"url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8009381/unicode", "result": "HTTP 429; primary PLOS article and deposited growth workbook subsequently acquired"},
+    {"url": "https://figshare.com/s/4d5e3a927ea7e8ea9f12", "result": "HTTP 202 empty response. Public dataset DOI identified in the primary paper's link, metadata and selected file acquired through the versioned public API."},
+    {"url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.26446", "result": "HTTP 403; institutional primary PDF recovered and Table 3 visually checked"},
+    {"url": "https://api.figshare.com/v2/articles/19896277/versions", "result": "30-second timeout; latest publisher object and BioStudies inventories remain available"},
+    {"url": "https://api.figshare.com/v2/articles/19896280/versions", "result": "30-second timeout; latest publisher object and BioStudies inventories remain available"}
+  ],
+  "repository_history": {"remote": "https://github.com/heeyanting93/CBioOmics_COPASI.git", "checked_commit": "5c2d78c73c6821859e33264bc48e76fdf0420f7d", "fetched_commits": 9, "raw_fitting_file_found_in_fetched_history": false},
+  "execution_notes": ["Inspector direct script invocation lacked project import path. Verified normal entry point is uv run --locked python -m scripts.inspect_m3_sources.", "A transient Windows command-start failure was recovered by launching PowerShell without profiles. Scientific artifacts were unaffected."],
+  "external_contact": "None. Author contact requires separate authorization."
+}

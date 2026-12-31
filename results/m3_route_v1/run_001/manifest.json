@@ -1,0 +1,9 @@
+{
+  "assessment.json": "e57207d0c9f18992167da5940bba4194f130d97094c221a25a411df4502bdcc0",
+  "model.json": "2a65b2871d3f28c8ce08e5895df53ddd5b9b18cf14a4a4bce3b50a3602937bc5",
+  "model.xml": "4f286407b06ae9fd5688f2755f8df1a2c51b2dc869bad8f34df44b69b4eede2d",
+  "pathway_fva.csv": "7ffad20405f357feca69f7927b1317efb6dd4935763069950e5c6c1cfcf2f2f1",
+  "production_envelope.csv": "a27027dc126bad3ada6f91456b0324282a8324a9c12c09487040de4d502c7b02",
+  "production_envelope.png": "c0a8406c2373acab5c7280d789b3f2ea7fba426aa5c6cc7744da1cdc3e7a2cde",
+  "representative_pfba_fluxes.csv": "9437d9f1ba3b9eb5e2991a3fc75fa9a89cbb46f17ecb5dc49b0367fc87077a79"
+}

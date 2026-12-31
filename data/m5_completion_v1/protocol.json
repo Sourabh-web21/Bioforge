@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "tasks": ["M5.2", "M5.4"],
+  "recorded_before_implementation": true,
+  "purpose": "Source-grounded deterministic retrieval and structured claim support, plus common-growth-floor route/intervention comparison",
+  "evidence_scope": "Pinned reaction chemistry, curated model/construct specification, and reviewed condition/assay audit. No held-out concentration labels or external model generation.",
+  "retrieval": {
+    "methods": ["token_overlap", "BM25"],
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "top_k": 3,
+    "selection": "BM25 chosen before evaluation as a standard transparent lexical method. Report both methods; no outcome-driven tuning.",
+    "metrics": ["hit_at_1", "recall_at_3", "MRR_at_3", "nDCG_at_3", "no_answer_empty_retrieval_rate"],
+    "empty_policy": "No overlapping non-stopword tokens yields no results. Retrieval similarity is not claim entailment."
+  },
+  "claim_judgment": {
+    "schema": "Explicit subject, predicate, value and cited evidence IDs. Exact source/model fact comparison, no unrestricted prose entailment.",
+    "labels": ["supported", "contradicted", "insufficient_evidence"],
+    "unknown_policy": "Unknown predicates, missing relevant citations and quantitative activity/accuracy claims without measurements abstain as insufficient evidence.",
+    "reference_protocol": "Reference queries/judgments fixed before retrieval/claim implementation. Evidence locators and semantic scopes are independently inspectable. Evaluation implementation never supplies the reference labels to the retriever or verifier.",
+    "independence_limit": "Agent-authored source-reference judgments, not independent human expert ratings. This benchmark assesses bounded computational support, not general biological reasoning accuracy.",
+    "metrics": ["accuracy", "confusion_matrix", "unsupported_claim_false_support_count"]
+  },
+  "routes": {
+    "baseline_glucose_cap_mmol_gDW_h": 10,
+    "baseline_oxygen_cap_mmol_gDW_h": 1000,
+    "growth_floor": "50% of unperturbed parent-derived extension maximum, held at the same absolute value for every comparison",
+    "route_conditions": ["both_precursor_routes", "MVA_only_DXPRIi_off", "native_MEP_only_HMGS_off", "both_entries_off", "LS_off"],
+    "gene_cases": ["tnaA loss-of-function via model GPR", "glvC absent from model coverage, explicitly unassessable"],
+    "FVA": "Selected precursor and product reactions retaining 90% of each feasible condition's optimal export at the common growth floor",
+    "screen": "Check current-added reaction balance, native host connectivity, cofactor demand, numerical residuals, route controls and inherited quality limitations",
+    "empirical_method_comparison": "No condition-matched independent intervention labels available. Do not report experimental design-method superiority. Negative feasibility results count as executed results."
+  },
+  "publication": "No remote LLM/provider. Deterministic planner, zero external inference cost. Public Git push authorized by user, raw third-party snapshots remain ignored.",
+  "resource_budget": "Local CPU, single-worker selected FVA, no dependency changes or paid services"
+}

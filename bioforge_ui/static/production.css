@@ -1,0 +1,18 @@
+#production-workflow{margin-block:2rem}
+#production-workflow .panel{padding:1.2rem}
+#production-workflow .production-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+#production-workflow form{display:grid;gap:.8rem}
+#production-doses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+#production-workflow label{display:block;margin-bottom:.3rem;font-weight:600}
+#production-workflow select,#production-workflow input{width:100%;min-height:44px}
+#production-workflow button{min-height:44px}
+#production-output{overflow:auto;max-width:100%;margin-top:1rem}
+#production-output td{white-space:normal;overflow-wrap:anywhere}
+#production-output th{text-align:left}
+#production-output caption{color:#244a3b;font-size:1rem;line-height:1.5;font-weight:600;padding:.7rem 0;text-align:left}
+#production-output p{margin-block:.8rem}
+#production-output article{padding-block:.7rem;border-bottom:1px solid #c6d3c4}
+#production-output code{overflow-wrap:anywhere}
+#evidence-search-form{margin-block:1.2rem;max-width:50rem}
+#production-workflow .claim-controls{display:grid;gap:.6rem;margin-block:1rem;max-width:50rem}
+@media(max-width:700px){#production-workflow .production-grid{grid-template-columns:1fr}}

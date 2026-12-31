@@ -1,0 +1,15 @@
+{
+  "staged_files": 308,
+  "all_index_bytes_equal_verified_worktree": true,
+  "raw_environment_private_runs_excluded": true,
+  "credential_pattern_scan": "no matches in staged text",
+  "whitespace_check": "passed excluding one preserved historical traceback XML",
+  "historical_whitespace_exception": {
+    "path": "results/m3_v1/final_tests.xml",
+    "line": 7,
+    "reason": "Original failed-test traceback is preserved verbatim; one trailing space is historical evidence, not new source formatting"
+  },
+  "git_target": "origin/main",
+  "new_final_access_attempts": false,
+  "scope": "Review checks before authorized commit/push; no secret values printed."
+}

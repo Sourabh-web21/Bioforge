@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-31T06:16:32.295262+00:00",
+  "sources_verified": 11,
+  "archive_members": 11,
+  "PCAP_cultures": 30,
+  "pathway_proteins": 9,
+  "PCAP_sampling_time_h": 24,
+  "PCAP_measurement_units": "Preserve source values. CSVs omit concentration/protein unit metadata; ART labels product mg/L but does not resolve reporting volume or protein units.",
+  "FBA_cultures": [
+    "BW1",
+    "arcA"
+  ],
+  "FBA_records": 14,
+  "FBA_units": "Hours and optical density explicit. Glucose/acetate table lacks concentration units; no rate conversion assigned.",
+  "FBA_PC\u0410P_populations_disjoint": true,
+  "existing_ART_source_sha256": "92f9a9cf766175afca652c197960a34bb91b358ef5da0ab90c083c57f40df5c1",
+  "ART_numeric_assays_compared": 330,
+  "ART_all_values_match_within_1e_10": true,
+  "ART_max_absolute_difference": 0.0,
+  "independent_new_PCAP_validation": false,
+  "downloaded_notebooks_executed": false,
+  "dry_mass_conversion_applied": false,
+  "protein_flux_caps_fitted": false,
+  "production_labels_rescored": false,
+  "source_code_sha256": "64e1c8f8e90bfbd08f95bf31561f62c6007877131a35856f164eebf22f22f3c9",
+  "sources_manifest_sha256": "ffab88ca0e8d925982ec56e68217c9bf557b5f1a61dc4735c1dfd166a41ef740",
+  "conclusion": "Matched PCAP endpoint records recovered; do not join unrelated FBA substrate series or count ART duplicates as independent validation. Full M3 production calibration remains unresolved."
+}

@@ -1,0 +1,12 @@
+{
+  "computational_baseline": "verified",
+  "measurement_calculation_implementation": "verified with analytical examples; empirical inputs missing",
+  "external_growth_comparison": "executed exploratory conditional comparison",
+  "condition_matched_strain_and_constraints": false,
+  "design_specific_activity_mapping": false,
+  "identified_measurement_bridge": false,
+  "measured_mechanistic_accuracy": false,
+  "full_selected_task_M3_complete": false,
+  "hybrid_eligible": false,
+  "reason": "Original-cohort uptake/activity/biomass and assay reporting/recovery remain unavailable; external checks do not fill these inputs."
+}

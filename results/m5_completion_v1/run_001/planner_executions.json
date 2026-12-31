@@ -1,0 +1,141 @@
+[
+  {
+    "planner": "Deterministic typed task-to-tool mapping",
+    "provider": "none",
+    "model": "none",
+    "external_inference_cost": 0,
+    "request": {
+      "task": "find_evidence",
+      "arguments": {
+        "query": "HMGR NADPH"
+      }
+    },
+    "execution": {
+      "tool": "retrieve_evidence",
+      "arguments": {
+        "query": "HMGR NADPH"
+      },
+      "created_utc": "2026-12-31T06:55:22.830830+00:00",
+      "result": {
+        "status": "retrieved",
+        "query": "HMGR NADPH",
+        "results": [
+          {
+            "id": "rxn:BF_HMGR",
+            "title": "HMGR (NADPH representation)",
+            "score": 7.589860156067241,
+            "text": "BF_HMGR HMGR (NADPH representation) (R)-Mevalonate + CoA + 2 NADP+ <=> (S)-3-Hydroxy-3-methylglutaryl-CoA + 2 NADPH + 2 H+ Input module Cuma. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: bf_hmgcoa_c, nadph_c, h_c, bf_mev_R_c, coa_c, nadp_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R02082",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R02082/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "method": "BM25",
+        "scope": "Pinned approved evidence only. Similarity scores are not probabilities or proof of claim support."
+      },
+      "claims": [],
+      "verification_scope": "Pinned approved evidence only. Similarity scores are not probabilities or proof of claim support.",
+      "implementation_hashes": {
+        "bioforge/m5/__init__.py": "319074577800c0b1d2d2810839de92adbead603306657dc15bbc3b872c100e12",
+        "bioforge/m5/__main__.py": "20c236c8208a6d322df3bb10329c99344afa4c308ed0fc9f48ae95b983d04744",
+        "bioforge/m5/assessment.py": "ed316cb36ab3a25e980c03913179f7cdf3dfb6aa7d853bc9f1f1410c439b1a5e",
+        "bioforge/m5/claims.py": "6e18ed4c2079b09b503287d17116fd472e09a2dc23e8aa6cde27678fb4e3a37c",
+        "bioforge/m5/evidence.py": "0a66e1a008c8e8e07274fba179fe02b62b0264a33e21a53b04c0e2555299b8ad",
+        "bioforge/m5/retrieval.py": "e9616650411924037f5253c71ca242d5cc0ab558d55c850c75d0a13893ca8b82",
+        "bioforge/m5/routes.py": "c15f107f599b920bad03091ca55bb6cd11bd1c51816d5538b647b9ba98f0d86e"
+      }
+    },
+    "scope": "Bounded deterministic orchestration, not open-ended LLM scientific reasoning."
+  },
+  {
+    "planner": "Deterministic typed task-to-tool mapping",
+    "provider": "none",
+    "model": "none",
+    "external_inference_cost": 0,
+    "request": {
+      "task": "check_claim",
+      "arguments": {
+        "subject": "BF_HMGR",
+        "predicate": "model_cofactor",
+        "value": "NADPH",
+        "citations": [
+          "rxn:BF_HMGR"
+        ]
+      }
+    },
+    "execution": {
+      "tool": "assess_claim",
+      "arguments": {
+        "subject": "BF_HMGR",
+        "predicate": "model_cofactor",
+        "value": "NADPH",
+        "citations": [
+          "rxn:BF_HMGR"
+        ]
+      },
+      "created_utc": "2026-12-31T06:55:22.862338+00:00",
+      "result": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "BF_HMGR",
+          "predicate": "model_cofactor",
+          "value": "NADPH",
+          "citations": [
+            "rxn:BF_HMGR"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_HMGR",
+            "fact": {
+              "subject": "BF_HMGR",
+              "predicate": "model_cofactor",
+              "value": "NADPH"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R02082",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R02082/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      },
+      "claims": [],
+      "verification_scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim.",
+      "implementation_hashes": {
+        "bioforge/m5/__init__.py": "319074577800c0b1d2d2810839de92adbead603306657dc15bbc3b872c100e12",
+        "bioforge/m5/__main__.py": "20c236c8208a6d322df3bb10329c99344afa4c308ed0fc9f48ae95b983d04744",
+        "bioforge/m5/assessment.py": "ed316cb36ab3a25e980c03913179f7cdf3dfb6aa7d853bc9f1f1410c439b1a5e",
+        "bioforge/m5/claims.py": "6e18ed4c2079b09b503287d17116fd472e09a2dc23e8aa6cde27678fb4e3a37c",
+        "bioforge/m5/evidence.py": "0a66e1a008c8e8e07274fba179fe02b62b0264a33e21a53b04c0e2555299b8ad",
+        "bioforge/m5/retrieval.py": "e9616650411924037f5253c71ca242d5cc0ab558d55c850c75d0a13893ca8b82",
+        "bioforge/m5/routes.py": "c15f107f599b920bad03091ca55bb6cd11bd1c51816d5538b647b9ba98f0d86e"
+      }
+    },
+    "scope": "Bounded deterministic orchestration, not open-ended LLM scientific reasoning."
+  }
+]

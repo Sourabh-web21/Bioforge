@@ -1,0 +1,17 @@
+{
+  "identity": {
+    "run_manifest_sha256": "2f8ad0330df45518c8e992de92e3813d44e20bec2ed1d5526bc1f9a4bb7e6d04",
+    "scoring_plan_sha256": "ceb8bd12c644c836d432732e28ca951f3956290e8507b58c7ba25562b2dde289",
+    "scorer_sha256": "3aaa7c2533d15c0e00eb263020ded50c4b730bc2d6106a01fca20c6a9f6b31df"
+  },
+  "output": "results\\production_v1\\scoring_001",
+  "attempts": [
+    {
+      "started_utc": "2026-12-30T12:56:20.915237+00:00"
+    }
+  ],
+  "public_source_access_history": "M1/M2 inspected public values for eligibility. M4 training used development/calibration labels only.",
+  "status": "completed",
+  "completed_utc": "2026-12-30T12:56:20.957153+00:00",
+  "scores_sha256": "06176f104f1b8d1e61de0447b1f8b95e581d99c4869e91292e9f73fc7a6cad7c"
+}

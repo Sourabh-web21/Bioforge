@@ -1,0 +1,41 @@
+{
+  "kind": "synthetic dimensional example, not experimental evidence",
+  "time_h": [
+    0,
+    2
+  ],
+  "formation_mmol_gDW_h": [
+    1,
+    3
+  ],
+  "biomass_gDW_L": [
+    2,
+    4
+  ],
+  "culture_volume_L": [
+    0.01,
+    0.01
+  ],
+  "molecular_weight_mg_mmol": 136.24,
+  "formed_product_mg": 17.25706666666667,
+  "assay_inputs": {
+    "new_product_recovery_fraction": 0.8,
+    "initial_product_mg": 0.2,
+    "initial_product_retained_fraction": 0.5,
+    "overlay_volume_L": 0.002,
+    "dilution_factor": 10,
+    "culture_reference_volume_L": 0.01,
+    "reporting_basis": "vial"
+  },
+  "result": {
+    "recovered_product_mg": 13.905653333333337,
+    "concentrations_mg_L": {
+      "overlay": 6952.826666666669,
+      "vial": 695.2826666666668,
+      "recovered_culture_equivalent": 1390.5653333333337
+    },
+    "reporting_basis": "vial",
+    "conditional_concentration_mg_L": 695.2826666666668,
+    "scope": "Conditional mass balance with supplied inputs; original-study reporting basis remains unconfirmed."
+  }
+}

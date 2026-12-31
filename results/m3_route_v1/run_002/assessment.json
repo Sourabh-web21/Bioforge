@@ -1,0 +1,1479 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-30T13:42:47.447293+00:00",
+  "python": "3.14.0",
+  "model_id": "iML1515_limonene_route_v1",
+  "model_semantic_sha256": "daf0053a86bd7ac6dc0613b9475105ac2756b9043d1fe46b519a745fb57d3570",
+  "provenance": {
+    "parent_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "parent_counts": [
+      2712,
+      1877,
+      1516
+    ],
+    "route_sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf",
+    "sources_sha256": "494eab88a19a4cf7fb4bc017f9e47be46124bd9e6926b5b4c79df6fa799feb1d",
+    "sequence_evidence": {
+      "source": "10.1021/acsomega.2c00483.s001, Note S1, page S8",
+      "translated_length": 543,
+      "coding_bases_including_stop": 1632,
+      "protein_sha256": "ff3ab0956eab286875d46bf01481b3d5f3f9582e117b6ffb1639720080e47934",
+      "reference": "PDB 2ONG, polymer entity 1, 4S-limonene synthase",
+      "matching_positions": 542,
+      "differences": [
+        {
+          "position_1based": 540,
+          "supplement": "A",
+          "PDB_2ONG": "E"
+        }
+      ],
+      "interpretation": "Sequence similarity supports a 4S-function representation. Variant activity, selectivity and assay enantiomer composition remain unmeasured here."
+    },
+    "scope": "Stoichiometric extension of the parent reference with the study's nine named pathway functions. Experimental uptake rates, induction-dependent capacities, expression burden and complete engineered genome remain unresolved.",
+    "unresolved": [
+      "Study-specific nutrient and oxygen uptake",
+      "Casamino-acid uptake composition",
+      "Inducer-to-enzyme capacities",
+      "Expression burden and toxicity",
+      "Complete engineered-genome changes",
+      "Flux-to-assay concentration bridge",
+      "Experimental thermodynamic and transport constraints"
+    ]
+  },
+  "net_reaction": {
+    "reaction": "6 accoa_c + 6 atp_c + 2 h2o_c + 4 nadph_c --> 6 adp_c + bf_lims_c + 2 co2_c + 6 coa_c + 4 nadp_c + 2 pi_c + 2 ppi_c",
+    "stoichiometry": {
+      "accoa_c": -6,
+      "coa_c": 6,
+      "h2o_c": -2,
+      "nadph_c": -4,
+      "nadp_c": 4,
+      "atp_c": -6,
+      "adp_c": 6,
+      "pi_c": 2,
+      "co2_c": 2,
+      "ppi_c": 2,
+      "bf_lims_c": 1
+    },
+    "mass_and_charge_balance": {},
+    "pathway_weights": {
+      "BF_ATOB": 2,
+      "BF_HMGS": 2,
+      "BF_HMGR": 2,
+      "BF_MK": 2,
+      "BF_PMK": 2,
+      "BF_PMD": 2,
+      "BF_IDI": 1,
+      "BF_GPPS": 1,
+      "BF_LS": 1
+    }
+  },
+  "counts": {
+    "reactions": 2723,
+    "metabolites": 1883,
+    "genes": 1525
+  },
+  "source_code_hashes": {
+    "bioforge/limonene/__init__.py": "3a6636497ad7822179d832c8bbbc4e12e5e91df47f772a2d831bf44eafd1e03c",
+    "bioforge/limonene/__main__.py": "764778c117473587314807f8884de758ec6c7f10983b4bd24e7e0094d6af2a46",
+    "bioforge/limonene/evidence.py": "89912f2dd252003fe3d8b9666d875a387fc84d0eae27d620dd9fe264e08ca0f2",
+    "bioforge/limonene/execution.py": "5574dd1cb88353a4664b4395f9b81589a377b89a29cb89968d73362bfb35dd20"
+  },
+  "lock_sha256": "8fbda9389c05db448869971f289dd9697b0ad66d1479c5e05c4709bcd1b63bb8",
+  "parent_medium": {
+    "EX_ca2_e": 1000.0,
+    "EX_cl_e": 1000.0,
+    "EX_co2_e": 1000.0,
+    "EX_cobalt2_e": 1000.0,
+    "EX_cu2_e": 1000.0,
+    "EX_fe2_e": 1000.0,
+    "EX_fe3_e": 1000.0,
+    "EX_glc__D_e": 10.0,
+    "EX_h2o_e": 1000.0,
+    "EX_h_e": 1000.0,
+    "EX_k_e": 1000.0,
+    "EX_mg2_e": 1000.0,
+    "EX_mn2_e": 1000.0,
+    "EX_mobd_e": 1000.0,
+    "EX_na1_e": 1000.0,
+    "EX_nh4_e": 1000.0,
+    "EX_ni2_e": 1000.0,
+    "EX_o2_e": 1000.0,
+    "EX_pi_e": 1000.0,
+    "EX_sel_e": 1000.0,
+    "EX_slnt_e": 1000.0,
+    "EX_so4_e": 1000.0,
+    "EX_tungs_e": 1000.0,
+    "EX_zn2_e": 1000.0
+  },
+  "envelope": [
+    {
+      "request": {
+        "growth_fraction": 0.0,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156081,
+      "required_growth": 0.0,
+      "production_status": "optimal",
+      "limonene_export": 3.848768898488128,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 8.526512829121202e-14,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.0,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 5.933031843596837e-13,
+        "max_bound_exceedance": 6.357428218819496e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.0,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 2.847429805615442,
+        "BF_HMGS": 2.8474298056154423,
+        "BF_IDI": 0.0,
+        "BF_LS": 3.8487688984881285,
+        "BF_MK": 2.8474298056154423,
+        "BF_PMD": 2.847429805615442,
+        "BF_PMK": 2.847429805615442
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 4.850107991360815
+    },
+    {
+      "request": {
+        "growth_fraction": 0.25,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156085,
+      "required_growth": 0.21925176652890213,
+      "production_status": "optimal",
+      "limonene_export": 2.906739111582088,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.21925176652890213,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 3.552713678800501e-14,
+        "max_bound_exceedance": 5.035427856993288e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 3.2132465866129927,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.1352192679406867,
+        "BF_HMGS": 3.135219267940687,
+        "BF_IDI": 0.0,
+        "BF_LS": 2.9067391115820884,
+        "BF_MK": 3.1352192679406867,
+        "BF_PMD": 3.1352192679406867,
+        "BF_PMK": 3.1352192679406867
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 2.678782747693728
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156085,
+      "required_growth": 0.43850353305780426,
+      "production_status": "optimal",
+      "limonene_export": 1.9647093246760636,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.43850353305780426,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.263256414560601e-14,
+        "max_bound_exceedance": 2.8534091189628644e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 3.579063367610213,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.423008730265602,
+        "BF_HMGS": 3.423008730265602,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.9647093246760639,
+        "BF_MK": 3.423008730265602,
+        "BF_PMD": 3.4230087302656016,
+        "BF_PMK": 3.423008730265602
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.5074575040270012
+    },
+    {
+      "request": {
+        "growth_fraction": 0.75,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156085,
+      "required_growth": 0.6577552995867064,
+      "production_status": "optimal",
+      "limonene_export": 0.9878813559321672,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.6577552995867064,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.2789769243681803e-13,
+        "max_bound_exceedance": 5.975453301324257e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 2.2114160452919642,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 1.9773340892750473,
+        "BF_HMGS": 1.9773340892750475,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.9878813559321673,
+        "BF_MK": 1.9773340892750475,
+        "BF_PMD": 1.9773340892750473,
+        "BF_PMK": 1.9773340892750473
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.9,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156085,
+      "required_growth": 0.7893063595040477,
+      "production_status": "optimal",
+      "limonene_export": 0.3951525423728318,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.7893063595040477,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 6.943084804953481e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 1.0730890848588193,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.7921907376385189,
+        "BF_HMGS": 0.792190737638519,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.39515254237283187,
+        "BF_MK": 0.792190737638519,
+        "BF_PMD": 0.7921907376385189,
+        "BF_PMK": 0.7921907376385189
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 1.0,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156085,
+      "required_growth": 0.8770070661156085,
+      "production_status": "optimal",
+      "limonene_export": -2.9982877205134117e-14,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.8770070661156085,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 2.9982877205134117e-14,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.314204444570113,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0020951698808901777,
+        "BF_HMGS": 0.002095169880890178,
+        "BF_IDI": 0.0,
+        "BF_LS": -2.9982877205134117e-14,
+        "BF_MK": 0.0020951698808901777,
+        "BF_PMD": 0.0020951698808901777,
+        "BF_PMK": 0.0020951698808901777
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    }
+  ],
+  "controls": {
+    "MVA_only": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156176,
+      "required_growth": 0.4385035330578088,
+      "production_status": "optimal",
+      "limonene_export": 1.961032096386002,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 3.0303087426449234e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.4385035330578088,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 8.526512829121202e-14,
+        "max_bound_exceedance": 1.515154371322462e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 4.0791664150570925,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.9231117777124798,
+        "BF_HMGS": 3.92311177771248,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.961032096386002,
+        "BF_MK": 3.9231117777124798,
+        "BF_PMD": 3.9231117777124784,
+        "BF_PMK": 3.923111777712479
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    "MVA_off_native_MEP_retained": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 0.0
+        },
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8769972144269771,
+      "required_growth": 0.43849860721348854,
+      "production_status": "optimal",
+      "limonene_export": 1.8954471544715317,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 2.589243300522194e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.43849860721348854,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.973799150320701e-14,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.15605288433513625,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.8954471544715317,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 3.7919418821156956
+    },
+    "both_precursor_entries_off": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 0.0
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 2.605851167896401e-13,
+      "required_growth": 1.3029255839482006e-13,
+      "production_status": "optimal",
+      "limonene_export": -1.5563446100261227e-16,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.2079226507921703e-13,
+        "max_bound_exceedance": 3.1894485550278796e-15,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 1.3029255839482006e-13,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.1316282072803006e-14,
+        "max_bound_exceedance": 9.512503337335724e-14,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 2.222222222222238,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": -1.5563446100261227e-16,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    "limonene_synthase_off": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_LS": 0.0
+        },
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156074,
+      "required_growth": 0.4385035330578037,
+      "production_status": "optimal",
+      "limonene_export": 0.0,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.8474111129762605e-13,
+        "max_bound_exceedance": 5.931918773197902e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.8770070661155935,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.1368683772161603e-13,
+        "max_bound_exceedance": 2.2449433801168885e-19,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.3142044445701677,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.002095169880950152,
+        "BF_HMGS": 0.002095169880950152,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.0,
+        "BF_MK": 0.002095169880950152,
+        "BF_PMD": 0.0020951698809501514,
+        "BF_PMK": 0.0020951698809501514
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    "export_transport_off": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156069,
+      "required_growth": 0.43850353305780343,
+      "production_status": "optimal",
+      "limonene_export": 0.0,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 5.684341886080802e-14,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.877007066115606,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.056932319443149e-13,
+        "max_bound_exceedance": 6.999144616929583e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.314204444570172,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0020951698809500994,
+        "BF_HMGS": 0.0020951698809500994,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.0,
+        "BF_MK": 0.0020951698809500994,
+        "BF_PMD": 0.0020951698809500994,
+        "BF_PMK": 0.0020951698809500994
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    }
+  },
+  "uptake_sensitivity": [
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 1.0,
+        "oxygen_cap": 0.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "infeasible",
+      "maximum_growth": null,
+      "required_growth": null,
+      "production_status": "not_solved",
+      "limonene_export": null,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed."
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 1.0,
+        "oxygen_cap": 2.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.03298747332074632,
+      "required_growth": 0.01649373666037316,
+      "production_status": "optimal",
+      "limonene_export": 0.15333333333334018,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.3092638912203256e-14,
+        "max_bound_exceedance": 6.597494664149264e-08,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.01649373666037316,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.3322676295501878e-14,
+        "max_bound_exceedance": 3.298747332074633e-08,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.3125758612062517,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.30670607020355817,
+        "BF_HMGS": 0.30670607020355817,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.15333333333334018,
+        "BF_MK": 0.30670607020355817,
+        "BF_PMD": 0.3067060702035581,
+        "BF_PMK": 0.3067060702035581
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 1.0,
+        "oxygen_cap": 10.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.06424352572976091,
+      "required_growth": 0.03212176286488046,
+      "production_status": "optimal",
+      "limonene_export": 0.1457776422720857,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.0658141036401503e-14,
+        "max_bound_exceedance": 6.300889130850626e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.03212176286488046,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.2434497875801753e-14,
+        "max_bound_exceedance": 1.4030896125730553e-20,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.3030635164040093,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.29163202343565564,
+        "BF_HMGS": 0.29163202343565564,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.1457776422720857,
+        "BF_MK": 0.29163202343565564,
+        "BF_PMD": 0.2916320234356556,
+        "BF_PMK": 0.2916320234356556
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 1.0,
+        "oxygen_cap": 1000.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.06424352572976028,
+      "required_growth": 0.03212176286488014,
+      "production_status": "optimal",
+      "limonene_export": 0.14577764227208606,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.949196856316121e-14,
+        "max_bound_exceedance": 1.8939429641530767e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.03212176286488014,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.263256414560601e-14,
+        "max_bound_exceedance": 1.4030896125730553e-20,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.30306351640400986,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.29163202343565636,
+        "BF_HMGS": 0.29163202343565636,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.14577764227208606,
+        "BF_MK": 0.29163202343565636,
+        "BF_PMD": 0.29163202343565636,
+        "BF_PMK": 0.29163202343565636
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 5.0,
+        "oxygen_cap": 0.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.048981508684015684,
+      "required_growth": 0.024490754342007842,
+      "production_status": "optimal",
+      "limonene_export": 0.26857168630748657,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.531308496145357e-14,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.024490754342007842,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.815970093361102e-14,
+        "max_bound_exceedance": 4.8981508684015696e-08,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.0087157696552332,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.26857168630748657,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.5372018810270961
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 5.0,
+        "oxygen_cap": 2.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.1273298558253341,
+      "required_growth": 0.06366492791266705,
+      "production_status": "optimal",
+      "limonene_export": 0.697142857142818,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.7763568394002505e-14,
+        "max_bound_exceedance": 1.5967231097169028e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.06366492791266705,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.842170943040401e-14,
+        "max_bound_exceedance": 2.791405717236119e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.022657074545559947,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.697142857142818,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 1.3944378097984191
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 5.0,
+        "oxygen_cap": 10.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.3835785714823251,
+      "required_growth": 0.19178928574116255,
+      "production_status": "optimal",
+      "limonene_export": 1.048491584863064,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.9184653865522705e-13,
+        "max_bound_exceedance": 6.818194670951078e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.19178928574116255,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 1.9363245256955357,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 1.8680705546859708,
+        "BF_HMGS": 1.868070554685971,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.048491584863064,
+        "BF_MK": 1.868070554685971,
+        "BF_PMD": 1.8680705546859706,
+        "BF_PMK": 1.8680705546859708
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.22937079964379323
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 5.0,
+        "oxygen_cap": 1000.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.42560083838173524,
+      "required_growth": 0.21280041919086762,
+      "production_status": "optimal",
+      "limonene_export": 0.9582158535445521,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.2789769243681803e-13,
+        "max_bound_exceedance": 3.030308742644923e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.21280041919086762,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 3.304023721284466e-13,
+        "max_bound_exceedance": 1.0498716925394372e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 1.97138114268595,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 1.8956497295043044,
+        "BF_HMGS": 1.8956497295043044,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.9582158535445521,
+        "BF_MK": 1.8956497295043044,
+        "BF_PMD": 1.895649729504304,
+        "BF_PMK": 1.895649729504304
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.021290357786247358
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 10.0,
+        "oxygen_cap": 0.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.1575398169376164,
+      "required_growth": 0.0787699084688082,
+      "production_status": "optimal",
+      "limonene_export": 0.8638095238094383,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4921397450962104e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.0787699084688082,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 5.417888360170764e-14,
+        "max_bound_exceedance": 1.1416737161905571e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.028032635025879462,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.8638095238094382,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 1.7278072289302084
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 10.0,
+        "oxygen_cap": 2.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.23604728737018071,
+      "required_growth": 0.11802364368509036,
+      "production_status": "optimal",
+      "limonene_export": 1.292380952380817,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.842170943040401e-14,
+        "max_bound_exceedance": 8.060345906614441e-15,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.11802364368509036,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.0125233984581428e-13,
+        "max_bound_exceedance": 5.249358462697188e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.04200225431465033,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.2923809523808172,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 2.5850438632463977
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 10.0,
+        "oxygen_cap": 10.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.5315237064092487,
+      "required_growth": 0.26576185320462437,
+      "production_status": "optimal",
+      "limonene_export": 2.5260798422236244,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.2892146114781625e-12,
+        "max_bound_exceedance": 1.2588724109307028e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.26576185320462437,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 9.065458024447614e-15,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 2.608663114952997,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 2.5140837866345356,
+        "BF_HMGS": 2.5140837866345356,
+        "BF_IDI": 0.0,
+        "BF_LS": 2.5260798422236244,
+        "BF_MK": 2.5140837866345356,
+        "BF_PMD": 2.514083786634535,
+        "BF_PMK": 2.5140837866345356
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 2.53871080288002
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": 10.0,
+        "oxygen_cap": 1000.0,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661155991,
+      "required_growth": 0.43850353305779954,
+      "production_status": "optimal",
+      "limonene_export": 1.9647093246761007,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 9.947598300641403e-14,
+        "max_bound_exceedance": 2.4565222621412943e-14,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.43850353305779954,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 5.684341886080802e-14,
+        "max_bound_exceedance": 7.575771856612308e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 3.5790633676102304,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.423008730265621,
+        "BF_HMGS": 3.4230087302656216,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.9647093246761007,
+        "BF_MK": 3.423008730265622,
+        "BF_PMD": 3.423008730265621,
+        "BF_PMK": 3.4230087302656216
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.5074575040270555
+    }
+  ],
+  "HMGS_flux_cap_sensitivity_MVA_only": [
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 0.0
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 2.545889058771966e-12,
+      "required_growth": 1.272944529385983e-12,
+      "production_status": "optimal",
+      "limonene_export": -1.5205322403515585e-15,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 9.43689570931383e-14,
+        "max_bound_exceedance": 5.288809084694585e-15,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 1.272944529385983e-12,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.842170943040401e-14,
+        "max_bound_exceedance": 1.2149160800694012e-12,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 2.3003194888179483,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_HMGS": 0.0,
+        "BF_IDI": 0.0,
+        "BF_LS": -1.5205322403515585e-15,
+        "BF_MK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_PMK": 0.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 0.01
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156175,
+      "required_growth": 0.43850353305780876,
+      "production_status": "optimal",
+      "limonene_export": 0.004476207529762447,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.1013412404281553e-13,
+        "max_bound_exceedance": 4.375284544959393e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.43850353305780876,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 5.813919665595011e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 1.214111931693204,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.009999999999999997,
+        "BF_HMGS": 0.01,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.004476207529762447,
+        "BF_MK": 0.009999999999999998,
+        "BF_PMD": 0.009999999999999995,
+        "BF_PMK": 0.009999999999999997
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 0.1
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661155912,
+      "required_growth": 0.4385035330577956,
+      "production_status": "optimal",
+      "limonene_export": 0.04947620752976246,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 2.1263319828230605e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.4385035330577956,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 1.8382266472002307e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 1.2347034632793796,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.09999999999999999,
+        "BF_HMGS": 0.1,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.04947620752976246,
+        "BF_MK": 0.09999999999999998,
+        "BF_PMD": 0.09999999999999998,
+        "BF_PMK": 0.09999999999999996
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 1.0
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661155864,
+      "required_growth": 0.4385035330577932,
+      "production_status": "optimal",
+      "limonene_export": 0.4994762075297625,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 5.454930569814067e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.4385035330577932,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 2.1316282072803006e-13,
+        "max_bound_exceedance": 9.377662972117077e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 1.6347034632793633,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 1.0000000000000002,
+        "BF_HMGS": 1.0,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.4994762075297626,
+        "BF_MK": 1.0000000000000002,
+        "BF_PMD": 1.0,
+        "BF_PMK": 1.0
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 10.0
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661156024,
+      "required_growth": 0.4385035330578012,
+      "production_status": "optimal",
+      "limonene_export": 1.9610320963860162,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.3855583347321954e-13,
+        "max_bound_exceedance": 5.454930569814067e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.4385035330578012,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.1368683772161603e-13,
+        "max_bound_exceedance": 1.515154371322461e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 4.079166415057117,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.9231117777125077,
+        "BF_HMGS": 3.923111777712508,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.9610320963860162,
+        "BF_MK": 3.9231117777125077,
+        "BF_PMD": 3.923111777712507,
+        "BF_PMK": 3.9231117777125073
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_HMGS": 1000.0
+        },
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8770070661155959,
+      "required_growth": 0.43850353305779793,
+      "production_status": "optimal",
+      "limonene_export": 1.9610320963860228,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 5.684341886080802e-14,
+        "max_bound_exceedance": 5.454930569814067e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.43850353305779793,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 3.552713678800501e-14,
+        "max_bound_exceedance": 7.575771856612305e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 4.079166415057131,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.9231117777125215,
+        "BF_HMGS": 3.9231117777125215,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.9610320963860228,
+        "BF_MK": 3.9231117777125215,
+        "BF_PMD": 3.9231117777125206,
+        "BF_PMK": 3.9231117777125206
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    }
+  ],
+  "carbon_free_control": {
+    "status": "optimal",
+    "limonene_export": 0.0,
+    "consistency": {
+      "status": "optimal",
+      "max_abs_Sv": 0.0,
+      "max_bound_exceedance": 0.0,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "setup": "Every boundary closed except limonene secretion, maintenance minimum zero."
+  },
+  "closed_boundary_ATP_control": {
+    "status": "optimal",
+    "ATP_maintenance_maximum": 0.0,
+    "consistency": {
+      "status": "optimal",
+      "max_abs_Sv": 0.0,
+      "max_bound_exceedance": 0.0,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "setup": "All boundary fluxes closed, maintenance minimum zero. Selected ATP screen."
+  },
+  "numerical_checks_passed": true,
+  "representative_pfba_consistency": {
+    "status": "optimal",
+    "max_abs_Sv": 5.684341886080802e-14,
+    "max_bound_exceedance": 6.02839989510388e-14,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "FVA_basis": "90% of maximal export, with at least 50% of scenario-specific maximal growth.",
+  "representative_export_optimum": 1.9647093246761191,
+  "export_assumption": "Explicit zero-energy cytoplasm-to-extracellular removal assumption, irreversible secretion and no product uptake. Dodecane partitioning, extraction recovery, toxicity and transporter capacity are unmodelled.",
+  "flux_unit": "mmol/gDW/h",
+  "experimental_accuracy": "Unassessed. No fitted concentration predictor, experimental uptake, induction calibration or assay bridge introduced.",
+  "historical_production_scoring": "Existing M4 frozen models and final-access history retained. No concentration labels used."
+}

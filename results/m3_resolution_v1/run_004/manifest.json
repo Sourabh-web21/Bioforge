@@ -1,0 +1,11 @@
+{
+  "assessment.json": "f312ee68fccbe4633ed94f2f81ae426ea447ac8da9c356af49a7dfcf94f9dfa4",
+  "completion.json": "9983ca8adea6b7eef28619089674b9d8b489b9346532e0bf9351ad78a60242ef",
+  "external_growth_comparison.png": "7363bdff70a7beda9070170468c34fab81f649e6c7bd46bc400e9cd2b7fad713",
+  "external_growth_comparisons.csv": "900a9546646177ad0153df41f503fc65dbb4918205631eb9e8dbec9a2f3b615f",
+  "external_growth_sensitivity.csv": "c174f165193dda5465e43795f26eb9e75be5a00e895314a9d20d55445d0e9f40",
+  "measurement_example.json": "515ff2a701af8e8819f05cfe4233a85307d38ec134ef8aa53a372efa3f2eb822",
+  "plan.json": "6f83de953aa50adb1abc3e642c4c163f694a4a05e1eb2c0b21979583121219cb",
+  "strain_model.json": "92fc65553d840bbff795d4d08924b3de6ad727e845a212df597366032a56bfff",
+  "strain_model.xml": "cb2fa19199b076bec72579f30cc0d53c487772010a738c3b38b14e2cde7f678f"
+}

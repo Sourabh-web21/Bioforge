@@ -1,0 +1,25 @@
+exchange,parent_default_cap_mmol_gDW_h,study_evidence,empirical_rate_bound,decision
+EX_ca2_e,1000.0,CaCl2 0.1 mM,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_cl_e,1000.0,"NaCl, NH4Cl and CaCl2",,Default retained for conditional scenarios. Composition does not determine rate.
+EX_co2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_cobalt2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_cu2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_fe2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_fe3_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_glc__D_e,10.0,"Glucose 1%, original percentage basis retained",,Default retained for conditional scenarios. Composition does not determine rate.
+EX_h2o_e,1000.0,Aqueous medium,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_h_e,1000.0,No measured proton exchange rate,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_k_e,1000.0,KH2PO4,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_mg2_e,1000.0,MgSO4 2 mM,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_mn2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_mobd_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_na1_e,1000.0,NaCl and sodium phosphate,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_nh4_e,1000.0,NH4Cl 1 g/L,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_ni2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_o2_e,1000.0,"Agitation 250 rpm, uptake and oxygen transfer unmeasured",,Default retained for conditional scenarios. Composition does not determine rate.
+EX_pi_e,1000.0,Reported M9 phosphate salts,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_sel_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_slnt_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_so4_e,1000.0,MgSO4 2 mM,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_tungs_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.
+EX_zn2_e,1000.0,No quantitative exchange constraint identified in reviewed recipe,,Default retained for conditional scenarios. Composition does not determine rate.

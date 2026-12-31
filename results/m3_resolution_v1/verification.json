@@ -1,0 +1,52 @@
+{
+  "verified_utc": "2026-12-30T19:31:50.397972+00:00",
+  "canonical_run": "run_003",
+  "repeat_run": "run_004",
+  "test_summary": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "76",
+    "time": "39.576",
+    "timestamp": "2026-12-31T00:57:28.635647+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "source_snapshots_verified": 25,
+  "historical_scientific_artifacts_verified": 18,
+  "published_manifests_verified": [
+    "results/m3_route_v1/run_003",
+    "results/m3_conditions_v1/run_006",
+    "results/m3_resolution_v1/run_003",
+    "results/m3_resolution_v1/run_004"
+  ],
+  "repeat_equal_except_timestamp": true,
+  "repeat_growth_tables_and_models_identical": true,
+  "optimal_growth_scenarios_verified": 60,
+  "joint_mean_diagnostics_infeasible": 2,
+  "M4_frozen_prediction_rows_reproduced": 12,
+  "M4_final_access_attempts": 1,
+  "new_final_scoring": false,
+  "new_dependencies": false,
+  "external_messages_sent": false,
+  "full_M3_experimental_completion": false,
+  "hybrid_eligible": false,
+  "scope": "Source integrity, numerical consistency, repeatability, physical arithmetic and regression correctness. Original-cohort measured mechanistic accuracy remains unavailable.",
+  "evidence_hashes": {
+    "data/m3_resolution_v1/plan.json": "6f83de953aa50adb1abc3e642c4c163f694a4a05e1eb2c0b21979583121219cb",
+    "data/m3_resolution_v1/gaps.json": "5de51336f7abbcfc06132e48a352c240ffe97b31c42596cdf2afa0d0f358b425",
+    "data/m3_resolution_v1/source_manifest.json": "b55f27405927f9c9e555d885a2e984085695aa453db5cc0dadf402bcbf39b7ed",
+    "data/m3_resolution_v1/acquisition_log.json": "4474d12c1808ea518041a61b703ef1b96309a5251fe5cd33d59697155422decd",
+    "docs/m3_resolution.md": "102cae3ca67fe39c0fe4b563468134c788ecbfc600d8dadd68b2ddde59c00d22",
+    "docs/m3_data_requests.md": "ab8780f25f63700cf3108b0a7aeb12897d4b90f04760265596f9aef2dae330a3",
+    "tests/test_m3_validation.py": "bd520065dc4fb7e8d36b1cb98400919d088e2c08099315ffff9d3a76a129f3dc",
+    "scripts/verify_m3_resolution.py": "6857ee89bb612d9afe4882c859b403ad078eea1fc320a3375a602c0478fc621e"
+  },
+  "commands": [
+    "uv sync --locked --all-groups",
+    "uv run --locked python -m bioforge.m3_validation --output results/m3_resolution_v1/run_003",
+    "uv run --locked python -m bioforge.m3_validation --output results/m3_resolution_v1/run_004",
+    "uv run --locked python -m pytest -q --junitxml=results/m3_resolution_v1/verified_regression_tests.xml",
+    "uv run --locked python -m scripts.verify_m3_resolution --output results/m3_resolution_v1/verification.json"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "copasi_commit": "5c2d78c73c6821859e33264bc48e76fdf0420f7d",
+  "files": [
+    {
+      "path": "data/raw/m3_evidence_search_v1/publisher_supplements.json",
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.1021/acsomega.2c00483",
+      "bytes": 2460,
+      "sha256": "6a2f83bac4562caa3a1d76853e9d8a2400a2b8f109707d05a87346d174feb13a",
+      "scope": "Original study publisher supplement inventory",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/lab_publications.html",
+      "url": "https://www.dunloplab.com/publications",
+      "bytes": 72791,
+      "sha256": "685b0458fbf815e3c9adb01b602f6b29728d9d6bed7973a815c8a7eb3bae23ee",
+      "scope": "Author lab publication page",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/gitlab_projects.json",
+      "url": "https://gitlab.com/api/v4/groups/dunloplab/projects?per_page=100&include_subgroups=true",
+      "bytes": 62949,
+      "sha256": "15a83ca4103353f2ae3a43ab0d07a407fcaf12e0f091b2108b360f6178de459c",
+      "scope": "Public lab-group repository catalog",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/gitlab_limonene.json",
+      "url": "https://gitlab.com/api/v4/projects?search=limonene&simple=true&per_page=100",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "scope": "Public project-name search result",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/systems_biology.html",
+      "url": "https://www.nature.com/articles/s41540-024-00440-7",
+      "bytes": 632427,
+      "sha256": "39942f06c6d25ef4e003cf9262da5f3ffcb3074eecf8af2ca7559ffd4e66147f",
+      "scope": "Related primary limonene study, published article",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/systems_supplement.docx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41540-024-00440-7/MediaObjects/41540_2024_440_MOESM1_ESM.docx",
+      "bytes": 3125331,
+      "sha256": "55ef47f9c3b5a094ddf86b053e4a29e5160f91a9b1233fe0e9e7cf57fc891aa4",
+      "scope": "Related study publisher supplement",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/copasi_pinned.zip",
+      "url": "https://codeload.github.com/heeyanting93/CBioOmics_COPASI/zip/5c2d78c73c6821859e33264bc48e76fdf0420f7d",
+      "bytes": 82414,
+      "sha256": "8a8e0fb94ce4fa3b9f6574ec6c69d506bebc0863ab8df83cfa44c4fd2e33b453",
+      "scope": "Commit-pinned published kinetic model, inspected as XML without execution; repository snapshot has no license file",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/biostudies_marionette.json",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-EPMC9178717",
+      "bytes": 4385,
+      "sha256": "ae36af391237f52e3398fb27109601c0f0fcac5f60474064f24923b92bc0f11f",
+      "scope": "Primary-study associated-file inventory",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/biostudies_systems.json",
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-EPMC11445242",
+      "bytes": 6758,
+      "sha256": "e2439ef8111730a154ea2a73fb9399454c894c52f33cbaee4c74e4bd03eef1eb",
+      "scope": "Related-study associated-file inventory",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/growth_paper.html",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008817",
+      "bytes": 276326,
+      "sha256": "b3539a79a81f593d94a9f0d039704c96d23a05f779e0dbea3ebf8d15e0b55469",
+      "scope": "Growth study methods, article CC BY",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/growth_data_metadata.json",
+      "url": "https://api.figshare.com/v2/articles/13193600/versions/3",
+      "bytes": 6231,
+      "sha256": "fcbb915bffdbc7eca8f631c1412fd5194131f56c546b5787bc081b51948a2ba2",
+      "scope": "Version-3 author dataset metadata; license fields are null",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/B4_Fig.xlsx",
+      "url": "https://ndownloader.figshare.com/files/26880284",
+      "bytes": 22444,
+      "sha256": "2ec7c0247bfb977d01deefe95af98a3ff65641fbe5b9da2240f5f9069de06905",
+      "scope": "Author-deposited E. coli growth data. Source units retained and no model training performed",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/MG1655_uptake.pdf",
+      "url": "https://pure.mpg.de/rest/items/item_2479009_14/component/file_2514990/content",
+      "bytes": 1452477,
+      "sha256": "e672f903d19da7a1d6ce6b62e5393fb0e8e518ca8ec153fd4112a083eb1e7ec0",
+      "scope": "Institutional copy of primary measured-uptake paper, CC BY as printed",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/PMC9661820.xml",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC9661820/unicode",
+      "bytes": 64019,
+      "sha256": "d667d18bc8299673da5783dcba8bd09f7ec74eb5abbe6de2d47b6252edded09a",
+      "scope": "Related primary imaging study, distinct strains and assays",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/m3_evidence_search_v1/PMC9077825.xml",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC9077825/unicode",
+      "bytes": 77329,
+      "sha256": "46cd8c86fe22ca4abb127df60edd11e6b9e8ccfaf580f282aeaa82678f8e72fb",
+      "scope": "Related perillyl-alcohol study with external OD-to-dry-weight conversion; distinct background",
+      "reuse": "Retain upstream attribution and source-specific terms. Local provenance review; no redistribution of raw sources."
+    },
+    {
+      "path": "data/raw/phase1/Marionette/ao2c00483_si_002.xlsx",
+      "url": "https://ndownloader.figshare.com/files/35315749",
+      "bytes": 73793,
+      "sha256": "9452917dba66045d1f284c089565ce5757c9a6b26362bb98279629ce56aa45bf",
+      "scope": "Earlier frozen primary workbook, structural/formula inspection only",
+      "reuse": "CC BY-NC 4.0, original M1 source terms"
+    }
+  ]
+}

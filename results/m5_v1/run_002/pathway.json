@@ -1,0 +1,712 @@
+{
+  "status": "available",
+  "organism": "E. coli parent-derived limonene model",
+  "records": [
+    {
+      "id": "BF_ATOB",
+      "enzyme": "AtoB",
+      "equation": "2 accoa_c --> aacoa_c + coa_c",
+      "gpr": "plasmid_atob",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "Ara",
+      "flux_mmol_gDW_h": 0.0,
+      "metabolites": [
+        {
+          "id": "accoa_c",
+          "name": "Acetyl-CoA",
+          "compartment": "c",
+          "coefficient": -2,
+          "formula": "C23H34N7O17P3S",
+          "charge": -4
+        },
+        {
+          "id": "aacoa_c",
+          "name": "Acetoacetyl-CoA",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C25H36N7O18P3S",
+          "charge": -4
+        },
+        {
+          "id": "coa_c",
+          "name": "Coenzyme A",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C21H32N7O16P3S",
+          "charge": -4
+        }
+      ],
+      "cofactors": {
+        "coa_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": "ACACT1r",
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R00238",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_HMGS",
+      "enzyme": "HMGS",
+      "equation": "aacoa_c + accoa_c + h2o_c --> bf_hmgcoa_c + coa_c + h_c",
+      "gpr": "plasmid_hgms",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "Cho",
+      "flux_mmol_gDW_h": 3.4230087302654932,
+      "metabolites": [
+        {
+          "id": "aacoa_c",
+          "name": "Acetoacetyl-CoA",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C25H36N7O18P3S",
+          "charge": -4
+        },
+        {
+          "id": "accoa_c",
+          "name": "Acetyl-CoA",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C23H34N7O17P3S",
+          "charge": -4
+        },
+        {
+          "id": "h2o_c",
+          "name": "H2O H2O",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "H2O",
+          "charge": 0
+        },
+        {
+          "id": "bf_hmgcoa_c",
+          "name": "(S)-3-hydroxy-3-methylglutaryl-CoA",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C27H39N7O20P3S",
+          "charge": -5
+        },
+        {
+          "id": "coa_c",
+          "name": "Coenzyme A",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C21H32N7O16P3S",
+          "charge": -4
+        },
+        {
+          "id": "h_c",
+          "name": "H+",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "cofactors": {
+        "coa_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": null,
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R01978",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_HMGR",
+      "enzyme": "HMGR (NADPH representation)",
+      "equation": "bf_hmgcoa_c + 2 h_c + 2 nadph_c --> bf_mev_R_c + coa_c + 2 nadp_c",
+      "gpr": "plasmid_hmgr",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "Cuma",
+      "flux_mmol_gDW_h": 3.4230087302654932,
+      "metabolites": [
+        {
+          "id": "bf_hmgcoa_c",
+          "name": "(S)-3-hydroxy-3-methylglutaryl-CoA",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C27H39N7O20P3S",
+          "charge": -5
+        },
+        {
+          "id": "nadph_c",
+          "name": "Nicotinamide adenine dinucleotide phosphate - reduced",
+          "compartment": "c",
+          "coefficient": -2,
+          "formula": "C21H26N7O17P3",
+          "charge": -4
+        },
+        {
+          "id": "h_c",
+          "name": "H+",
+          "compartment": "c",
+          "coefficient": -2,
+          "formula": "H",
+          "charge": 1
+        },
+        {
+          "id": "bf_mev_R_c",
+          "name": "(R)-mevalonate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C6H11O4",
+          "charge": -1
+        },
+        {
+          "id": "coa_c",
+          "name": "Coenzyme A",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C21H32N7O16P3S",
+          "charge": -4
+        },
+        {
+          "id": "nadp_c",
+          "name": "Nicotinamide adenine dinucleotide phosphate",
+          "compartment": "c",
+          "coefficient": 2,
+          "formula": "C21H25N7O17P3",
+          "charge": -3
+        }
+      ],
+      "cofactors": {
+        "nadph_c": -2,
+        "coa_c": 1,
+        "nadp_c": 2
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": null,
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R02082",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_MK",
+      "enzyme": "Mevalonate kinase",
+      "equation": "atp_c + bf_mev_R_c --> adp_c + bf_pmev_R_c + h_c",
+      "gpr": "plasmid_mk",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "IPTG",
+      "flux_mmol_gDW_h": 3.4230087302654937,
+      "metabolites": [
+        {
+          "id": "bf_mev_R_c",
+          "name": "(R)-mevalonate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C6H11O4",
+          "charge": -1
+        },
+        {
+          "id": "atp_c",
+          "name": "ATP C10H12N5O13P3",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C10H12N5O13P3",
+          "charge": -4
+        },
+        {
+          "id": "bf_pmev_R_c",
+          "name": "(R)-5-phosphomevalonate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C6H10O7P",
+          "charge": -3
+        },
+        {
+          "id": "adp_c",
+          "name": "ADP C10H12N5O10P2",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C10H12N5O10P2",
+          "charge": -3
+        },
+        {
+          "id": "h_c",
+          "name": "H+",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "H",
+          "charge": 1
+        }
+      ],
+      "cofactors": {
+        "atp_c": -1,
+        "adp_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": null,
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R02245",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_PMK",
+      "enzyme": "Phosphomevalonate kinase",
+      "equation": "atp_c + bf_pmev_R_c --> adp_c + bf_dpmev_R_c",
+      "gpr": "plasmid_pmk",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "IPTG",
+      "flux_mmol_gDW_h": 3.4230087302654923,
+      "metabolites": [
+        {
+          "id": "bf_pmev_R_c",
+          "name": "(R)-5-phosphomevalonate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C6H10O7P",
+          "charge": -3
+        },
+        {
+          "id": "atp_c",
+          "name": "ATP C10H12N5O13P3",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C10H12N5O13P3",
+          "charge": -4
+        },
+        {
+          "id": "bf_dpmev_R_c",
+          "name": "(R)-5-diphosphomevalonate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C6H10O10P2",
+          "charge": -4
+        },
+        {
+          "id": "adp_c",
+          "name": "ADP C10H12N5O10P2",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C10H12N5O10P2",
+          "charge": -3
+        }
+      ],
+      "cofactors": {
+        "atp_c": -1,
+        "adp_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": null,
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R03245",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_PMD",
+      "enzyme": "Diphosphomevalonate decarboxylase",
+      "equation": "atp_c + bf_dpmev_R_c --> adp_c + co2_c + ipdp_c + pi_c",
+      "gpr": "plasmid_pmd",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "IPTG",
+      "flux_mmol_gDW_h": 3.4230087302654923,
+      "metabolites": [
+        {
+          "id": "bf_dpmev_R_c",
+          "name": "(R)-5-diphosphomevalonate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C6H10O10P2",
+          "charge": -4
+        },
+        {
+          "id": "atp_c",
+          "name": "ATP C10H12N5O13P3",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C10H12N5O13P3",
+          "charge": -4
+        },
+        {
+          "id": "ipdp_c",
+          "name": "Isopentenyl diphosphate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C5H9O7P2",
+          "charge": -3
+        },
+        {
+          "id": "adp_c",
+          "name": "ADP C10H12N5O10P2",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C10H12N5O10P2",
+          "charge": -3
+        },
+        {
+          "id": "pi_c",
+          "name": "Phosphate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "HO4P",
+          "charge": -2
+        },
+        {
+          "id": "co2_c",
+          "name": "CO2 CO2",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "CO2",
+          "charge": 0
+        }
+      ],
+      "cofactors": {
+        "atp_c": -1,
+        "adp_c": 1,
+        "pi_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": null,
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R01121",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_IDI",
+      "enzyme": "Isopentenyl diphosphate isomerase",
+      "equation": "ipdp_c <=> dmpp_c",
+      "gpr": "plasmid_idi",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "reversible",
+      "bounds": [
+        -1000,
+        1000
+      ],
+      "input_module": "IPTG",
+      "flux_mmol_gDW_h": 0.0,
+      "metabolites": [
+        {
+          "id": "ipdp_c",
+          "name": "Isopentenyl diphosphate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C5H9O7P2",
+          "charge": -3
+        },
+        {
+          "id": "dmpp_c",
+          "name": "Dimethylallyl diphosphate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C5H9O7P2",
+          "charge": -3
+        }
+      ],
+      "cofactors": {},
+      "mass_charge_imbalance": {},
+      "native_overlap": "IPDDI",
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R01123",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_GPPS",
+      "enzyme": "Truncated geranyl diphosphate synthase function",
+      "equation": "dmpp_c + ipdp_c --> grdp_c + ppi_c",
+      "gpr": "plasmid_gpps",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "IPTG",
+      "flux_mmol_gDW_h": 0.0,
+      "metabolites": [
+        {
+          "id": "ipdp_c",
+          "name": "Isopentenyl diphosphate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C5H9O7P2",
+          "charge": -3
+        },
+        {
+          "id": "dmpp_c",
+          "name": "Dimethylallyl diphosphate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C5H9O7P2",
+          "charge": -3
+        },
+        {
+          "id": "grdp_c",
+          "name": "Geranyl diphosphate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C10H17O7P2",
+          "charge": -3
+        },
+        {
+          "id": "ppi_c",
+          "name": "Diphosphate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "HO7P2",
+          "charge": -3
+        }
+      ],
+      "cofactors": {
+        "ppi_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": "DMATT",
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R01658",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    },
+    {
+      "id": "BF_LS",
+      "enzyme": "(4S)-limonene synthase",
+      "equation": "grdp_c --> bf_lims_c + ppi_c",
+      "gpr": "plasmid_ls",
+      "gene_evidence": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "direction": "forward model bound",
+      "bounds": [
+        0,
+        1000
+      ],
+      "input_module": "IPTG",
+      "flux_mmol_gDW_h": 1.9647093246760792,
+      "metabolites": [
+        {
+          "id": "grdp_c",
+          "name": "Geranyl diphosphate",
+          "compartment": "c",
+          "coefficient": -1,
+          "formula": "C10H17O7P2",
+          "charge": -3
+        },
+        {
+          "id": "bf_lims_c",
+          "name": "(S)-limonene",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "C10H16",
+          "charge": 0
+        },
+        {
+          "id": "ppi_c",
+          "name": "Diphosphate",
+          "compartment": "c",
+          "coefficient": 1,
+          "formula": "HO7P2",
+          "charge": -3
+        }
+      ],
+      "cofactors": {
+        "ppi_c": 1
+      },
+      "mass_charge_imbalance": {},
+      "native_overlap": null,
+      "sources": [
+        {
+          "url": "https://www.kegg.jp/entry/R02013",
+          "role": "reaction chemistry"
+        },
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "role": "construct function/promoter mapping"
+        }
+      ],
+      "thermodynamics": "not experimentally assessed",
+      "capacity": "uncalibrated technical bound; inducer dose is not a flux constraint"
+    }
+  ],
+  "scenario": {
+    "request": {
+      "growth_fraction": 0.5,
+      "glucose_cap": null,
+      "oxygen_cap": null,
+      "enzyme_caps": {},
+      "disable_mep": false,
+      "parsimonious": true
+    },
+    "unit": "mmol/gDW/h",
+    "growth_unit": "1/h",
+    "growth_status": "optimal",
+    "maximum_growth": 0.8770070661156081,
+    "required_growth": 0.43850353305780404,
+    "production_status": "optimal",
+    "limonene_export": 1.9647093246760792,
+    "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+    "growth_consistency": {
+      "status": "optimal",
+      "max_abs_Sv": 8.526512829121202e-14,
+      "max_bound_exceedance": 0.0,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "growth": 0.43850353305780404,
+    "numerical_consistency": {
+      "status": "optimal",
+      "max_abs_Sv": 7.815970093361102e-14,
+      "max_bound_exceedance": 6.009910395871136e-17,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "pathway_fluxes": {
+      "BF_ATOB": 0.0,
+      "BF_GPPS": 0.0,
+      "BF_HMGR": 3.4230087302654932,
+      "BF_HMGS": 3.4230087302654932,
+      "BF_IDI": 0.0,
+      "BF_LS": 1.9647093246760792,
+      "BF_MK": 3.4230087302654937,
+      "BF_PMD": 3.4230087302654923,
+      "BF_PMK": 3.4230087302654923
+    },
+    "native_MEP_entry_reaction": "DXPRIi",
+    "native_MEP_entry_flux": 0.5074575040271422
+  },
+  "provenance": {
+    "parent_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "parent_counts": [
+      2712,
+      1877,
+      1516
+    ],
+    "route_sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf",
+    "sources_sha256": "494eab88a19a4cf7fb4bc017f9e47be46124bd9e6926b5b4c79df6fa799feb1d",
+    "sequence_evidence": {
+      "source": "10.1021/acsomega.2c00483.s001, Note S1, page S8",
+      "translated_length": 543,
+      "coding_bases_including_stop": 1632,
+      "protein_sha256": "ff3ab0956eab286875d46bf01481b3d5f3f9582e117b6ffb1639720080e47934",
+      "reference": "PDB 2ONG, polymer entity 1, 4S-limonene synthase",
+      "matching_positions": 542,
+      "differences": [
+        {
+          "position_1based": 540,
+          "supplement": "A",
+          "PDB_2ONG": "E"
+        }
+      ],
+      "interpretation": "Sequence similarity supports a 4S-function representation. Variant activity, selectivity and assay enantiomer composition remain unmeasured here."
+    },
+    "scope": "Stoichiometric extension of the parent reference with the study's nine named pathway functions. Experimental uptake rates, induction-dependent capacities, expression burden and complete engineered genome remain unresolved.",
+    "unresolved": [
+      "Study-specific nutrient and oxygen uptake",
+      "Casamino-acid uptake composition",
+      "Inducer-to-enzyme capacities",
+      "Expression burden and toxicity",
+      "Complete engineered-genome changes",
+      "Flux-to-assay concentration bridge",
+      "Experimental thermodynamic and transport constraints"
+    ]
+  },
+  "export_assumption": "Explicit zero-energy cytoplasm-to-extracellular removal assumption, irreversible secretion and no product uptake. Dodecane partitioning, extraction recovery, toxicity and transporter capacity are unmodelled.",
+  "unresolved": [
+    "Study-specific nutrient and oxygen uptake",
+    "Casamino-acid uptake composition",
+    "Inducer-to-enzyme capacities",
+    "Expression burden and toxicity",
+    "Complete engineered-genome changes",
+    "Flux-to-assay concentration bridge",
+    "Experimental thermodynamic and transport constraints"
+  ],
+  "scope": "Source-backed representation and executed conditional fluxes; no measured activity or production accuracy claim."
+}

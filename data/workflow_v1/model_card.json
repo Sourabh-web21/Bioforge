@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "models": [
+    "mean",
+    "ridge",
+    "trees"
+  ],
+  "selected_using_development_only": "trees",
+  "features": [
+    "Ara",
+    "Cho",
+    "Cuma",
+    "IPTG"
+  ],
+  "feature_unit": "micromolar",
+  "target": "48-hour source-assay limonene concentration, profile mean",
+  "target_unit": "mg/L on original source reporting basis",
+  "split_groups": [
+    57,
+    12,
+    12
+  ],
+  "nominal_interval_coverage": 0.8,
+  "final_scores": {
+    "mean": {
+      "n": 12,
+      "mae": 16.83050135510729,
+      "rmse": 18.74588747784703,
+      "bias": -0.5296498577675107,
+      "r2": -0.0007989370169814158,
+      "spearman": null,
+      "coverage_80pct": 0.9166666666666666,
+      "mean_interval_width_mg_L": 52.6081422740133,
+      "MAE_bootstrap_95pct": [
+        11.98737856840118,
+        21.17099681109537
+      ]
+    },
+    "ridge": {
+      "n": 12,
+      "mae": 8.225282546830053,
+      "rmse": 10.65971607043788,
+      "bias": 2.7994957418836983,
+      "r2": 0.6763868969036826,
+      "spearman": 0.8811188811188813,
+      "coverage_80pct": 1.0,
+      "mean_interval_width_mg_L": 47.21873212126368,
+      "MAE_bootstrap_95pct": [
+        4.517747646520399,
+        12.078049988293438
+      ]
+    },
+    "trees": {
+      "n": 12,
+      "mae": 2.310292654592072,
+      "rmse": 3.1124280724823907,
+      "bias": -0.08661874200718762,
+      "r2": 0.9724111580476397,
+      "spearman": 0.965034965034965,
+      "coverage_80pct": 1.0,
+      "mean_interval_width_mg_L": 13.658742144820167,
+      "MAE_bootstrap_95pct": [
+        1.1820425408928101,
+        3.5325657379678916
+      ]
+    }
+  },
+  "scope": "One study, fixed MG1655-derived Marionette system and studied doses. No cross-study, cross-host, mechanistic or prospective accuracy claim.",
+  "post_score_tuning": false,
+  "final_cohort_already_accessed": true,
+  "evidence": {
+    "results/production_v1/run_001/manifest.json": "2f8ad0330df45518c8e992de92e3813d44e20bec2ed1d5526bc1f9a4bb7e6d04",
+    "results/production_v1/run_001/training.json": "caf164b1d3fe078a843f0e03412bed7f53dfc18619e390c54c477badd9c0c947",
+    "results/production_v1/scoring_001/scores.json": "06176f104f1b8d1e61de0447b1f8b95e581d99c4869e91292e9f73fc7a6cad7c",
+    "results/production_v1/final_access.json": "f713382bcf7c41c3a93977baabde7008cafc2b44ccddf5bdfd3c57bfb02da527"
+  }
+}

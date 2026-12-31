@@ -1,0 +1,17 @@
+{
+  "retrieved_first": "rxn:BF_HMGR",
+  "unknown_query_returns_empty": true,
+  "claim_cases": {
+    "cofactor": "supported",
+    "wrong_cofactor": "contradicted",
+    "capacity": "insufficient_evidence"
+  },
+  "route_conditions": 5,
+  "negative_feasibility_preserved": true,
+  "notebook_detail_and_download_verified": true,
+  "desktop_accessibility_violations": [],
+  "mobile_accessibility_violations": [],
+  "mobile_horizontal_overflow": false,
+  "page_errors": [],
+  "scope": "Executed supported M5 browser tools, saved details/export and scoped automated accessibility; not independent researcher usability."
+}

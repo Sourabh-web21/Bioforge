@@ -5,7 +5,7 @@ from pydantic import ValidationError
 from .service import Workbench,evidence,ROOT,RESULTS
 
 STATIC=pathlib.Path(__file__).parent/'static'
-REPORTS={'validation_report.md','biology_for_beginners.md','dataset_decisions.md','leakage_audit.md','model_card.md','methods_and_metrics.md','related_work.md','reproducibility.md','model_artifacts.md','ui_guide.md','roadmap.md','progress.md'}
+REPORTS={'m5_completion.md','m3_m4_report.md','limonene_route.md','m3_resolution.md','eligible_completion.md','validation_report.md','biology_for_beginners.md','dataset_decisions.md','leakage_audit.md','model_card.md','methods_and_metrics.md','related_work.md','reproducibility.md','model_artifacts.md','ui_guide.md','roadmap.md','progress.md'}
 
 def handler_for(workbench):
     class Handler(BaseHTTPRequestHandler):
@@ -25,6 +25,7 @@ def handler_for(workbench):
                 if path=='/api/health':return self.send(200,{'status':'ready','service':'Bioforge local workbench'})
                 if path=='/api/metadata':return self.send(200,workbench.metadata())
                 if path=='/api/evidence':return self.send(200,evidence())
+                if path=='/api/production':return self.send(200,workbench.production_metadata())
                 if path=='/api/history':return self.send(200,workbench.history())
                 if path.startswith('/api/run/'):return self.send(200,workbench.get_run(path.rsplit('/',1)[1]))
                 if path.startswith('/api/download/'):
@@ -65,6 +66,7 @@ def handler_for(workbench):
                 payload=json.loads(self.rfile.read(size),parse_constant=lambda _: (_ for _ in ()).throw(ValueError('Finite JSON required')))
                 if self.path=='/api/simulate':record=workbench.simulation(payload)
                 elif self.path=='/api/predict':record=workbench.prediction(payload)
+                elif self.path=='/api/production-tool':record=workbench.production_tool(payload)
                 else:return self.send(404,{'error':'Unknown tool'})
                 return self.send(200,record)
             except (ValidationError,ValueError,TypeError) as error:return self.send(422,{'error':str(error)})

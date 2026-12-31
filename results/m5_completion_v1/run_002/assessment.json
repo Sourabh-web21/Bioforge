@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-31T06:56:45.037504+00:00",
+  "python": "3.14.0",
+  "elapsed_seconds": 4.250114800001029,
+  "tasks": [
+    "M5.2",
+    "M5.4"
+  ],
+  "corpus_documents": 18,
+  "retrieval": {
+    "token_overlap": {
+      "answerable_count": 20,
+      "no_answer_count": 4,
+      "hit_at_1": 0.9,
+      "recall_at_3": 1.0,
+      "MRR_at_3": 0.95,
+      "nDCG_at_3": 0.9630929753571458,
+      "no_answer_empty_retrieval_rate": 1.0
+    },
+    "BM25": {
+      "answerable_count": 20,
+      "no_answer_count": 4,
+      "hit_at_1": 0.95,
+      "recall_at_3": 1.0,
+      "MRR_at_3": 0.9666666666666666,
+      "nDCG_at_3": 0.975,
+      "no_answer_empty_retrieval_rate": 1.0
+    }
+  },
+  "claim_support": {
+    "confusion_matrix": {
+      "supported": {
+        "supported": 7,
+        "contradicted": 0,
+        "insufficient_evidence": 0
+      },
+      "contradicted": {
+        "supported": 0,
+        "contradicted": 5,
+        "insufficient_evidence": 0
+      },
+      "insufficient_evidence": {
+        "supported": 0,
+        "contradicted": 0,
+        "insufficient_evidence": 6
+      }
+    },
+    "accuracy": 1.0,
+    "unsupported_claim_false_support_count": 0,
+    "scope": "Fixed source/model-reference statements with typed values and citations; not general prose entailment or independent expert biological accuracy."
+  },
+  "route_conditions": 5,
+  "reference_protocol": {
+    "version": 1,
+    "tasks": [
+      "M5.2",
+      "M5.4"
+    ],
+    "recorded_before_implementation": true,
+    "purpose": "Source-grounded deterministic retrieval and structured claim support, plus common-growth-floor route/intervention comparison",
+    "evidence_scope": "Pinned reaction chemistry, curated model/construct specification, and reviewed condition/assay audit. No held-out concentration labels or external model generation.",
+    "retrieval": {
+      "methods": [
+        "token_overlap",
+        "BM25"
+      ],
+      "bm25_k1": 1.2,
+      "bm25_b": 0.75,
+      "top_k": 3,
+      "selection": "BM25 chosen before evaluation as a standard transparent lexical method. Report both methods; no outcome-driven tuning.",
+      "metrics": [
+        "hit_at_1",
+        "recall_at_3",
+        "MRR_at_3",
+        "nDCG_at_3",
+        "no_answer_empty_retrieval_rate"
+      ],
+      "empty_policy": "No overlapping non-stopword tokens yields no results. Retrieval similarity is not claim entailment."
+    },
+    "claim_judgment": {
+      "schema": "Explicit subject, predicate, value and cited evidence IDs. Exact source/model fact comparison, no unrestricted prose entailment.",
+      "labels": [
+        "supported",
+        "contradicted",
+        "insufficient_evidence"
+      ],
+      "unknown_policy": "Unknown predicates, missing relevant citations and quantitative activity/accuracy claims without measurements abstain as insufficient evidence.",
+      "reference_protocol": "Reference queries/judgments fixed before retrieval/claim implementation. Evidence locators and semantic scopes are independently inspectable. Evaluation implementation never supplies the reference labels to the retriever or verifier.",
+      "independence_limit": "Agent-authored source-reference judgments, not independent human expert ratings. This benchmark assesses bounded computational support, not general biological reasoning accuracy.",
+      "metrics": [
+        "accuracy",
+        "confusion_matrix",
+        "unsupported_claim_false_support_count"
+      ]
+    },
+    "routes": {
+      "baseline_glucose_cap_mmol_gDW_h": 10,
+      "baseline_oxygen_cap_mmol_gDW_h": 1000,
+      "growth_floor": "50% of unperturbed parent-derived extension maximum, held at the same absolute value for every comparison",
+      "route_conditions": [
+        "both_precursor_routes",
+        "MVA_only_DXPRIi_off",
+        "native_MEP_only_HMGS_off",
+        "both_entries_off",
+        "LS_off"
+      ],
+      "gene_cases": [
+        "tnaA loss-of-function via model GPR",
+        "glvC absent from model coverage, explicitly unassessable"
+      ],
+      "FVA": "Selected precursor and product reactions retaining 90% of each feasible condition's optimal export at the common growth floor",
+      "screen": "Check current-added reaction balance, native host connectivity, cofactor demand, numerical residuals, route controls and inherited quality limitations",
+      "empirical_method_comparison": "No condition-matched independent intervention labels available. Do not report experimental design-method superiority. Negative feasibility results count as executed results."
+    },
+    "publication": "No remote LLM/provider. Deterministic planner, zero external inference cost. Public Git push authorized by user, raw third-party snapshots remain ignored.",
+    "resource_budget": "Local CPU, single-worker selected FVA, no dependency changes or paid services"
+  },
+  "reference_freeze": {
+    "version": 1,
+    "state": "Written before retrieval/claim implementation and first benchmark execution",
+    "files": {
+      "protocol.json": "5bb57bf30eb6b3ef7b9f6340da7b4d235bd5facfd460890a5d4630a8eab226a0",
+      "reference_judgments.json": "3ad4e2b7896d501feef93334392fe282638e4b90b2ec5e4b9f7cbd2f1905eed4"
+    },
+    "labels_not_independent_human_ratings": true
+  },
+  "code_hashes": {
+    "bioforge/m5/__init__.py": "319074577800c0b1d2d2810839de92adbead603306657dc15bbc3b872c100e12",
+    "bioforge/m5/__main__.py": "20c236c8208a6d322df3bb10329c99344afa4c308ed0fc9f48ae95b983d04744",
+    "bioforge/m5/assessment.py": "ed316cb36ab3a25e980c03913179f7cdf3dfb6aa7d853bc9f1f1410c439b1a5e",
+    "bioforge/m5/claims.py": "0746344df4c2d64e68a3266267e4f4ca6cc503e62ce7d281fc4c341669c6bc10",
+    "bioforge/m5/evidence.py": "0a66e1a008c8e8e07274fba179fe02b62b0264a33e21a53b04c0e2555299b8ad",
+    "bioforge/m5/retrieval.py": "e9616650411924037f5253c71ca242d5cc0ab558d55c850c75d0a13893ca8b82",
+    "bioforge/m5/routes.py": "c15f107f599b920bad03091ca55bb6cd11bd1c51816d5538b647b9ba98f0d86e"
+  },
+  "input_hashes": {
+    "data/m5_completion_v1/protocol.json": "5bb57bf30eb6b3ef7b9f6340da7b4d235bd5facfd460890a5d4630a8eab226a0",
+    "data/m5_completion_v1/reference_freeze.json": "42ebd5683812e7fe57fb70c071b85ac40585890de3028cc8869b29442029e8c9",
+    "data/m5_completion_v1/reference_judgments.json": "3ad4e2b7896d501feef93334392fe282638e4b90b2ec5e4b9f7cbd2f1905eed4",
+    "data/m5_completion_v1/source_freeze.json": "dc7a353c6084029a9ca03169a5bd63ac7fa3628738e18c01c656e97554123457"
+  },
+  "lock_sha256": "8fbda9389c05db448869971f289dd9697b0ad66d1479c5e05c4709bcd1b63bb8",
+  "provider": "none",
+  "external_inference_cost": 0,
+  "new_final_label_access": false,
+  "empirical_design_superiority": false,
+  "independent_human_ratings": false,
+  "scope": "Executed computational M5 route analysis, deterministic evidence retrieval/planning and source-grounded bounded claim assessment. Missing biological calibration and external expert/prospective validation remain explicit."
+}

@@ -1,0 +1,242 @@
+{
+  "version": 2,
+  "roadmap": "2.1",
+  "date": "2026-12-31",
+  "rule": "Completed task scope is explicit. Computational completion does not establish independent expert or experimental biological validity.",
+  "tasks": [
+    {
+      "task_id": "M0.1",
+      "task": "Preserve and inventory the original benchmark",
+      "status": "Done",
+      "evidence_or_dependency": "[Validation report](validation_report.md), [model card](model_card.md), [UI validation](ui_validation_report.md)."
+    },
+    {
+      "task_id": "M0.2",
+      "task": "Establish living roadmap and tracker",
+      "status": "Done",
+      "evidence_or_dependency": "[Roadmap](roadmap.md), this tracker and repository guidance."
+    },
+    {
+      "task_id": "M0.3",
+      "task": "Restore runtime and verify regression baseline",
+      "status": "Done",
+      "evidence_or_dependency": "[Environment](../results/m0_m1/environment.json), [46 tests](../results/m0_m1/regression_tests.xml), [browser](../results/m0_m1/browser_validation.json), [accessibility](../results/m0_m1/accessibility_validation.json), [document recovery](../data/baseline_document_recovery.json)."
+    },
+    {
+      "task_id": "M1.1",
+      "task": "Acquire and inventory sources, versions, licenses and hashes",
+      "status": "Done",
+      "evidence_or_dependency": "[Manifest](../outputs/bioforge-datasets/phase1_acquisition.json) and [source inventory](../data/production_v1/source_inventory.json), all 29 local files verified, explicit exclusion decisions on insufficient provenance/terms and unavailable sources."
+    },
+    {
+      "task_id": "M1.2",
+      "task": "Profile production records and their independent groups",
+      "status": "Done",
+      "evidence_or_dependency": "[Candidate analysis and selected audit](../data/production_v1/audit.json), [row decisions](../data/production_v1/row_decisions.json). 81 complete design groups, 540 measured observations from one study."
+    },
+    {
+      "task_id": "M1.3",
+      "task": "Verify provenance and recover important missing sources",
+      "status": "Done",
+      "evidence_or_dependency": "[Publisher metadata](../data/production_v1/publisher_metadata.json), publisher checksum match, Oyetunde mirror corroboration limited to source list and excluded, MCF2Chem retry unsuccessful and excluded. [Completion report](m0_m1_report.md)."
+    },
+    {
+      "task_id": "M1.4",
+      "task": "Select the strongest initial measured benchmark",
+      "status": "Done",
+      "evidence_or_dependency": "Publisher-supplied limonene GC-MS concentration study chosen for measured-product design-level evaluation. [Decision evidence](m0_m1_report.md)."
+    },
+    {
+      "task_id": "M1.5",
+      "task": "Freeze selected task and evaluation protocol",
+      "status": "Done",
+      "evidence_or_dependency": "[Protocol](../data/production_v1/protocol.json), [split manifest](../data/production_v1/split_manifest.json). 57 development, 12 calibration, 12 final evaluation profiles, no group overlap."
+    },
+    {
+      "task_id": "M2.1",
+      "task": "Common experiment record and data dictionary",
+      "status": "Done",
+      "evidence_or_dependency": "[Typed schema](../data/foundation_v1/experiment_record.schema.json), [study context](../data/foundation_v1/study_context.json), [data dictionary](m2_foundation.md)."
+    },
+    {
+      "task_id": "M2.2",
+      "task": "Organism/model registry",
+      "status": "Done",
+      "evidence_or_dependency": "[Registry](../data/foundation_v1/registry.json), verified model and reference assembly sources."
+    },
+    {
+      "task_id": "M2.3",
+      "task": "Targeted identifier and unit reconciliation",
+      "status": "Done",
+      "evidence_or_dependency": "[Mapping evidence](../data/foundation_v1/identifier_mappings.json), explicit resolved/ambiguous/unresolved results."
+    },
+    {
+      "task_id": "M2.4",
+      "task": "Ingestion, manifests, grouping and checks",
+      "status": "Done",
+      "evidence_or_dependency": "[Ingestion manifest](../data/foundation_v1/ingestion_manifest.json), 57/12/12 unchanged profile split, final-test labels not materialized, re-build check passes."
+    },
+    {
+      "task_id": "M2.5",
+      "task": "Generalize required simulation entry points and preserve existing functionality",
+      "status": "Done",
+      "evidence_or_dependency": "[Scenario and regression verification](../results/m2/verification.json), model-specific outputs, isolated solver calls, archived 18 hashes matched and 52 tests passed."
+    },
+    {
+      "task_id": "M3.1",
+      "task": "Match model, medium, constraints and objectives",
+      "status": "Partial, full evidence target",
+      "evidence_or_dependency": "Route plus source-supported reference-genotype derivative and explicit medium assumptions. Actual isolate/resource/activity alignment remains unresolved. [G1/G2](../data/m3_resolution_v1/gaps.json)."
+    },
+    {
+      "task_id": "M3.2",
+      "task": "Execute mechanistic simulation and model quality checks",
+      "status": "Done, conditional scope",
+      "evidence_or_dependency": "[Current model run](../results/m3_route_v1/run_003/assessment.json). Production envelope, FVA, sensitivity, chemistry and ATP/carbon controls with inherited limitations recorded."
+    },
+    {
+      "task_id": "M3.3",
+      "task": "Compare compatible predicted and measured endpoints",
+      "status": "Partial; external assessment executed",
+      "evidence_or_dependency": "Exact mass/assay calculator and exploratory external growth comparison complete. Both joint mean diagnostics infeasible. Original-study biomass/assay inputs and production accuracy remain unavailable. [G3/G4](../data/m3_resolution_v1/gaps.json)."
+    },
+    {
+      "task_id": "M3.4",
+      "task": "Curate material issues and test sensitivity",
+      "status": "Partial, available evidence implemented",
+      "evidence_or_dependency": "Source-based tnaA derivative, unchanged v1 history, 60 external sensitivity scenarios, tighter solver feasibility setting with unchanged numerical acceptance. Empirical production constraint calibration remains unavailable."
+    },
+    {
+      "task_id": "M3.5",
+      "task": "Evaluate enzyme, thermodynamic, dynamic and intervention extensions",
+      "status": "Deferred",
+      "evidence_or_dependency": "Relevant condition-matched data and comparison question."
+    },
+    {
+      "task_id": "M4.1",
+      "task": "Train selected measured-task statistical/ML baselines",
+      "status": "Done, data-only scope",
+      "evidence_or_dependency": "[Training plan](../data/production_models_v1/plan.json), nested grouped CV, three saved checkpoints and fold logs in [run_001](../results/production_v1/run_001/training.json)."
+    },
+    {
+      "task_id": "M4.2",
+      "task": "Evaluate hybrid integration with mechanistic features",
+      "status": "Blocked",
+      "evidence_or_dependency": "Compatible design-specific mechanistic features and a new eligible evaluation plan missing; original final cohort already scored."
+    },
+    {
+      "task_id": "M4.3",
+      "task": "Calibrate uncertainty and characterize applicability",
+      "status": "Done, data-only scope",
+      "evidence_or_dependency": "Independent 12-profile calibration, finite-sample conformal rank 11, scoped model limitations in [report](m3_m4_report.md)."
+    },
+    {
+      "task_id": "M4.4",
+      "task": "Freeze, score and report held-out comparisons",
+      "status": "Done, data-only scope",
+      "evidence_or_dependency": "[First final scoring](../results/production_v1/scoring_001/scores.json), 12 frozen profiles, all baselines, paired bootstrap intervals and [access ledger](../results/production_v1/final_access.json). Final labels now accessed."
+    },
+    {
+      "task_id": "M4.5",
+      "task": "Evaluate neural, graph or surrogate extensions",
+      "status": "Deferred, optional",
+      "evidence_or_dependency": "Eligibility reviewed. No demonstrated need for more complexity on 57 development profiles; no advanced architecture trained."
+    },
+    {
+      "task_id": "M5.1",
+      "task": "Structured pathway evidence representation",
+      "status": "Done, supported limonene scope",
+      "evidence_or_dependency": "Nine source-linked function records with genes, enzymes, compartments, cofactors, bounds, flux and chemistry. [Evidence](../results/m5_v1/run_002/pathway.json)."
+    },
+    {
+      "task_id": "M5.2",
+      "task": "Supported route and design assessment",
+      "status": "Done, conditional analysis scope",
+      "evidence_or_dependency": "Common absolute growth-floor comparison, pFBA/FVA, host connectivity/chemistry and GPR case. Experimental method-superiority labels unavailable and explicitly excluded. [Results](../results/m5_completion_v1/run_005/route_comparison.json)."
+    },
+    {
+      "task_id": "M5.3",
+      "task": "Expand typed scientific execution and verification",
+      "status": "Done, supported typed tools",
+      "evidence_or_dependency": "Production prediction, flux simulation and pathway evidence with executed result-field/value/unit checks and errors. [Report](eligible_completion.md)."
+    },
+    {
+      "task_id": "M5.4",
+      "task": "Literature retrieval and evaluated LLM planning",
+      "status": "Done, bounded source-reference scope",
+      "evidence_or_dependency": "Approved source index, fixed BM25/overlap benchmark, cited structured support checks and deterministic planner. Agent-authored source judgments are not independent human ratings; general biological reasoning/LLM accuracy unclaimed. [Report](m5_completion.md)."
+    },
+    {
+      "task_id": "M6.1",
+      "task": "Define disagreement and preregister acquisition evaluation",
+      "status": "Blocked",
+      "evidence_or_dependency": "Requires aligned mechanistic, pathway and measured outcomes for the same candidates."
+    },
+    {
+      "task_id": "M6.2",
+      "task": "Implement matched-budget acquisition strategies",
+      "status": "Blocked for target hypothesis",
+      "evidence_or_dependency": "Requires aligned M6.1 pool/protocol. Existing reporter policies remain a different scoped task."
+    },
+    {
+      "task_id": "M6.3",
+      "task": "Run measured pool replay and assess effectiveness",
+      "status": "Blocked for target hypothesis",
+      "evidence_or_dependency": "Requires M6.1-M6.2 compatible measured replay. No new disagreement-effect claim."
+    },
+    {
+      "task_id": "M6.4",
+      "task": "Record hypothesis result and supplied-feedback support",
+      "status": "Partial; hypothesis untested",
+      "evidence_or_dependency": "Blocker and historical reporter replay documented. New aligned hypothesis results and laboratory-feedback evaluation unavailable."
+    },
+    {
+      "task_id": "M7.1",
+      "task": "Validate an additional compatible organism/task",
+      "status": "Blocked by measured data",
+      "evidence_or_dependency": "Three registry organisms retained. No second production organism independently evaluated."
+    },
+    {
+      "task_id": "M7.2",
+      "task": "Compare supported hosts on a common outcome",
+      "status": "Blocked by matched cross-host data",
+      "evidence_or_dependency": "Requires common product/conditions and evaluated host-specific models."
+    },
+    {
+      "task_id": "M7.3",
+      "task": "Integrate validated scientific tools into workbench",
+      "status": "Partial; supported tools integrated",
+      "evidence_or_dependency": "E. coli prediction, conditional simulation, pathway sources, export/history alongside yeast. Broader candidate selection and additional-host workflows incomplete."
+    },
+    {
+      "task_id": "M7.4",
+      "task": "Verify application workflows and provenance",
+      "status": "Done for supported integration checks",
+      "evidence_or_dependency": "92 tests and desktop/mobile tool execution, export/history, error and scoped accessibility checks pass. Independent researcher usability unassessed."
+    },
+    {
+      "task_id": "M8.1",
+      "task": "Review scientific evidence and claims",
+      "status": "Done, supported capability audit",
+      "evidence_or_dependency": "Model card, claims/limits, task register and prior final access reviewed. Unverified capabilities explicitly incomplete. [Report](eligible_completion.md)."
+    },
+    {
+      "task_id": "M8.2",
+      "task": "Reproduce scientific release and software testing",
+      "status": "Partial; current-checkout reproduction verified",
+      "evidence_or_dependency": "Locked environment, repeated scientific runs, tests and browser verified. Separate clean-install/release packaging uncompleted."
+    },
+    {
+      "task_id": "M8.3",
+      "task": "Obtain and score prospective outcomes",
+      "status": "Blocked; planning draft prepared",
+      "evidence_or_dependency": "No independent future lab outcomes. [Draft](prospective_validation_draft.md) is not preregistered; exact assay, sample size and criteria pending."
+    },
+    {
+      "task_id": "M8.4",
+      "task": "Final research report and release documentation",
+      "status": "Partial; local report prepared",
+      "evidence_or_dependency": "[Supported-work report](eligible_completion.md) exists. External publication and final hypothesis report uncompleted."
+    }
+  ]
+}

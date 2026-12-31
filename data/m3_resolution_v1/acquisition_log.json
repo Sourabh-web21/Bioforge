@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "source": "followup_2025.html",
+      "url": "https://link.springer.com/article/10.1007/s11306-025-02254-y",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    },
+    {
+      "source": "copasi_forks.json",
+      "url": "https://api.github.com/repos/heeyanting93/CBioOmics_COPASI/forks",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    },
+    {
+      "source": "copasi_branches.json",
+      "url": "https://api.github.com/repos/heeyanting93/CBioOmics_COPASI/branches",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    },
+    {
+      "source": "copasi_releases.json",
+      "url": "https://api.github.com/repos/heeyanting93/CBioOmics_COPASI/releases",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    },
+    {
+      "source": "copasi_author_repos.json",
+      "url": "https://api.github.com/users/heeyanting93/repos?per_page=100",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    },
+    {
+      "source": "followup_pubmed.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s11306-025-02254-y&format=json",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    },
+    {
+      "source": "preprint_2024.html",
+      "url": "https://www.researchsquare.com/article/rs-4280267/v1",
+      "http_status": 200,
+      "outcome": "snapshot acquired"
+    }
+  ],
+  "additional_findings": [
+    {
+      "source": "2025 follow-up",
+      "doi": "10.1007/s11306-025-02254-y",
+      "supplement_tables": 0,
+      "embedded_workbooks_or_charts": 0,
+      "result": "Three plotted figures; no underlying numerical table recovered. Publication availability statement points to manuscript/supplement."
+    },
+    {
+      "source": "2024 preprint supplement",
+      "doi": "10.21203/rs.3.rs-4280267/v1",
+      "supplement_tables": 2,
+      "embedded_workbooks_or_charts": 0,
+      "result": "Rate laws and isotope-conversion factors, with plotted figures; referenced fitting file remains unlocated."
+    },
+    {
+      "source": "GitHub model snapshot extensions",
+      "forks": 0,
+      "releases": 0,
+      "branches": [
+        "main"
+      ],
+      "commit": "5c2d78c73c6821859e33264bc48e76fdf0420f7d",
+      "author_public_repositories": 3,
+      "result": "No additional fitting-data repository identified from returned catalog names/descriptions."
+    },
+    {
+      "source": "Medium background citation",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC298686/unicode",
+      "http_status": 200,
+      "result": "Body reports No result can be found; XML parsing failed. Not accepted as a source or an exact medium reconstruction."
+    },
+    {
+      "source": "Medium background citation via web",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC298686/",
+      "result": "Browser-check page; primary recipe not recovered in this attempt."
+    }
+  ],
+  "exact_original_cohort_calibration_recovered": false,
+  "related_fitting_file_recovered": false,
+  "external_messages_sent": false,
+  "new_dependencies": false
+}

@@ -1,0 +1,101 @@
+{
+  "verified_utc": "2026-12-31T07:08:04.911899+00:00",
+  "canonical_run": "run_005",
+  "repeat_run": "run_006",
+  "full_test_summary": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "103",
+    "time": "51.999",
+    "timestamp": "2026-12-31T12:31:53.484050+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "repeat_equal_except_time_fields": true,
+  "reference_and_source_freezes_verified": true,
+  "retrieval_metrics": {
+    "token_overlap": {
+      "answerable_count": 20,
+      "no_answer_count": 4,
+      "hit_at_1": 0.9,
+      "recall_at_3": 1.0,
+      "MRR_at_3": 0.95,
+      "nDCG_at_3": 0.9630929753571458,
+      "no_answer_empty_retrieval_rate": 1.0
+    },
+    "BM25": {
+      "answerable_count": 20,
+      "no_answer_count": 4,
+      "hit_at_1": 0.95,
+      "recall_at_3": 1.0,
+      "MRR_at_3": 0.9666666666666666,
+      "nDCG_at_3": 0.975,
+      "no_answer_empty_retrieval_rate": 1.0
+    }
+  },
+  "claim_metrics": {
+    "confusion_matrix": {
+      "supported": {
+        "supported": 7,
+        "contradicted": 0,
+        "insufficient_evidence": 0
+      },
+      "contradicted": {
+        "supported": 0,
+        "contradicted": 5,
+        "insufficient_evidence": 0
+      },
+      "insufficient_evidence": {
+        "supported": 0,
+        "contradicted": 0,
+        "insufficient_evidence": 6
+      }
+    },
+    "accuracy": 1.0,
+    "unsupported_claim_false_support_count": 0,
+    "scope": "Fixed source/model-reference statements with typed values and citations; not general prose entailment or independent expert biological accuracy."
+  },
+  "browser_passed": true,
+  "historical_scientific_artifacts_verified": 18,
+  "prior_result_manifests_verified": [
+    "results/m3_route_v1/run_003",
+    "results/m3_conditions_v1/run_006",
+    "results/m3_resolution_v1/run_003",
+    "results/m5_v1/run_002"
+  ],
+  "M4_frozen_prediction_rows_reproduced": 12,
+  "M4_final_access_attempts": 1,
+  "new_dependencies": false,
+  "new_training_or_final_scoring": false,
+  "independent_human_ratings": false,
+  "experimental_intervention_superiority": false,
+  "remaining_scientific_blockers_preserved": true,
+  "git_push_authorized": true,
+  "evidence_hashes": {
+    "bioforge/m5/__init__.py": "319074577800c0b1d2d2810839de92adbead603306657dc15bbc3b872c100e12",
+    "bioforge/m5/__main__.py": "20c236c8208a6d322df3bb10329c99344afa4c308ed0fc9f48ae95b983d04744",
+    "bioforge/m5/assessment.py": "2907560c8cc2f1c327ff8bb52fe9bc2293b16b17edaa584cedc48e2ad5380d64",
+    "bioforge/m5/claims.py": "0746344df4c2d64e68a3266267e4f4ca6cc503e62ce7d281fc4c341669c6bc10",
+    "bioforge/m5/evidence.py": "0a66e1a008c8e8e07274fba179fe02b62b0264a33e21a53b04c0e2555299b8ad",
+    "bioforge/m5/retrieval.py": "e9616650411924037f5253c71ca242d5cc0ab558d55c850c75d0a13893ca8b82",
+    "bioforge/m5/routes.py": "a5b3e907a002a1515e28ed76a344de4ec073fe0f787c3f2adaf734dcb3b6c69b",
+    "data/m5_completion_v1/protocol.json": "5bb57bf30eb6b3ef7b9f6340da7b4d235bd5facfd460890a5d4630a8eab226a0",
+    "data/m5_completion_v1/reference_freeze.json": "42ebd5683812e7fe57fb70c071b85ac40585890de3028cc8869b29442029e8c9",
+    "data/m5_completion_v1/reference_judgments.json": "3ad4e2b7896d501feef93334392fe282638e4b90b2ec5e4b9f7cbd2f1905eed4",
+    "data/m5_completion_v1/source_freeze.json": "dc7a353c6084029a9ca03169a5bd63ac7fa3628738e18c01c656e97554123457",
+    "bioforge_ui/service.py": "92e22ed34d94d35a80c11892dc969067916d575a7055bc316d51ba6f17bcb6d7",
+    "bioforge_ui/__main__.py": "9ef8d5b04ca42ec88062f5b6921666e0bf91a9716043a7d3ba04557497e658f8",
+    "bioforge_ui/static/production.js": "971fb544cbd93054d02e0af906966917ec34e1f096407a8d5910f59ace02cb18",
+    "bioforge_ui/static/production.css": "dbc5d04311c063343cd36e7706de474c3e6e14c7af98c870c09adbb83e95badd",
+    "bioforge_ui/static/index.html": "5bacd21df7f003ede6609658284ab83e4bfa3325326eedb72f53b06ce9ae72c0",
+    "tests/test_m5.py": "2cd7d8e248dfa7786fb645b1aa3029db126144969cc073f885cbbdf5ce230796",
+    "scripts/validate_m5_ui.py": "b2018292702b52808351ba9a35450b1686f82e8d8bd66e2281bfe88267034c47",
+    "scripts/verify_m5_completion.py": "c4339c1bc67d3bbe16ba25bf795b1dee23e0db7f432190052b172c3d0a99fdca",
+    "docs/m5_completion.md": "b6e35170eb77dda427f4edffc6b83167933c5e706ad17f203bd1ff09d68d3d5c",
+    "docs/roadmap.md": "0a9b18a8bc74b5cffd6e64ece9862862dbb6dcd8831691480fb910e224dc415a",
+    "docs/progress.md": "3480b5c59aefbcd199ba6226533e937c3a0dcfefd8f1bcc212690d9cba410aea",
+    "data/workflow_v1/task_status.json": "1978f59759e01b6bd9ef833d4d31367c08aadbf76e88b68b6069f72d0b4f776c"
+  },
+  "scope": "Reproducible bounded M5 computational stage. Expert biological ratings and experimental validation remain unperformed."
+}

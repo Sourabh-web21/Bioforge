@@ -1,6 +1,6 @@
 # Bioforge development and research roadmap
 
-**Version 1.4 · 2026-12-22**
+**Version 2.1 · 2026-12-31**
 
 This roadmap is the current plan for evolving Bioforge. The [progress tracker](progress.md) records active work, completed work, evidence, decisions, blockers and changes to the plan. The [original research specification](../outputs/Bioforge_Master_Build_Prompt.md) remains the reference for the scientific objectives, and the [executed validation report](validation_report.md) describes the first benchmark.
 
@@ -38,6 +38,8 @@ Bioforge should ultimately support measured production outcomes such as titer (g
 These levels are tracked individually in the [progress tracker](progress.md). A successful run, a downloaded dataset or a software test alone establishes only the corresponding type of progress.
 
 ## 2. Implementation principles
+
+The current release prioritizes one measured production task, E. coli limonene. Retain the existing S. cerevisiae simulator and reporter workflow and the P. putida simulation reference. A second organism with evaluated production predictions is a stretch goal dependent on suitable measured data. Expansion beyond these three organisms is deferred. Cross-host rankings require a common product and comparable conditions. This scope follows the user's December 30 direction and governs M3–M8 sequencing.
 
 - Prioritize the data and scientific question. Select tasks with defensible independent measurements before choosing algorithms or adding features.
 - Reuse the current Python, COBRApy, GLPK and scikit-learn implementations where they are suitable. Extend the existing workbench and scientific tooling as the underlying capabilities mature.
@@ -127,6 +129,10 @@ Completion evidence is reproducible ingestion of the selected benchmark and mode
 
 Depends on the matched model, experimental conditions and target semantics from M1–M2.
 
+M3 met its earlier scoped computational acceptance criterion with a documented measured-validation gap. On December 31 the user requested full completion without that gap, reopening the broader evidence requirements. M3 is now partial against that expanded target. The [limonene route report](limonene_route.md) records the nine-function stoichiometric extension and conditional calculations, and the [condition audit](m3_condition_audit.md) records the measurement limitations. The [resolution assessment](m3_resolution.md) adds a source-supported reference-strain derivative, an explicit flux-to-assay calculator and exploratory comparisons with two external wild-type growth conditions. Current resolution artifacts are under `results/m3_resolution_v1/run_003`, repeated in `run_004`. The v1 route and condition artifacts remain unchanged.
+
+The December 31 [public evidence search](m3_evidence_search.md) recovered external MG1655 growth records, a measured uptake reference and a related kinetic limonene model. These are candidates for separate compatibility assessment. Exact original-cohort calibration remains unavailable in checked public sources, and the related model's named fitting file is absent from its checked repository history. No transferred calibration or independent-validation claim follows from acquisition alone.
+
 | Task | Work and deliverable |
 |---|---|
 | M3.1 | Load the published reconstruction and relevant condition-specific medium and objectives. Document mapping of genetic perturbations to model constraints. Quantify unresolved condition assumptions. |
@@ -137,9 +143,15 @@ Depends on the matched model, experimental conditions and target semantics from 
 
 Completion evidence is a reproducible mathematical baseline, feasibility and quality report, relevant figures, and an explicit measured-accuracy assessment or documented evaluation gap. Every model change should have an evidence basis and a version.
 
+The user's expanded completion target additionally requires compatible evidence for condition-matched strain/resource constraints, justified design-specific activity mapping, identified biomass/assay inputs, and measured mechanistic production evaluation. The [four-requirement register](../data/m3_resolution_v1/gaps.json) records the remaining inputs and acceptance boundaries. An external parent-growth comparison or synthetic arithmetic check cannot establish original-cohort production accuracy. Negative evaluation results are retained. Optional M3.5 enhancements remain optional. The prior computational completion and its original acceptance criterion remain in the historical record.
+
+Roadmap 1.9 records user-authorized alternative M3 data approaches. The [source assessment](m3_alternatives.md) recovered paired PCAP endpoints but verified exact overlap with all 330 existing ART assay values, separated unrelated FBA substrate/OD cultures, checked unresolved gram-scale assay arithmetic and inspected a related proteomics supplement. A replacement validation study must be separately versioned with compatible strain/units and explicit overlap/access history. No replacement has yet established full M3 production validation. The original benchmark remains fixed.
+
 ### M4. Train and evaluate production prediction and hybrid models
 
 Depends on the audited supervised task and compatible mathematical features. Use the same eligible input features, evaluation population and grouped protocol for fair comparisons.
+
+The first data-only production comparison was completed on December 30 and is documented in the [M3–M4 report](m3_m4_report.md). M4.1, M4.3 and M4.4 are complete for mean, ridge and Extra Trees using the frozen M1 task. M4.2 remains ineligible until M3 establishes design-specific mechanistic features with a compatible interpretation. The evaluated final cohort has now been accessed. Subsequent outcome-informed method changes require a new benchmark version and explicit access history.
 
 | Task | Work and deliverable |
 |---|---|
@@ -163,6 +175,8 @@ Depends on versioned biological models and the validated meaning of tool outputs
 | M5.4 | Implement retrieval and, when justified, LLM-assisted planning over approved scientific tools and evidence sources. Evaluate claim support and retrieval against a defined independent judgment protocol. Record provider/version, tool arguments, citations, execution and costs. |
 
 Completion evidence is structured route analysis, auditable execution, supporting references and an evaluation with clearly defined labels and limitations. Pathway generation and interpretation of results require their own validity checks.
+
+The [M5 completion report](m5_completion.md) records completed computational deliverables for M5.1-M5.4: structured pathway evidence, common-growth-floor route/GPR analysis, typed execution, approved-source retrieval, deterministic planning and a fixed source-reference support benchmark. The original completion criteria are retained. Reference judgments were defined before implementation and are independently inspectable against pinned source/model facts; they are agent-authored, not independent human expert ratings. M5 completion does not establish empirical intervention superiority, general biological reasoning accuracy or close M3/M6 validation gaps. The earlier [supported-work report](eligible_completion.md) preserves the preceding partial stage.
 
 ### M6. Test iterative research and the original disagreement hypothesis
 
@@ -188,7 +202,9 @@ Depends on a reusable and evaluated first workflow. Work on further hosts should
 | M7.3 | Integrate the established scientific tools into the existing local workbench. Support target and organism selection, run exploration, pathway inspection, measured prediction, uncertainty, candidate selection, evidence and notebook export. |
 | M7.4 | Test full application workflows, input/error handling, exported artifacts, accessibility and provenance on the supported tools. Record compute and response times. |
 
-The user requested early usability work on the existing yeast workbench after M2. Its interface now follows an experiment-to-results workflow with example configurations, scientific detail available on demand, clearer visualizations and accessible controls. This foundation supports M7.3–M7.4 when the new organism and measured-production workflows are integrated. M3 remains the next scientific milestone.
+The supported E. coli integration now provides source-assay predictions, conditional fluxes, pathway sources and notebook export/history alongside yeast. Checks pass for these tools. Broader candidate selection, additional-host production and independent researcher usability remain incomplete.
+
+The user requested early usability work on the existing yeast workbench after M2. Its interface follows an experiment-to-results workflow with example configurations, scientific detail available on demand, clearer visualizations and accessible controls. This foundation supports M7.3–M7.4 as the newly evaluated production workflow is integrated.
 
 Completion evidence is a tested end-to-end workbench for the supported biological tasks, plus independently evaluated capability for additional organisms where the data permit. Broad claims about arbitrary organisms require corresponding evidence.
 
@@ -214,7 +230,7 @@ Completion evidence is a versioned and reproducible release with capability-by-c
 | Integrated research workflow | Pathway evidence, verified reasoning and experiment selection comparison | M5–M6 |
 | Multi-organism research workbench | Evaluated additional host(s), integrated workflow and relevant independent validation | M7–M8 |
 
-M0–M2 are complete within their stated scopes, supported by the [M0–M1 report](m0_m1_report.md) and [M2 report](m2_foundation.md). M3 is the next development phase when the user requests further work, beginning with the study-specific mechanistic model and its compatibility assessment. The concrete next steps and dependencies are listed in the [tracker](progress.md). Defer optional enhancements until they solve a demonstrated need. Examples include genome-scale neural feature encoders, large-scale genome acquisition, dynamic models, a remote hosted app, autonomous planning at scale and new elaborate visualizations.
+M0–M2 are complete. M3's earlier computational closure is preserved, while its expanded experimental-evidence closure is partial and blocked on compatible records. The user now prioritizes supported computational work with evidence blockers explicitly retained. [Data requests](m3_data_requests.md) remain prepared without external messages. The data-only production portion of M4 is evaluated, while hybrid M4.2 requires activity/measurement calibration and an evaluation plan accounting for prior final access. M5 pathway/evidence work and M7 integration of the evaluated predictor are independently available but do not replace this M3 requirement. The concrete next steps and dependencies are listed in the [tracker](progress.md). Defer optional enhancements until they solve a demonstrated need. Examples include genome-scale neural feature encoders, large-scale genome acquisition, dynamic models, a remote hosted app, autonomous planning at scale and new elaborate visualizations.
 
 If new evidence suggests changing a benchmark or direction, record the reason, the affected tasks, the impact on the research question and the expected result before treating the change as the current plan. Use a new benchmark/version for outcome-informed changes to an assessed task. Routine corrective steps can proceed within the milestone, and independent work may continue when another task is blocked. The user controls significant changes to the overall project direction.
 

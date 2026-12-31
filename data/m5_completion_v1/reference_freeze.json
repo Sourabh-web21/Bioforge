@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "state": "Written before retrieval/claim implementation and first benchmark execution",
+  "files": {
+    "protocol.json": "5bb57bf30eb6b3ef7b9f6340da7b4d235bd5facfd460890a5d4630a8eab226a0",
+    "reference_judgments.json": "3ad4e2b7896d501feef93334392fe282638e4b90b2ec5e4b9f7cbd2f1905eed4"
+  },
+  "labels_not_independent_human_ratings": true
+}

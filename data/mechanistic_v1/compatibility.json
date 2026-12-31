@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "assessed_date": "2026-12-30",
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "reference_model": "iML1515",
+  "study_context": "data/foundation_v1/study_context.json",
+  "reference_mapping": "data/foundation_v1/identifier_mappings.json",
+  "computational_evidence": "results/m3_v1/parent_reference/assessment.json",
+  "primary_evidence": [
+    {"doi": "10.1021/acsomega.2c00483", "url": "https://pubs.acs.org/doi/10.1021/acsomega.2c00483", "sections": ["Figure 1", "Four-Dimensional Control of Transcriptional Regulation", "Cell Culturing and Limonene Production", "Limonene Quantification with GC-MS and Postprocessing"], "access": "Indexed primary-paper text and publisher PDF pages inspected with web search on 2026-12-30. Local full-text download unavailable."},
+    {"doi": "10.1021/acsomega.2c00483.s002", "file": "data/raw/phase1/Marionette/ao2c00483_si_002.xlsx", "verification": "Frozen M1 source SHA-256 and publisher MD5, checked during M2 ingestion and final scoring."}
+  ],
+  "induction_modules": [
+    {"input": "Ara", "module": ["AtoB"], "mapping_status": "Qualitative transcriptional association only"},
+    {"input": "Cho", "module": ["HMGS"], "mapping_status": "Qualitative transcriptional association only"},
+    {"input": "Cuma", "module": ["HMGR"], "mapping_status": "Qualitative transcriptional association only"},
+    {"input": "IPTG", "module": ["MK", "PMK", "PMD", "Idi", "trGPPS", "LS"], "mapping_status": "Downstream module association only"}
+  ],
+  "compatibility": [
+    {"aspect": "Strain", "status": "partial", "finding": "Parent MG1655 reference is registered. Engineered strain sequence, genomic changes and plasmid enzymes are not represented in that model.", "required": "Curated construct and strain change log with explicit reaction and gene provenance."},
+    {"aspect": "Pathway", "status": "incomplete", "finding": "Native ACACT1r, IPDDI and DMATT provide reference reactions. Their presence does not establish the engineered mevalonate route. No registered limonene production objective exists.", "required": "Verify every heterologous step, cofactor, stereochemistry and export assumption before creating a versioned engineered model."},
+    {"aspect": "Medium", "status": "unresolved", "finding": "Study context records supplemented M9. Parent-model uptake caps have flux units. Medium concentrations, rpm and complex supplements do not identify those caps.", "required": "Measured uptake and oxygen information or an explicitly bounded assumption analysis. Quantify casamino-acid composition uncertainty."},
+    {"aspect": "Inducer-to-constraint", "status": "unresolved", "finding": "Four inducer concentrations regulate expression. No study-matched quantitative activity-to-flux map is available in the audited evidence.", "required": "Condition-matched dose response, enzyme activity or justified fitted capacities evaluated within development folds."},
+    {"aspect": "Measurement", "status": "unresolved", "finding": "The assay samples a dodecane phase and reports mg/L after 48 hours. Biomass and time-dependent uptake are absent from the selected feature table.", "required": "Explicit assay volume/dilution basis, extraction recovery and biomass-time information for a flux-to-concentration comparison."}
+  ],
+  "decisions": {
+    "mechanistic_production_prediction": "ineligible in this version",
+    "hybrid_prediction": "ineligible in this version",
+    "data_only_prediction": "eligible under frozen within-study M1 protocol",
+    "cross_host_ranking": "unsupported",
+    "prospective_accuracy": "unassessed"
+  },
+  "access_failures": [
+    {"url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9178717/fullTextXML", "result": "HTTP 500"},
+    {"url": "https://pubs.acs.org/doi/pdf/10.1021/acsomega.2c00483?download=true", "result": "HTTP 403 for local requests download"},
+    {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9178717/", "result": "Browser verification page on direct web open. Indexed primary text accessible through search."}
+  ]
+}

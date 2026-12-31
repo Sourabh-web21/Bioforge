@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.1021/acssynbio.7b00204",
+      "scope": "Public acquisition/catalog evidence",
+      "path": "data/raw/m3_alternatives_v1/edd_figshare.json",
+      "bytes": 3497,
+      "sha256": "1b3aee60fdff25c13f8a00ff81e00617007603c76163ee0225dd44fab91bf643"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-021-01469-y",
+      "scope": "Public acquisition/catalog evidence",
+      "path": "data/raw/m3_alternatives_v1/carvone.html",
+      "bytes": 396352,
+      "sha256": "69836d19ec4e805cf00b4a3ebb0de549f2169c47eebc8a99022960efcc63ad66"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1021/acssynbio.7b00204&format=json",
+      "scope": "Public acquisition/catalog evidence",
+      "path": "data/raw/m3_alternatives_v1/edd_article.xml",
+      "bytes": 1168,
+      "sha256": "c7dbbfaf4ceb55178c234a1478fa362988cad75d0e257e10a1e82e75f2181270"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/5388025",
+      "scope": "Publisher metadata and reuse terms",
+      "path": "data/raw/m3_alternatives_v1/figshare_5388025.json",
+      "bytes": 7785,
+      "sha256": "9e0ae0f0e1afadd9fed0291f93e1180959e490795106ffe9d81a06004a8e453a"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/9273094",
+      "publisher_md5": "9fa81030c7cd9433779c94d4dc17d459",
+      "scope": "Publisher supplementary source, CC BY-NC 4.0 as metadata",
+      "path": "data/raw/m3_alternatives_v1/sb7b00204_si_001.pdf",
+      "bytes": 196143,
+      "sha256": "91fbca91402bfb3de4d616d71a35eb2849c57fed1123100c81e375fb47b370c9"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/5388022",
+      "scope": "Publisher metadata and reuse terms",
+      "path": "data/raw/m3_alternatives_v1/figshare_5388022.json",
+      "bytes": 7661,
+      "sha256": "ae58f21302126919bfc6cb9e965d52a6a17e02b793ae96edb938ef11c4d0e8b4"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/9273091",
+      "publisher_md5": "940d821da422265184c245236460ef06",
+      "scope": "Publisher supplementary source, CC BY-NC 4.0 as metadata",
+      "path": "data/raw/m3_alternatives_v1/sb7b00204_si_002.zip",
+      "bytes": 253359,
+      "sha256": "2e5bf9b73ff6ccd5655d46e0f065faf033339be18384de1d967ccc75f47429e3"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/5388019",
+      "scope": "Publisher metadata and reuse terms",
+      "path": "data/raw/m3_alternatives_v1/figshare_5388019.json",
+      "bytes": 7667,
+      "sha256": "21a12b5ed3085099d66bd337f4af74a156593bc75bff23e02221657a988a782a"
+    },
+    {
+      "url": "https://mdpi-res.com/d_attachment/molecules/molecules-25-01881/article_deploy/molecules-25-01881.pdf",
+      "scope": "Primary published PDF; retain upstream source terms",
+      "path": "data/raw/m3_alternatives_v1/gram_scale.pdf",
+      "bytes": 1277850,
+      "sha256": "74ceee21cabcb2199c868c3cdb74b645d676cd931e2877457553f25462e2d049"
+    },
+    {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-021-01469-y/MediaObjects/41598_2021_1469_MOESM2_ESM.xlsx",
+      "scope": "Primary MRM assay-method workbook",
+      "path": "data/raw/m3_alternatives_v1/carvone_supplement.xlsx",
+      "bytes": 18340,
+      "sha256": "502807c6e2ca15eb1f4f88bd68f1a24b95ead133f9d303fd2bef1a0ef68dbe75"
+    },
+    {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-021-01469-y/MediaObjects/41598_2021_1469_MOESM1_ESM.docx",
+      "scope": "Primary supplementary construct and protein-method evidence",
+      "path": "data/raw/m3_alternatives_v1/carvone_supplement.docx",
+      "bytes": 825497,
+      "sha256": "bee5426298237bcd522a7c84e56e01b7ff57cbe9fc2e8959915c3cde12c47f8a"
+    }
+  ],
+  "failed_requests": [
+    {
+      "name": "gram_bioc.xml",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7221582/unicode",
+      "status": 429,
+      "bytes": 899
+    }
+  ],
+  "raw_policy": "Snapshots remain under ignored data/raw. No downloaded notebook/code was executed."
+}

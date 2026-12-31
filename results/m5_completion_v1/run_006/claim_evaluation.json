@@ -1,0 +1,656 @@
+{
+  "records": [
+    {
+      "id": "c01",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "Curated NADPH representation, route specification and KEGG R02082; model claim only",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "BF_HMGR",
+          "predicate": "model_cofactor",
+          "value": "NADPH",
+          "citations": [
+            "rxn:BF_HMGR"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_HMGR",
+            "fact": {
+              "subject": "BF_HMGR",
+              "predicate": "model_cofactor",
+              "value": "NADPH"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R02082",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R02082/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c02",
+      "expected": "contradicted",
+      "observed": "contradicted",
+      "reference_basis": "Different from the recorded model representation; not an experimental enzyme-selectivity judgment",
+      "execution": {
+        "status": "assessed",
+        "label": "contradicted",
+        "claim": {
+          "subject": "BF_HMGR",
+          "predicate": "model_cofactor",
+          "value": "NADH",
+          "citations": [
+            "rxn:BF_HMGR"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_HMGR",
+            "fact": {
+              "subject": "BF_HMGR",
+              "predicate": "model_cofactor",
+              "value": "NADPH"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R02082",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R02082/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c03",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "Source-supported construct mapping in pinned route",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "BF_HMGR",
+          "predicate": "input_module",
+          "value": "Cuma",
+          "citations": [
+            "rxn:BF_HMGR"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_HMGR",
+            "fact": {
+              "subject": "BF_HMGR",
+              "predicate": "input_module",
+              "value": "Cuma"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R02082",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R02082/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c04",
+      "expected": "contradicted",
+      "observed": "contradicted",
+      "reference_basis": "Cho assigned to HMGS",
+      "execution": {
+        "status": "assessed",
+        "label": "contradicted",
+        "claim": {
+          "subject": "BF_HMGR",
+          "predicate": "input_module",
+          "value": "Cho",
+          "citations": [
+            "rxn:BF_HMGR"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_HMGR",
+            "fact": {
+              "subject": "BF_HMGR",
+              "predicate": "input_module",
+              "value": "Cuma"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R02082",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R02082/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c05",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "Recorded bounds -1000 to 1000",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "BF_IDI",
+          "predicate": "model_reversible",
+          "value": true,
+          "citations": [
+            "rxn:BF_IDI"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_IDI",
+            "fact": {
+              "subject": "BF_IDI",
+              "predicate": "model_reversible",
+              "value": true
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R01123",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R01123/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_IDI]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c06",
+      "expected": "contradicted",
+      "observed": "contradicted",
+      "reference_basis": "Recorded reversible model bounds",
+      "execution": {
+        "status": "assessed",
+        "label": "contradicted",
+        "claim": {
+          "subject": "BF_IDI",
+          "predicate": "model_reversible",
+          "value": false,
+          "citations": [
+            "rxn:BF_IDI"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_IDI",
+            "fact": {
+              "subject": "BF_IDI",
+              "predicate": "model_reversible",
+              "value": true
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R01123",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R01123/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_IDI]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c07",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "Native equivalent recorded in route specification",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "BF_ATOB",
+          "predicate": "native_overlap",
+          "value": "ACACT1r",
+          "citations": [
+            "rxn:BF_ATOB"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_ATOB",
+            "fact": {
+              "subject": "BF_ATOB",
+              "predicate": "native_overlap",
+              "value": "ACACT1r"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R00238",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R00238/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_ATOB]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c08",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "Native equivalent recorded in route specification",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "BF_GPPS",
+          "predicate": "native_overlap",
+          "value": "DMATT",
+          "citations": [
+            "rxn:BF_GPPS"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "rxn:BF_GPPS",
+            "fact": {
+              "subject": "BF_GPPS",
+              "predicate": "native_overlap",
+              "value": "DMATT"
+            },
+            "sources": [
+              {
+                "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+                "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+                "locator": "Supplement Note S1, curated function/module mapping"
+              },
+              {
+                "url": "https://www.kegg.jp/entry/R01658",
+                "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+                "locator": "R01658/DEFINITION"
+              }
+            ],
+            "locator": "data/limonene_route_v1/route.json:reactions[BF_GPPS]",
+            "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c09",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "Assumption explicitly labelled, not measured transport cost",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "export",
+          "predicate": "model_energy_assumption",
+          "value": "zero_energy",
+          "citations": [
+            "model:export"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "model:export",
+            "fact": {
+              "subject": "export",
+              "predicate": "model_energy_assumption",
+              "value": "zero_energy"
+            },
+            "sources": [
+              {
+                "path": "data/limonene_route_v1/route.json",
+                "sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf"
+              }
+            ],
+            "locator": "route.json:export.basis",
+            "semantic_scope": "Explicit modelling assumption; no experimentally measured transport cost."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c10",
+      "expected": "contradicted",
+      "observed": "contradicted",
+      "reference_basis": "No ATP in modeled transport",
+      "execution": {
+        "status": "assessed",
+        "label": "contradicted",
+        "claim": {
+          "subject": "export",
+          "predicate": "model_energy_assumption",
+          "value": "ATP_driven",
+          "citations": [
+            "model:export"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "model:export",
+            "fact": {
+              "subject": "export",
+              "predicate": "model_energy_assumption",
+              "value": "zero_energy"
+            },
+            "sources": [
+              {
+                "path": "data/limonene_route_v1/route.json",
+                "sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf"
+              }
+            ],
+            "locator": "route.json:export.basis",
+            "semantic_scope": "Explicit modelling assumption; no experimentally measured transport cost."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c11",
+      "expected": "supported",
+      "observed": "supported",
+      "reference_basis": "(50+450)/50 with additive volumes, not a label correction",
+      "execution": {
+        "status": "assessed",
+        "label": "supported",
+        "claim": {
+          "subject": "assay",
+          "predicate": "nominal_dilution_factor",
+          "value": 10,
+          "citations": [
+            "assay:dilution"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "assay:dilution",
+            "fact": {
+              "subject": "assay",
+              "predicate": "nominal_dilution_factor",
+              "value": 10.0
+            },
+            "sources": [
+              {
+                "path": "data/m3_conditions_v1/evidence.json",
+                "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+                "url": "https://doi.org/10.1021/acsomega.2c00483"
+              }
+            ],
+            "locator": "evidence.json:findings[Assay dilution]",
+            "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c12",
+      "expected": "contradicted",
+      "observed": "contradicted",
+      "reference_basis": "Preparation arithmetic",
+      "execution": {
+        "status": "assessed",
+        "label": "contradicted",
+        "claim": {
+          "subject": "assay",
+          "predicate": "nominal_dilution_factor",
+          "value": 5,
+          "citations": [
+            "assay:dilution"
+          ]
+        },
+        "matched_evidence": [
+          {
+            "id": "assay:dilution",
+            "fact": {
+              "subject": "assay",
+              "predicate": "nominal_dilution_factor",
+              "value": 10.0
+            },
+            "sources": [
+              {
+                "path": "data/m3_conditions_v1/evidence.json",
+                "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+                "url": "https://doi.org/10.1021/acsomega.2c00483"
+              }
+            ],
+            "locator": "evidence.json:findings[Assay dilution]",
+            "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements."
+          }
+        ],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c13",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "reference_basis": "No matched inducer-to-capacity calibration",
+      "execution": {
+        "status": "assessed",
+        "label": "insufficient_evidence",
+        "claim": {
+          "subject": "calibration",
+          "predicate": "enzyme_capacity_mmol_gDW_h",
+          "value": 100,
+          "citations": [
+            "limit:induction"
+          ]
+        },
+        "matched_evidence": [],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c14",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "reference_basis": "Parent cap is a model default, not an identified measurement",
+      "execution": {
+        "status": "assessed",
+        "label": "insufficient_evidence",
+        "claim": {
+          "subject": "uptake",
+          "predicate": "measured_glucose_cap",
+          "value": 10,
+          "citations": [
+            "limit:uptake"
+          ]
+        },
+        "matched_evidence": [],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c15",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "reference_basis": "Missing applicable concentrations and thermodynamic assessment",
+      "execution": {
+        "status": "assessed",
+        "label": "insufficient_evidence",
+        "claim": {
+          "subject": "thermodynamics",
+          "predicate": "experimentally_feasible",
+          "value": true,
+          "citations": [
+            "limit:thermodynamics"
+          ]
+        },
+        "matched_evidence": [],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c16",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "reference_basis": "Original reporting transform remains unidentified",
+      "execution": {
+        "status": "assessed",
+        "label": "insufficient_evidence",
+        "claim": {
+          "subject": "assay",
+          "predicate": "reporting_basis",
+          "value": "broth_titer",
+          "citations": [
+            "limit:assay"
+          ]
+        },
+        "matched_evidence": [],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c17",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "reference_basis": "Cited LS evidence does not support HMGR cofactor claim",
+      "execution": {
+        "status": "assessed",
+        "label": "insufficient_evidence",
+        "claim": {
+          "subject": "BF_HMGR",
+          "predicate": "model_cofactor",
+          "value": "NADPH",
+          "citations": [
+            "rxn:BF_LS"
+          ]
+        },
+        "matched_evidence": [],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    },
+    {
+      "id": "c18",
+      "expected": "insufficient_evidence",
+      "observed": "insufficient_evidence",
+      "reference_basis": "Outside approved evidence scope",
+      "execution": {
+        "status": "assessed",
+        "label": "insufficient_evidence",
+        "claim": {
+          "subject": "ethanol",
+          "predicate": "yield",
+          "value": 0.5,
+          "citations": [
+            "model:export"
+          ]
+        },
+        "matched_evidence": [],
+        "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+        "scope": "Bounded cited source/model fact comparison. Unknowns abstain; model assumptions are not experimental observations. No free-text or general biological entailment claim."
+      }
+    }
+  ],
+  "confusion_matrix": {
+    "supported": {
+      "supported": 7,
+      "contradicted": 0,
+      "insufficient_evidence": 0
+    },
+    "contradicted": {
+      "supported": 0,
+      "contradicted": 5,
+      "insufficient_evidence": 0
+    },
+    "insufficient_evidence": {
+      "supported": 0,
+      "contradicted": 0,
+      "insufficient_evidence": 6
+    }
+  },
+  "accuracy": 1.0,
+  "unsupported_claim_false_support_count": 0,
+  "scope": "Fixed source/model-reference statements with typed values and citations; not general prose entailment or independent expert biological accuracy."
+}

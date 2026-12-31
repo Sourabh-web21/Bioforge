@@ -1,0 +1,8 @@
+{
+  "attempt": "run_004",
+  "status": "directory publication failed before output appeared",
+  "error": "Windows PermissionError WinError 5 during atomic directory rename",
+  "response": "Added bounded transient-lock retries without overwriting existing outputs; covered by regression test",
+  "canonical_run": "run_005",
+  "repeat_run": "run_006"
+}

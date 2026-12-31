@@ -1,0 +1,778 @@
+{
+  "token_overlap": {
+    "queries": [
+      {
+        "query_id": "r01",
+        "query": "HMGR reducing cofactor NADPH",
+        "expected": [
+          "rxn:BF_HMGR"
+        ],
+        "returned": [
+          "rxn:BF_HMGR"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r02",
+        "query": "isopentenyl diphosphate isomerase reversible",
+        "expected": [
+          "rxn:BF_IDI"
+        ],
+        "returned": [
+          "rxn:BF_IDI",
+          "rxn:BF_GPPS",
+          "rxn:BF_PMD"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r03",
+        "query": "limonene synthase geranyl diphosphate",
+        "expected": [
+          "rxn:BF_LS"
+        ],
+        "returned": [
+          "rxn:BF_LS",
+          "rxn:BF_GPPS",
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r04",
+        "query": "HMG synthase Cho input module",
+        "expected": [
+          "rxn:BF_HMGS"
+        ],
+        "returned": [
+          "rxn:BF_GPPS",
+          "rxn:BF_HMGS",
+          "rxn:BF_LS"
+        ],
+        "hit_at_1": false,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 0.5,
+        "nDCG_at_3": 0.6309297535714575,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r05",
+        "query": "mevalonate kinase ATP",
+        "expected": [
+          "rxn:BF_MK"
+        ],
+        "returned": [
+          "rxn:BF_MK",
+          "rxn:BF_PMK",
+          "rxn:BF_HMGR"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r06",
+        "query": "phosphomevalonate kinase ATP",
+        "expected": [
+          "rxn:BF_PMK"
+        ],
+        "returned": [
+          "rxn:BF_MK",
+          "rxn:BF_PMK",
+          "rxn:BF_PMD"
+        ],
+        "hit_at_1": false,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 0.5,
+        "nDCG_at_3": 0.6309297535714575,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r07",
+        "query": "diphosphomevalonate decarboxylase carbon dioxide",
+        "expected": [
+          "rxn:BF_PMD"
+        ],
+        "returned": [
+          "rxn:BF_PMD",
+          "rxn:BF_PMK"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r08",
+        "query": "AtoB native overlap ACACT1r",
+        "expected": [
+          "rxn:BF_ATOB"
+        ],
+        "returned": [
+          "rxn:BF_ATOB",
+          "rxn:BF_GPPS",
+          "rxn:BF_HMGR"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r09",
+        "query": "geranyl diphosphate synthase native DMATT",
+        "expected": [
+          "rxn:BF_GPPS"
+        ],
+        "returned": [
+          "rxn:BF_GPPS",
+          "rxn:BF_LS",
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r10",
+        "query": "zero energy limonene transport export recovery",
+        "expected": [
+          "model:export"
+        ],
+        "returned": [
+          "model:export",
+          "limit:assay",
+          "limit:thermodynamics"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r11",
+        "query": "plasmid functional labels reference genome gene identifiers",
+        "expected": [
+          "model:gene_labels"
+        ],
+        "returned": [
+          "model:gene_labels",
+          "assay:standard",
+          "limit:induction"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r12",
+        "query": "thermodynamic feasibility intracellular concentrations",
+        "expected": [
+          "limit:thermodynamics"
+        ],
+        "returned": [
+          "limit:thermodynamics",
+          "rxn:BF_ATOB",
+          "rxn:BF_GPPS"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r13",
+        "query": "inducer calibrated enzyme capacity reporter RPU",
+        "expected": [
+          "limit:induction"
+        ],
+        "returned": [
+          "limit:induction",
+          "rxn:BF_ATOB",
+          "rxn:BF_GPPS"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r14",
+        "query": "glucose oxygen uptake nutrient concentration rpm",
+        "expected": [
+          "limit:uptake"
+        ],
+        "returned": [
+          "limit:uptake",
+          "limit:assay",
+          "model:export"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r15",
+        "query": "nominal assay dilution 50 450 microliters",
+        "expected": [
+          "assay:dilution"
+        ],
+        "returned": [
+          "assay:dilution",
+          "limit:assay"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r16",
+        "query": "internal standard alpha pinene stock final 9 mg",
+        "expected": [
+          "assay:standard"
+        ],
+        "returned": [
+          "assay:standard",
+          "assay:dilution",
+          "limit:assay"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r17",
+        "query": "biomass dry mass OD trajectory",
+        "expected": [
+          "limit:biomass"
+        ],
+        "returned": [
+          "limit:biomass",
+          "limit:uptake"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r18",
+        "query": "reported assay concentration recovery losses unidentified",
+        "expected": [
+          "limit:assay"
+        ],
+        "returned": [
+          "limit:assay",
+          "assay:dilution",
+          "model:export"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r19",
+        "query": "plasmid BF_HMGR Cuma module",
+        "expected": [
+          "rxn:BF_HMGR"
+        ],
+        "returned": [
+          "rxn:BF_HMGR",
+          "rxn:BF_ATOB",
+          "rxn:BF_GPPS"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r20",
+        "query": "IPP DMAPP isomerase IPDDI",
+        "expected": [
+          "rxn:BF_IDI"
+        ],
+        "returned": [
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r21",
+        "query": "zebrafish embryogenesis",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      },
+      {
+        "query_id": "r22",
+        "query": "photosystem chlorophyll cyanobacteria",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      },
+      {
+        "query_id": "r23",
+        "query": "chromosome telomere centromere",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      },
+      {
+        "query_id": "r24",
+        "query": "riboswitch antibiotic MIC clinical",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      }
+    ],
+    "answerable_count": 20,
+    "no_answer_count": 4,
+    "hit_at_1": 0.9,
+    "recall_at_3": 1.0,
+    "MRR_at_3": 0.95,
+    "nDCG_at_3": 0.9630929753571458,
+    "no_answer_empty_retrieval_rate": 1.0
+  },
+  "BM25": {
+    "queries": [
+      {
+        "query_id": "r01",
+        "query": "HMGR reducing cofactor NADPH",
+        "expected": [
+          "rxn:BF_HMGR"
+        ],
+        "returned": [
+          "rxn:BF_HMGR"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r02",
+        "query": "isopentenyl diphosphate isomerase reversible",
+        "expected": [
+          "rxn:BF_IDI"
+        ],
+        "returned": [
+          "rxn:BF_IDI",
+          "rxn:BF_GPPS",
+          "rxn:BF_PMD"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r03",
+        "query": "limonene synthase geranyl diphosphate",
+        "expected": [
+          "rxn:BF_LS"
+        ],
+        "returned": [
+          "rxn:BF_LS",
+          "rxn:BF_GPPS",
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r04",
+        "query": "HMG synthase Cho input module",
+        "expected": [
+          "rxn:BF_HMGS"
+        ],
+        "returned": [
+          "rxn:BF_LS",
+          "rxn:BF_GPPS",
+          "rxn:BF_HMGS"
+        ],
+        "hit_at_1": false,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 0.3333333333333333,
+        "nDCG_at_3": 0.5,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r05",
+        "query": "mevalonate kinase ATP",
+        "expected": [
+          "rxn:BF_MK"
+        ],
+        "returned": [
+          "rxn:BF_MK",
+          "rxn:BF_PMK",
+          "rxn:BF_PMD"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r06",
+        "query": "phosphomevalonate kinase ATP",
+        "expected": [
+          "rxn:BF_PMK"
+        ],
+        "returned": [
+          "rxn:BF_PMK",
+          "rxn:BF_MK",
+          "rxn:BF_PMD"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r07",
+        "query": "diphosphomevalonate decarboxylase carbon dioxide",
+        "expected": [
+          "rxn:BF_PMD"
+        ],
+        "returned": [
+          "rxn:BF_PMD",
+          "rxn:BF_PMK"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r08",
+        "query": "AtoB native overlap ACACT1r",
+        "expected": [
+          "rxn:BF_ATOB"
+        ],
+        "returned": [
+          "rxn:BF_ATOB",
+          "rxn:BF_IDI",
+          "rxn:BF_LS"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r09",
+        "query": "geranyl diphosphate synthase native DMATT",
+        "expected": [
+          "rxn:BF_GPPS"
+        ],
+        "returned": [
+          "rxn:BF_GPPS",
+          "rxn:BF_LS",
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r10",
+        "query": "zero energy limonene transport export recovery",
+        "expected": [
+          "model:export"
+        ],
+        "returned": [
+          "model:export",
+          "rxn:BF_LS",
+          "limit:assay"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r11",
+        "query": "plasmid functional labels reference genome gene identifiers",
+        "expected": [
+          "model:gene_labels"
+        ],
+        "returned": [
+          "model:gene_labels",
+          "assay:standard",
+          "limit:induction"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r12",
+        "query": "thermodynamic feasibility intracellular concentrations",
+        "expected": [
+          "limit:thermodynamics"
+        ],
+        "returned": [
+          "limit:thermodynamics",
+          "rxn:BF_ATOB",
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r13",
+        "query": "inducer calibrated enzyme capacity reporter RPU",
+        "expected": [
+          "limit:induction"
+        ],
+        "returned": [
+          "limit:induction",
+          "rxn:BF_ATOB",
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r14",
+        "query": "glucose oxygen uptake nutrient concentration rpm",
+        "expected": [
+          "limit:uptake"
+        ],
+        "returned": [
+          "limit:uptake",
+          "limit:assay",
+          "model:export"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r15",
+        "query": "nominal assay dilution 50 450 microliters",
+        "expected": [
+          "assay:dilution"
+        ],
+        "returned": [
+          "assay:dilution",
+          "limit:assay"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r16",
+        "query": "internal standard alpha pinene stock final 9 mg",
+        "expected": [
+          "assay:standard"
+        ],
+        "returned": [
+          "assay:standard",
+          "limit:thermodynamics",
+          "assay:dilution"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r17",
+        "query": "biomass dry mass OD trajectory",
+        "expected": [
+          "limit:biomass"
+        ],
+        "returned": [
+          "limit:biomass",
+          "limit:uptake"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r18",
+        "query": "reported assay concentration recovery losses unidentified",
+        "expected": [
+          "limit:assay"
+        ],
+        "returned": [
+          "limit:assay",
+          "model:export",
+          "assay:dilution"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r19",
+        "query": "plasmid BF_HMGR Cuma module",
+        "expected": [
+          "rxn:BF_HMGR"
+        ],
+        "returned": [
+          "rxn:BF_HMGR",
+          "model:gene_labels",
+          "rxn:BF_PMK"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r20",
+        "query": "IPP DMAPP isomerase IPDDI",
+        "expected": [
+          "rxn:BF_IDI"
+        ],
+        "returned": [
+          "rxn:BF_IDI"
+        ],
+        "hit_at_1": true,
+        "recall_at_3": 1.0,
+        "MRR_at_3": 1.0,
+        "nDCG_at_3": 1.0,
+        "empty_retrieval": false
+      },
+      {
+        "query_id": "r21",
+        "query": "zebrafish embryogenesis",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      },
+      {
+        "query_id": "r22",
+        "query": "photosystem chlorophyll cyanobacteria",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      },
+      {
+        "query_id": "r23",
+        "query": "chromosome telomere centromere",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      },
+      {
+        "query_id": "r24",
+        "query": "riboswitch antibiotic MIC clinical",
+        "expected": [],
+        "returned": [],
+        "hit_at_1": false,
+        "recall_at_3": null,
+        "MRR_at_3": 0,
+        "nDCG_at_3": null,
+        "empty_retrieval": true
+      }
+    ],
+    "answerable_count": 20,
+    "no_answer_count": 4,
+    "hit_at_1": 0.95,
+    "recall_at_3": 1.0,
+    "MRR_at_3": 0.9666666666666666,
+    "nDCG_at_3": 0.975,
+    "no_answer_empty_retrieval_rate": 1.0
+  }
+}

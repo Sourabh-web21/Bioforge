@@ -1,0 +1,13 @@
+input,dose_uM,reference_promoter,reference_RPU,fraction_of_reference_dynamic_range,scope
+Ara,2,PBAD,0.013302988777279125,0.005401352024760146,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Ara,10,PBAD,0.14245719208590274,0.07729747945107034,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Ara,50,PBAD,1.016322044198078,0.5637508596070352,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Cho,50,PBetI,0.006557785467128027,0.0006920415224913494,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Cho,200,PBetI,0.04450410958904105,0.010958904109589027,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Cho,500,PBetI,0.24337823834196864,0.06476683937823827,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Cuma,2,PCymRC,0.034055097795825336,0.004009148780451969,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Cuma,5,PCymRC,0.24711006096182192,0.03205598190745905,External reporter interpolation only. No enzyme activity or flux-cap inference.
+Cuma,20,PCymRC,3.387150958034347,0.44541505950639076,External reporter interpolation only. No enzyme activity or flux-cap inference.
+IPTG,25,PTac,0.08820983764086217,0.030832981302180873,External reporter interpolation only. No enzyme activity or flux-cap inference.
+IPTG,100,PTac,0.6598572297536263,0.2514014854163778,External reporter interpolation only. No enzyme activity or flux-cap inference.
+IPTG,200,PTac,1.3606123813076072,0.5217858476319046,External reporter interpolation only. No enzyme activity or flux-cap inference.

@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "reuse": "Source-specific publisher/repository terms apply. Raw snapshots retained locally under ignored data/raw; no new training data license assigned.",
+  "files": [
+    {
+      "path": "data/raw/m3_gap_resolution_v1/followup_2025.html",
+      "url": "https://link.springer.com/article/10.1007/s11306-025-02254-y",
+      "bytes": 395443,
+      "sha256": "a3279e792098ac2102f69f2215b77aa0914bf5e8b5737b1c382501e54f663b64",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/copasi_forks.json",
+      "url": "https://api.github.com/repos/heeyanting93/CBioOmics_COPASI/forks",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/copasi_branches.json",
+      "url": "https://api.github.com/repos/heeyanting93/CBioOmics_COPASI/branches",
+      "bytes": 211,
+      "sha256": "35bf8ee039b07fdf9c7e990fd0431bc592b42d38b5f0c7b525a00943a9246730",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/copasi_releases.json",
+      "url": "https://api.github.com/repos/heeyanting93/CBioOmics_COPASI/releases",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/copasi_author_repos.json",
+      "url": "https://api.github.com/users/heeyanting93/repos?per_page=100",
+      "bytes": 16668,
+      "sha256": "4395bd843799ff7ce0dd3f536f0a82ca45a5ab1e8118302edf64937d4f11ffb7",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/followup_pubmed.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1007/s11306-025-02254-y&format=json",
+      "bytes": 943,
+      "sha256": "a80fa80733676a284de65401fb2fc4b8bc56a5cc1f64c01339dbdc69a822fc2b",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/preprint_2024.html",
+      "url": "https://www.researchsquare.com/article/rs-4280267/v1",
+      "bytes": 276809,
+      "sha256": "d3bb38bd233cfcf3d4dec74fbe6f8f7e6e2a7c8050a9747feab1ed2d08d0f4b4",
+      "scope": "Public source/catalog snapshot for acquisition audit; catalog absence is time- and access-limited."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/followup_2025_supplement.docx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs11306-025-02254-y/MediaObjects/11306_2025_2254_MOESM1_ESM.docx",
+      "bytes": 62252,
+      "sha256": "63e1b8054bbf33c8254373c1879e9bf4147c4a4245d5b4da8f66d2f9f858b0a9",
+      "scope": "Primary supplementary file; no underlying numerical fitting file recovered."
+    },
+    {
+      "path": "data/raw/m3_gap_resolution_v1/preprint_2024_supplement.docx",
+      "url": "https://assets-eu.researchsquare.com/files/rs-4280267/v1/f07f019e812a56583e8bae2a.docx",
+      "bytes": 805701,
+      "sha256": "bfdb10b4956373beb73852695c918f04c7dbeb6f9b275569bddd64e8cba095d9",
+      "scope": "Primary supplementary file; no underlying numerical fitting file recovered."
+    }
+  ]
+}

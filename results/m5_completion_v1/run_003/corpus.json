@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "rxn:BF_ATOB",
+      "title": "AtoB",
+      "text": "BF_ATOB AtoB 2 Acetyl-CoA <=> CoA + Acetoacetyl-CoA Input module Ara. Native overlap ACACT1r. Forward model bounds. Cofactors and coefficients: accoa_c, aacoa_c, coa_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_ATOB",
+          "predicate": "input_module",
+          "value": "Ara"
+        },
+        {
+          "subject": "BF_ATOB",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_ATOB",
+          "predicate": "kegg_reaction",
+          "value": "R00238"
+        },
+        {
+          "subject": "BF_ATOB",
+          "predicate": "native_overlap",
+          "value": "ACACT1r"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_ATOB]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R00238",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R00238/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_HMGS",
+      "title": "HMGS",
+      "text": "BF_HMGS HMGS (S)-3-Hydroxy-3-methylglutaryl-CoA + CoA <=> Acetyl-CoA + H2O + Acetoacetyl-CoA Input module Cho. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: aacoa_c, accoa_c, h2o_c, bf_hmgcoa_c, coa_c, h_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_HMGS",
+          "predicate": "input_module",
+          "value": "Cho"
+        },
+        {
+          "subject": "BF_HMGS",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_HMGS",
+          "predicate": "kegg_reaction",
+          "value": "R01978"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGS]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R01978",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R01978/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_HMGR",
+      "title": "HMGR (NADPH representation)",
+      "text": "BF_HMGR HMGR (NADPH representation) (R)-Mevalonate + CoA + 2 NADP+ <=> (S)-3-Hydroxy-3-methylglutaryl-CoA + 2 NADPH + 2 H+ Input module Cuma. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: bf_hmgcoa_c, nadph_c, h_c, bf_mev_R_c, coa_c, nadp_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_HMGR",
+          "predicate": "input_module",
+          "value": "Cuma"
+        },
+        {
+          "subject": "BF_HMGR",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_HMGR",
+          "predicate": "kegg_reaction",
+          "value": "R02082"
+        },
+        {
+          "subject": "BF_HMGR",
+          "predicate": "model_cofactor",
+          "value": "NADPH"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_HMGR]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R02082",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R02082/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_MK",
+      "title": "Mevalonate kinase",
+      "text": "BF_MK Mevalonate kinase ATP + (R)-Mevalonate <=> ADP + (R)-5-Phosphomevalonate Input module IPTG. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: bf_mev_R_c, atp_c, bf_pmev_R_c, adp_c, h_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_MK",
+          "predicate": "input_module",
+          "value": "IPTG"
+        },
+        {
+          "subject": "BF_MK",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_MK",
+          "predicate": "kegg_reaction",
+          "value": "R02245"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_MK]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R02245",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R02245/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_PMK",
+      "title": "Phosphomevalonate kinase",
+      "text": "BF_PMK Phosphomevalonate kinase ATP + (R)-5-Phosphomevalonate <=> ADP + (R)-5-Diphosphomevalonate Input module IPTG. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: bf_pmev_R_c, atp_c, bf_dpmev_R_c, adp_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_PMK",
+          "predicate": "input_module",
+          "value": "IPTG"
+        },
+        {
+          "subject": "BF_PMK",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_PMK",
+          "predicate": "kegg_reaction",
+          "value": "R03245"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_PMK]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R03245",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R03245/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_PMD",
+      "title": "Diphosphomevalonate decarboxylase",
+      "text": "BF_PMD Diphosphomevalonate decarboxylase ATP + (R)-5-Diphosphomevalonate <=> ADP + Orthophosphate + Isopentenyl diphosphate + CO2 Input module IPTG. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: bf_dpmev_R_c, atp_c, ipdp_c, adp_c, pi_c, co2_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_PMD",
+          "predicate": "input_module",
+          "value": "IPTG"
+        },
+        {
+          "subject": "BF_PMD",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_PMD",
+          "predicate": "kegg_reaction",
+          "value": "R01121"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_PMD]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R01121",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R01121/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_IDI",
+      "title": "Isopentenyl diphosphate isomerase",
+      "text": "BF_IDI Isopentenyl diphosphate isomerase Isopentenyl diphosphate <=> Dimethylallyl diphosphate Input module IPTG. Native overlap IPDDI. Reversible model bounds. Cofactors and coefficients: ipdp_c, dmpp_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_IDI",
+          "predicate": "input_module",
+          "value": "IPTG"
+        },
+        {
+          "subject": "BF_IDI",
+          "predicate": "model_reversible",
+          "value": true
+        },
+        {
+          "subject": "BF_IDI",
+          "predicate": "kegg_reaction",
+          "value": "R01123"
+        },
+        {
+          "subject": "BF_IDI",
+          "predicate": "native_overlap",
+          "value": "IPDDI"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_IDI]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R01123",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R01123/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_GPPS",
+      "title": "Truncated geranyl diphosphate synthase function",
+      "text": "BF_GPPS Truncated geranyl diphosphate synthase function Dimethylallyl diphosphate + Isopentenyl diphosphate <=> Diphosphate + Geranyl diphosphate Input module IPTG. Native overlap DMATT. Forward model bounds. Cofactors and coefficients: ipdp_c, dmpp_c, grdp_c, ppi_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_GPPS",
+          "predicate": "input_module",
+          "value": "IPTG"
+        },
+        {
+          "subject": "BF_GPPS",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_GPPS",
+          "predicate": "kegg_reaction",
+          "value": "R01658"
+        },
+        {
+          "subject": "BF_GPPS",
+          "predicate": "native_overlap",
+          "value": "DMATT"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_GPPS]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R01658",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R01658/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "rxn:BF_LS",
+      "title": "(4S)-limonene synthase",
+      "text": "BF_LS (4S)-limonene synthase Geranyl diphosphate <=> (S)-Limonene + Diphosphate Input module IPTG. Native overlap none assigned. Forward model bounds. Cofactors and coefficients: grdp_c, bf_lims_c, ppi_c No calibrated enzyme capacity or experimental thermodynamic assertion.",
+      "facts": [
+        {
+          "subject": "BF_LS",
+          "predicate": "input_module",
+          "value": "IPTG"
+        },
+        {
+          "subject": "BF_LS",
+          "predicate": "model_reversible",
+          "value": false
+        },
+        {
+          "subject": "BF_LS",
+          "predicate": "kegg_reaction",
+          "value": "R02013"
+        }
+      ],
+      "locator": "data/limonene_route_v1/route.json:reactions[BF_LS]",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1021/acsomega.2c00483.s001",
+          "snapshot_sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+          "locator": "Supplement Note S1, curated function/module mapping"
+        },
+        {
+          "url": "https://www.kegg.jp/entry/R02013",
+          "snapshot_sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+          "locator": "R02013/DEFINITION"
+        }
+      ],
+      "semantic_scope": "Reaction chemistry and curated conditional model representation; not measured enzyme activity.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "model:export",
+      "title": "Transport and export assumption",
+      "text": "Explicit zero-energy cytoplasm-to-extracellular removal assumption, irreversible secretion and no product uptake. Dodecane partitioning, extraction recovery, toxicity and transporter capacity are unmodelled.",
+      "facts": [
+        {
+          "subject": "export",
+          "predicate": "model_energy_assumption",
+          "value": "zero_energy"
+        }
+      ],
+      "locator": "route.json:export.basis",
+      "sources": [
+        {
+          "path": "data/limonene_route_v1/route.json",
+          "sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf"
+        }
+      ],
+      "semantic_scope": "Explicit modelling assumption; no experimentally measured transport cost.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "model:gene_labels",
+      "title": "Plasmid functional gene labels",
+      "text": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+      "facts": [
+        {
+          "subject": "plasmid_genes",
+          "predicate": "identifier_scope",
+          "value": "functional_labels"
+        }
+      ],
+      "locator": "route.json:gene_scope",
+      "sources": [
+        {
+          "path": "data/limonene_route_v1/route.json",
+          "sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf"
+        }
+      ],
+      "semantic_scope": "Model label semantics, not a genome-sequence assertion.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "limit:thermodynamics",
+      "title": "Thermodynamic feasibility remains unassessed",
+      "text": "Intracellular concentrations and standard energy evidence are unavailable for experimental thermodynamic feasibility. Model direction alone is not proof.",
+      "facts": [],
+      "locator": "route.json:direction_basis,unresolved",
+      "sources": [
+        {
+          "path": "data/limonene_route_v1/route.json",
+          "sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf"
+        }
+      ],
+      "semantic_scope": "Documented assessment gap, not proof of infeasibility.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "limit:induction",
+      "title": "Inducer-response function",
+      "text": "Genome-encoded Marionette-Wild regulators, reporter output in RPU, LB mid-log context. IPTG row uses PTac. Production supplement identifies Ptrc. Reporter amplitude, translation, enzyme abundance, activity and metabolic burden require separate mapping. Permitted as contextual reporter evidence. Ineligible as calibrated pathway flux capacities.",
+      "facts": [],
+      "locator": "evidence.json:findings[Inducer-response function]",
+      "sources": [
+        {
+          "path": "data/m3_conditions_v1/evidence.json",
+          "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+          "url": "https://doi.org/10.1021/acsomega.2c00483"
+        }
+      ],
+      "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "limit:uptake",
+      "title": "Glucose and oxygen uptake",
+      "text": "No matched glucose-depletion series, oxygen-transfer/uptake series or biomass-normalized uptake rate was identified. Initial composition does not fix mmol/gDW/h. Retain existing model caps as conditional scenarios. No empirical uptake range assigned.",
+      "facts": [],
+      "locator": "evidence.json:findings[Glucose and oxygen uptake]",
+      "sources": [
+        {
+          "path": "data/m3_conditions_v1/evidence.json",
+          "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+          "url": "https://doi.org/10.1021/acsomega.2c00483"
+        }
+      ],
+      "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "limit:biomass",
+      "title": "Biomass-time exposure",
+      "text": "OD600 at 0, 24 and 48 h is plotted for selected induction conditions. The workbook has no corresponding numerical biomass series for all 81 profiles. Matched OD-to-gDW calibration and within-interval trajectory are unavailable. No dry-mass trajectory digitized or assigned to the other profiles.",
+      "facts": [],
+      "locator": "evidence.json:findings[Biomass-time exposure]",
+      "sources": [
+        {
+          "path": "data/m3_conditions_v1/evidence.json",
+          "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+          "url": "https://doi.org/10.1021/acsomega.2c00483"
+        }
+      ],
+      "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "limit:assay",
+      "title": "Extraction recovery, losses and assay response factors",
+      "text": "Per-profile extraction recovery, cumulative volatility/degradation loss, independent calibration response factors and explicit final concentration-volume basis were not established in the reviewed files. A unique mapping from steady-state flux to reported assay concentration is currently unidentifiable.",
+      "facts": [],
+      "locator": "evidence.json:findings[Extraction recovery, losses and assay response factors]",
+      "sources": [
+        {
+          "path": "data/m3_conditions_v1/evidence.json",
+          "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+          "url": "https://doi.org/10.1021/acsomega.2c00483"
+        }
+      ],
+      "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "assay:dilution",
+      "title": "Assay dilution",
+      "text": "50 microliters sample plus 450 microliters diluent gives nominal tenfold dilution under additive volumes. Which corrections are already incorporated into Table S2 is not established by those volumes. Retain source mg/L. Do not apply another tenfold correction.",
+      "facts": [
+        {
+          "subject": "assay",
+          "predicate": "nominal_dilution_factor",
+          "value": 10.0
+        }
+      ],
+      "locator": "evidence.json:findings[Assay dilution]",
+      "sources": [
+        {
+          "path": "data/m3_conditions_v1/evidence.json",
+          "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+          "url": "https://doi.org/10.1021/acsomega.2c00483"
+        }
+      ],
+      "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements.",
+      "contains_measured_production_outcomes": false
+    },
+    {
+      "id": "assay:standard",
+      "title": "Internal-standard basis",
+      "text": "Diluent is described with 10 mg/L alpha-pinene and postprocessing uses 10 mg/L as the reference. If 10 mg/L denotes diluent stock only, with no sample alpha-pinene, the final mixture would contain 9 mg/L. The intended preparation/correction basis remains unconfirmed. Record the conditional arithmetic without correcting measured labels.",
+      "facts": [],
+      "locator": "evidence.json:findings[Internal-standard basis]",
+      "sources": [
+        {
+          "path": "data/m3_conditions_v1/evidence.json",
+          "sha256": "58c7b3c003dd7afc84365c7fb2023063673d2a15913a2d3308a3db5fc8998397",
+          "url": "https://doi.org/10.1021/acsomega.2c00483"
+        }
+      ],
+      "semantic_scope": "Reviewed source/audit context. Unidentified quantities do not become numeric measurements.",
+      "contains_measured_production_outcomes": false
+    }
+  ],
+  "corpus_sha256": "3ce3182f14c9c873f45d7cfd3afd71339a3837bdabb25e3228a76ba87bea0e62",
+  "source_freeze_sha256": "dc7a353c6084029a9ca03169a5bd63ac7fa3628738e18c01c656e97554123457",
+  "reference_judgments_used_to_build_index": false
+}

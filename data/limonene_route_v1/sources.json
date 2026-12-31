@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "acquired_date": "2026-12-30",
+  "supplement_publisher_md5": "d6125b6ba695d21c497a47b5918b88e3",
+  "files": [
+    {
+      "file": "supplement_metadata.json",
+      "url": "https://api.figshare.com/v2/articles/19896277/versions/1",
+      "bytes": 6987,
+      "sha256": "b7bc8e270656ec154dc719eab58d37354bd3eceea6bdfa8ae7667764442a859d",
+      "source_scope": "Publisher supplement metadata, version 1. CC BY-NC 4.0 file terms."
+    },
+    {
+      "file": "ao2c00483_si_001.pdf",
+      "url": "https://ndownloader.figshare.com/files/35315746",
+      "bytes": 358729,
+      "sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+      "source_scope": "Shin, South and Dunlop, 2022, DOI 10.1021/acsomega.2c00483.s001. CC BY-NC 4.0. Local noncommercial research."
+    },
+    {
+      "file": "reactions.txt",
+      "url": "https://rest.kegg.jp/get/rn:R00238+rn:R01978+rn:R02082+rn:R02245+rn:R03245+rn:R01121+rn:R01123+rn:R01658+rn:R02013",
+      "bytes": 13393,
+      "sha256": "b7e36c83fa8b5eb8807a318bd8c108820d4d846461165029c9789b9ae386bc7e",
+      "source_scope": "KEGG reaction definitions, snapshot. Retain database attribution and source terms. Raw snapshot excluded from Git."
+    },
+    {
+      "file": "compounds.txt",
+      "url": "https://rest.kegg.jp/get/cpd:C00356+cpd:C00418+cpd:C01107+cpd:C01143+cpd:C00521",
+      "bytes": 14615,
+      "sha256": "c0036dedbc8fe7d938049bd6757a305a530532148aa00cf7b419765ee4bca747",
+      "source_scope": "KEGG compound identities/formulas, snapshot. Raw snapshot excluded from Git."
+    },
+    {
+      "file": "2ONG.fasta",
+      "url": "https://www.rcsb.org/fasta/entry/2ONG/display",
+      "bytes": 608,
+      "sha256": "0755b551395b15392d27af795b63cd823354fee49a02ac59b4b8a0f7e6e8a4fd",
+      "source_scope": "PDB 2ONG entity sequence. RCSB PDB/wwPDB attribution retained."
+    },
+    {
+      "file": "2ONG_entity.json",
+      "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/2ONG/1",
+      "bytes": 28504,
+      "sha256": "6c3384f9bd1e43d58411eee6c501e1910742fbe3cd56d205aae7558bd65329d0",
+      "source_scope": "PDB 2ONG polymer entity metadata, snapshot."
+    },
+    {
+      "file": "limonene_synthase.fasta",
+      "url": "https://rest.uniprot.org/uniprotkb/Q40322.fasta",
+      "bytes": 691,
+      "sha256": "88f2a15c94050703781c57dadcb8bd7977e3448855c1ea8aa77c4391a88789a7",
+      "source_scope": "UniProt Q40322 sequence reference, snapshot. Attribution retained."
+    }
+  ]
+}

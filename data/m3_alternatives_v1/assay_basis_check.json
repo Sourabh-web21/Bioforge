@@ -1,0 +1,43 @@
+{
+  "doi": "10.3390/molecules25081881",
+  "source_pages": [
+    4,
+    9
+  ],
+  "kind": "conditional dimensional consistency check, not an author correction",
+  "checks": [
+    {
+      "substrate": "glucose",
+      "assumptions": "Reported organic concentration is already corrected for analytical dilution; 80 mL culture and 20 mL overlay remain applicable; 5 g/L initial sole carbon source fully consumed; no unreported volume correction. Conditional check only.",
+      "source_organic_mg_L": 121,
+      "source_reported_yield_g_Cmol": 9.3,
+      "substrate_molecular_weight_g_mol": 180.156,
+      "substrate_carbon_atoms": 6,
+      "initial_substrate_g_L": 5,
+      "culture_L": 0.08,
+      "organic_L": 0.02,
+      "conditional_recovered_product_g": 0.00242,
+      "conditional_consumed_Cmol": 0.013321787783920604,
+      "conditional_yield_g_Cmol": 0.18165729999999997,
+      "reported_to_conditional_ratio": 51.19530016134778,
+      "interpretation": "Reporting arithmetic not reconciled. Roughly fifty-fold difference does not identify its cause. Do not correct labels or use the reported yield as a calibrated model target."
+    },
+    {
+      "substrate": "glycerol",
+      "assumptions": "Reported organic concentration is already corrected for analytical dilution; 80 mL culture and 20 mL overlay remain applicable; 5 g/L initial sole carbon source fully consumed; no unreported volume correction. Conditional check only.",
+      "source_organic_mg_L": 184,
+      "source_reported_yield_g_Cmol": 14.2,
+      "substrate_molecular_weight_g_mol": 92.094,
+      "substrate_carbon_atoms": 3,
+      "initial_substrate_g_L": 5,
+      "culture_L": 0.08,
+      "organic_L": 0.02,
+      "conditional_recovered_product_g": 0.00368,
+      "conditional_consumed_Cmol": 0.01303016483158512,
+      "conditional_yield_g_Cmol": 0.2824216,
+      "reported_to_conditional_ratio": 50.27944038274693,
+      "interpretation": "Reporting arithmetic not reconciled. Roughly fifty-fold difference does not identify its cause. Do not correct labels or use the reported yield as a calibrated model target."
+    }
+  ],
+  "production_labels_modified": false
+}

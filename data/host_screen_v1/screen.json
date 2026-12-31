@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "candidate": "Saccharomyces cerevisiae CEN.PK, glucose-limited growth and ethanol secretion",
+  "status": "Strong candidate, not selected or fully audited",
+  "sources": [
+    {
+      "path": "data/raw/host_screen_v1/41467_2022_28467_MOESM4_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-28467-6/MediaObjects/41467_2022_28467_MOESM4_ESM.xlsx",
+      "bytes": 29988,
+      "sha256": "1790173ea0b0bc7f35c93d63a3292f1eb950506463332a19976e30d327221d78"
+    },
+    {
+      "path": "data/raw/host_screen_v1/41467_2022_28467_MOESM5_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-28467-6/MediaObjects/41467_2022_28467_MOESM5_ESM.xlsx",
+      "bytes": 19824976,
+      "sha256": "ad12125b0ae8e7902c98b71e665ea843bd16e21b887c467dc3aa8cc9faa54eb8"
+    },
+    {
+      "path": "data/raw/host_screen_v1/41467_2022_30513_MOESM10_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-30513-2/MediaObjects/41467_2022_30513_MOESM10_ESM.xlsx",
+      "bytes": 142680,
+      "sha256": "da7670dce02725b4f0dfb041feb66888aed370d183821cbadf42eb27347ab51a"
+    }
+  ],
+  "verified_workbook_contents": {
+    "Elsemman_2022_dataset_1": [
+      "Chemostats",
+      "Batch",
+      "TI",
+      "Explicit rates in mmol/gDW/h including glucose, ethanol, oxygen, CO2 and growth"
+    ],
+    "Elsemman_2022_dataset_2": "Condition-labelled quantitative proteomics sheets, raw proteinGroups and filtering/QC notes",
+    "Xia_2022_source_data": "Fig.1B has nine physiological condition means and SD columns, growth in 1/h and glucose/ethanol/O2/CO2 in mmol/gDW/h"
+  },
+  "code_reported_by_primary_source": "Python model/figure data on Zenodo 5732995 and alternative MATLAB model SysBioChalmers/Yeast-ME-GEM; no model code downloaded or executed in this screen",
+  "limitations": [
+    "Different product and task from limonene induction design",
+    "Protein abundance is not directly measured catalytic activity",
+    "Many intracellular fluxes in these studies are inferred, not independent observations",
+    "Study overlap, fitting versus evaluation use, strain mapping, reuse terms and Python 3.14 compatibility remain to be audited",
+    "Public data alone do not supply prospective new laboratory outcomes"
+  ],
+  "existing_project_changed": false,
+  "new_model_training": false,
+  "full_M3_validation_established": false,
+  "full_tests_rerun": false,
+  "scope": "Source acquisition and workbook-header/content screening only. Previous 92-test result remains historical/current software evidence."
+}

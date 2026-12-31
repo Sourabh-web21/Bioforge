@@ -1,0 +1,134 @@
+{
+  "created_utc": "2026-12-31T06:31:59.024493+00:00",
+  "tasks": [
+    "M5.1",
+    "M5.2 conditional scope",
+    "M5.3"
+  ],
+  "code_hashes": {
+    "bioforge/workflow/__init__.py": "99f45e4ee9c053668a0e64a89232f701ee6416ae4c6d82c3449b5117fbd82b3f",
+    "bioforge/workflow/__main__.py": "eca8d3066daecad38c8a18e8505b9259937b191498c350e5e3629ce0d553a72d"
+  },
+  "lock_sha256": "8fbda9389c05db448869971f289dd9697b0ad66d1479c5e05c4709bcd1b63bb8",
+  "typed_executions": [
+    {
+      "tool": "production_prediction",
+      "arguments": {
+        "Ara": 10.0,
+        "Cho": 200.0,
+        "Cuma": 5.0,
+        "IPTG": 100.0
+      },
+      "created_utc": "2026-12-31T06:31:57.643779+00:00",
+      "result": {
+        "status": "predicted",
+        "model": "trees",
+        "prediction": 52.43054442636253,
+        "lower": 45.60117335395245,
+        "upper": 59.259915498772614,
+        "nominal_coverage": 0.8,
+        "units": "mg/L as reported by the source assay",
+        "target": "48-hour limonene concentration, profile mean",
+        "applicability": "One MG1655-derived Marionette construct, source culture/assay and studied doses only.",
+        "limitations": [
+          "Intervals concern profile means, not individual cultures.",
+          "Shared batches and small calibration/evaluation sets limit generalization.",
+          "Assay reporting basis is retained; no conversion to broth titer.",
+          "No mechanistic or hybrid calibration; no extrapolation to other strains or media."
+        ],
+        "checkpoint_sha256": "f3e895b7b0d1203a8725465b819d3653cc4d8a9c4ae63e54748460b79ce7d3cb",
+        "evaluated_manifest_sha256": "2f8ad0330df45518c8e992de92e3813d44e20bec2ed1d5526bc1f9a4bb7e6d04",
+        "development_selected_model": "trees",
+        "final_labels_read": false
+      },
+      "claims": [
+        {
+          "field": "result.prediction",
+          "value": 52.43054442636253,
+          "unit": "mg/L as reported by the source assay"
+        },
+        {
+          "field": "result.lower",
+          "value": 45.60117335395245,
+          "unit": "mg/L as reported by the source assay"
+        },
+        {
+          "field": "result.upper",
+          "value": 59.259915498772614,
+          "unit": "mg/L as reported by the source assay"
+        }
+      ],
+      "verification_scope": "Numerical values tied to executed result fields; biological validity and independent claim rating remain separate."
+    },
+    {
+      "tool": "limonene_simulation",
+      "arguments": {
+        "growth_fraction": 0.5
+      },
+      "created_utc": "2026-12-31T06:31:59.024463+00:00",
+      "result": {
+        "request": {
+          "growth_fraction": 0.5,
+          "glucose_cap": null,
+          "oxygen_cap": null,
+          "enzyme_caps": {},
+          "disable_mep": false,
+          "parsimonious": false
+        },
+        "unit": "mmol/gDW/h",
+        "growth_unit": "1/h",
+        "growth_status": "optimal",
+        "maximum_growth": 0.8770070661156081,
+        "required_growth": 0.43850353305780404,
+        "production_status": "optimal",
+        "limonene_export": 1.9647093246760619,
+        "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+        "growth_consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 8.526512829121202e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "growth": 0.43850353305780404,
+        "numerical_consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.1316282072803006e-13,
+          "max_bound_exceedance": 1.1825815009691653e-17,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "pathway_fluxes": {
+          "BF_ATOB": 0.0,
+          "BF_GPPS": 0.0,
+          "BF_HMGR": 3.4230087302656265,
+          "BF_HMGS": 3.4230087302656265,
+          "BF_IDI": 0.0,
+          "BF_LS": 1.9647093246760619,
+          "BF_MK": 3.4230087302656265,
+          "BF_PMD": 3.423008730265625,
+          "BF_PMK": 3.4230087302656256
+        },
+        "native_MEP_entry_reaction": "DXPRIi",
+        "native_MEP_entry_flux": 0.5074575040269723,
+        "status": "optimal"
+      },
+      "claims": [
+        {
+          "field": "result.limonene_export",
+          "value": 1.9647093246760619,
+          "unit": "mmol/gDW/h"
+        },
+        {
+          "field": "result.maximum_growth",
+          "value": 0.8770070661156081,
+          "unit": "1/h"
+        }
+      ],
+      "verification_scope": "Numerical values tied to executed result fields; biological validity and independent claim rating remain separate."
+    }
+  ],
+  "M5_4": "Independent retrieval/biological claim judgment and optional LLM planning remain uncompleted.",
+  "M6": "Aligned three-source disagreement hypothesis remains blocked.",
+  "final_scoring_repeated": false
+}

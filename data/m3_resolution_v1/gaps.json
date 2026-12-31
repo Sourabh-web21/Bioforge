@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "selected_task": "E. coli Marionette limonene production, DOI 10.1021/acsomega.2c00483",
+  "full_evidence_closure": false,
+  "requirements": [
+    {
+      "id": "M3-G1",
+      "tasks": ["M3.1", "M3.4"],
+      "requirement": "Condition-matched strain and resource constraints",
+      "status": "partial_external_evidence_required",
+      "completed": "Versioned pathway plus reference-genotype derivative. glvC replacement mapped but outside model coverage; tnaA disruption represented through native GPR logic. External glucose-uptake comparisons executed.",
+      "missing": "Actual production-isolate identity and defensible glucose, amino-acid and oxygen constraint interpretation under source cultivation conditions.",
+      "needed": "Strain/construct records; profile-linked substrate and biomass measurements; oxygen uptake/transfer measurements or independently justified bounds with a sensitivity argument.",
+      "cannot_substitute": "Wild-type uptake in another medium is not direct calibration for the production study."
+    },
+    {
+      "id": "M3-G2",
+      "tasks": ["M3.1", "M3.4"],
+      "requirement": "Design-specific induction-to-activity mapping",
+      "status": "blocked_by_unidentified_parameters",
+      "completed": "Promoter/module assignments and external reporter response audited; hypothetical flux capacities supported as explicit scenario inputs.",
+      "missing": "Defensible capacity dependence on the four inducer inputs in the actual production construct and applicable conditions.",
+      "needed": "Compatible activity/protein/kinetic calibration, or a separately justified identifiable calibration model with an eligible independent evaluation plan.",
+      "cannot_substitute": "Reporter RPU, nominal inducer levels and published fitted parameters from another construct do not establish enzyme flux bounds."
+    },
+    {
+      "id": "M3-G3",
+      "tasks": ["M3.3"],
+      "requirement": "Identified flux-to-concentration measurement bridge",
+      "status": "implementation_complete_empirical_inputs_missing",
+      "completed": "Explicit time integral of formation rate times biomass times culture volume; recovery, initial mass, overlay, dilution and reporting-basis calculations with analytical/quadrature checks.",
+      "missing": "Matched numerical biomass trajectories, recovery/retention and original label reporting transformation.",
+      "needed": "Original calculation worksheet or formula; culture/overlay volumes; recovery/calibration basis; initial inventory; measured dry biomass or calibrated OD for evaluated cultures.",
+      "cannot_substitute": "Synthetic mass examples and a dry-weight conversion measured in another strain are not the missing measurements."
+    },
+    {
+      "id": "M3-G4",
+      "tasks": ["M3.3", "M4.2"],
+      "requirement": "Measured mechanistic accuracy on an eligible production evaluation",
+      "status": "blocked_by_G1_G2_G3_and_evaluation_access",
+      "completed": "Exploratory external parent-growth assessment, including negative joint-feasibility results, retained separately from production validation.",
+      "missing": "Frozen, condition-aligned production predictions compared with independent compatible measurements and stated uncertainty.",
+      "needed": "Resolve G1-G3 and define a new evaluation acknowledging the already-accessed original final cohort. The related model's missing May_2023_avg_1stPhase.txt is a specific acquisition target, with unit/normalisation and overlap review also required.",
+      "cannot_substitute": "Data-only ML scores, numerical consistency and external growth comparisons do not establish mechanistic limonene accuracy."
+    }
+  ],
+  "optional_M3_5": "Deferred until the required data and comparison question justify an extension; not a mandatory gate.",
+  "next_action": "Obtain the source-specific records listed in docs/m3_data_requests.md. If these were never measured, compatible new laboratory measurements are required; computation cannot recover uniquely unidentified inputs.",
+  "external_messages_sent": false
+}

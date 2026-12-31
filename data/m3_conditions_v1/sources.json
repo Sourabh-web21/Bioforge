@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "acquired_date": "2026-12-30",
+  "files": [
+    {
+      "path": "data/raw/m3_conditions_v1/study_bioc.xml",
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC9178717/unicode",
+      "bytes": 69664,
+      "sha256": "c7ed578493b006afd0a66c22008e1e8b542e1f1e0643c6f3e030958db4580926",
+      "scope": "Primary study full text via NCBI BioC. Original publisher license and attribution retained. Snapshot excluded from Git."
+    },
+    {
+      "path": "data/raw/m3_conditions_v1/sensor_supplement.pdf",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41589-018-0168-3/MediaObjects/41589_2018_168_MOESM1_ESM.pdf",
+      "bytes": 11109621,
+      "sha256": "37adcb51414cfa0ea869869647bb7f1f0c55bb87896c3bdfed5a3d48c0e68ad2",
+      "scope": "Meyer et al., DOI 10.1038/s41589-018-0168-3, original publisher supplement. Source copyright/terms retained. Local evidence inspection."
+    },
+    {
+      "path": "data/raw/limonene_route_v1/ao2c00483_si_001.pdf",
+      "url": "https://ndownloader.figshare.com/files/35315746",
+      "bytes": 358729,
+      "sha256": "0eda69839774fc9cceef424420719a071ea0453ce1a7fe0af8abf0a36ec75696",
+      "scope": "Primary limonene supplement version 1. CC BY-NC 4.0. Pinned by the earlier route source manifest."
+    },
+    {
+      "path": "data/raw/phase1/Marionette/ao2c00483_si_002.xlsx",
+      "url": "https://ndownloader.figshare.com/files/35315749",
+      "bytes": 73793,
+      "sha256": "9452917dba66045d1f284c089565ce5757c9a6b26362bb98279629ce56aa45bf",
+      "scope": "Primary measured workbook version 1. CC BY-NC 4.0. Frozen M1 source."
+    },
+    {
+      "path": "data/raw/phase1/ART/Limonene_data_for_ART.csv",
+      "url": "https://raw.githubusercontent.com/JBEI/ART/ef660900d0419274e161b48bf7d90b25a10d4577/data/Limonene_data_for_ART.csv",
+      "bytes": 80417,
+      "sha256": "92f9a9cf766175afca652c197960a34bb91b358ef5da0ab90c083c57f40df5c1",
+      "scope": "Previously audited ART/PCAP example. Context only, source-specific reuse unresolved and excluded from benchmark fitting."
+    }
+  ],
+  "additional_inspected_sources": [
+    {
+      "url": "https://www.nature.com/articles/s41589-018-0168-3",
+      "local_snapshot": "data/raw/m3_conditions_v1/sensor.html",
+      "sha256": "6b8bfad857d5b3a7b4f4e4a039af794185818f4e5cfa723f195249e0119776e7",
+      "scope": "Article landing-page data availability. Supplement provides quantitative rows."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S109671761400161X",
+      "scope": "Primary PCAP article preview inspected online. Full methods unavailable locally."
+    }
+  ],
+  "access_history": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC9178717",
+      "status": "HTTP 404 in this environment"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC9178717/unicode",
+      "status": "HTTP 200, full text recovered"
+    }
+  ]
+}

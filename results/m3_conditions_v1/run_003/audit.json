@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-30T14:12:40.771184+00:00",
+  "tasks": [
+    "M3.1",
+    "M3.3",
+    "M3.4"
+  ],
+  "findings": [
+    {
+      "quantity": "Culture protocol",
+      "status": "reported",
+      "source": "main paper, Methods, BioC passages 27 and 30",
+      "details": "Supplemented M9, 48 h after induction at 30 degrees C and 250 rpm. Glucose 1% and casamino acids 0.2% retain the reported percentage basis. Exact flask geometry and effective oxygen transfer are not identified by rpm alone."
+    },
+    {
+      "quantity": "Glucose and oxygen uptake",
+      "status": "unidentified_in_reviewed_evidence",
+      "source": "main Methods, selected Table S2, Figure S2",
+      "details": "No matched glucose-depletion series, oxygen-transfer/uptake series or biomass-normalized uptake rate was identified. Initial composition does not fix mmol/gDW/h.",
+      "decision": "Retain existing model caps as conditional scenarios. No empirical uptake range assigned."
+    },
+    {
+      "quantity": "Casamino-acid exchange composition",
+      "status": "unidentified",
+      "source": "main Methods passage 27",
+      "details": "A complex supplement percentage is reported. Per-amino-acid uptake and batch composition are unprovided in the reviewed study files.",
+      "decision": "No individual exchange-rate bounds inferred."
+    },
+    {
+      "quantity": "Biomass-time exposure",
+      "status": "partial_graph_only",
+      "source": "limonene supplement Figure S2, page S3",
+      "details": "OD600 at 0, 24 and 48 h is plotted for selected induction conditions. The workbook has no corresponding numerical biomass series for all 81 profiles. Matched OD-to-gDW calibration and within-interval trajectory are unavailable.",
+      "decision": "No dry-mass trajectory digitized or assigned to the other profiles."
+    },
+    {
+      "quantity": "Inducer-response function",
+      "status": "external_reporter_parameters_available",
+      "source": "Meyer et al., DOI 10.1038/s41589-018-0168-3, Supplementary Table 9, printed page 13",
+      "details": "Genome-encoded Marionette-Wild regulators, reporter output in RPU, LB mid-log context. IPTG row uses PTac. Production supplement identifies Ptrc. Reporter amplitude, translation, enzyme abundance, activity and metabolic burden require separate mapping.",
+      "decision": "Permitted as contextual reporter evidence. Ineligible as calibrated pathway flux capacities."
+    },
+    {
+      "quantity": "Enzyme-protein measurements",
+      "status": "different_experiment_available",
+      "source": "ART Limonene_data_for_ART.csv and source-linked PCAP paper DOI 10.1016/j.ymben.2014.11.011",
+      "details": "Acquired example has a 24-hour sampling column, DH1 descriptions and EZrich medium. These post-treatment protein/OD measurements belong to a different experimental population.",
+      "decision": "No transfer as a matched enzyme calibration or pre-induction feature for the frozen Marionette task."
+    },
+    {
+      "quantity": "Overlay and culture volumes",
+      "status": "reported_with_interpretation_gap",
+      "source": "main Methods passage 30",
+      "details": "Methods describe 5 mL culture before overlay and an example of 1 mL dodecane to 5 mL total volume. Clarification is required to resolve culture-versus-total volume interpretation for assay conversion.",
+      "decision": "Evaluate geometric interpretations explicitly. Do not alter existing reported concentration labels."
+    },
+    {
+      "quantity": "Assay dilution",
+      "status": "nominal_factor_identified",
+      "source": "main Methods passage 30",
+      "details": "50 microliters sample plus 450 microliters diluent gives nominal tenfold dilution under additive volumes. Which corrections are already incorporated into Table S2 is not established by those volumes.",
+      "decision": "Retain source mg/L. Do not apply another tenfold correction."
+    },
+    {
+      "quantity": "Internal-standard basis",
+      "status": "stock_vs_final_basis_needs_clarification",
+      "source": "main Methods passages 30 and 32",
+      "details": "Diluent is described with 10 mg/L alpha-pinene and postprocessing uses 10 mg/L as the reference. If 10 mg/L denotes diluent stock only, with no sample alpha-pinene, the final mixture would contain 9 mg/L. The intended preparation/correction basis remains unconfirmed.",
+      "decision": "Record the conditional arithmetic without correcting measured labels."
+    },
+    {
+      "quantity": "Extraction recovery, losses and assay response factors",
+      "status": "unidentified_in_reviewed_evidence",
+      "source": "main GC-MS method and Table S2",
+      "details": "Per-profile extraction recovery, cumulative volatility/degradation loss, independent calibration response factors and explicit final concentration-volume basis were not established in the reviewed files.",
+      "decision": "A unique mapping from steady-state flux to reported assay concentration is currently unidentifiable."
+    },
+    {
+      "quantity": "Supplementary growth-label consistency",
+      "status": "discrepancy_recorded",
+      "source": "Figure S2 caption versus main induction protocol and Table S2",
+      "details": "Figure S2's medium profile lists IPTG 10 micromolar, while main Methods and the selected profile grid use medium IPTG 100 micromolar. This limits direct row matching of that growth plot.",
+      "decision": "Retain both source statements and avoid silently assigning the plot to a frozen profile."
+    }
+  ],
+  "workbook_sheets": [
+    {
+      "name": "Table S2",
+      "rows": 673,
+      "columns": 11
+    },
+    {
+      "name": "Table S3",
+      "rows": 82,
+      "columns": 33
+    }
+  ],
+  "workbook_headers": {
+    "Table S2": [
+      "Ara",
+      "Cho",
+      "Cuma",
+      "IPTG",
+      "Limonene (mg/L)",
+      "Normalization",
+      "Average",
+      "Error",
+      null,
+      "Average",
+      "Normalized Average"
+    ],
+    "Table S3": [
+      "Inducer profile (Ara, Cho, Cuma, IPTG)",
+      "Welch's test statistic",
+      "Degrees of freedom",
+      "p-value",
+      "Rank of p-value",
+      "Benjamini-Hochberg critical value",
+      "Reject null",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "ART_example_context": {
+    "Line Description": [
+      "DH1 with single plasmid (high-copy) expression system for production of Limonene",
+      "DH1 with single plasmid (medium-copy) expression system for production of Limonene",
+      "DH1 with two plasmid (B + high with extra copy of LS) expression system for production of Limonene",
+      "DH1 with two plasmid (medium + high copy) expression system for production of Limonene"
+    ],
+    "Media": [
+      "EZrich (Teknova) 1% Glucose"
+    ],
+    "Protocol Name": [
+      "GC-MS",
+      "OD600",
+      "Targeted Proteomics"
+    ],
+    "X Units": [
+      "hours"
+    ],
+    "Y Units": [
+      "mg/L"
+    ]
+  },
+  "assay_geometry": {
+    "nominal_dilution_factor": 10.0,
+    "final_standard_if_diluent_is_stock_mg_L": 9.0,
+    "assumptions": "Additive volumes, zero standard in sample. These are conditional preparation calculations.",
+    "overlay_to_culture_ratios": [
+      {
+        "interpretation": "5 mL denotes culture plus 1 mL overlay",
+        "ratio": 0.2
+      },
+      {
+        "interpretation": "5 mL denotes total including 1 mL overlay",
+        "ratio": 0.25
+      }
+    ]
+  },
+  "measurement_bridge": {
+    "mass_equation": "m_created_mg = MW_mg_per_mmol * integral(q_mmol_per_gDW_h(t) * X_gDW_per_L(t) * V_culture_L(t) dt)",
+    "assay_equation": "C_vial_mg_per_L = recovered_fraction * m_created_mg / V_overlay_L / dilution_factor",
+    "assumptions": "q represents net extracellular formation, the recovered fraction accounts for unmeasured losses and partitioning, and the sample is representative of a homogeneous overlay. Conversion to source Table S2 additionally needs its documented reporting correction.",
+    "unidentified_inputs": [
+      "Study-specific production flux",
+      "Biomass-time trajectory in dry mass",
+      "Effective culture and overlay volumes",
+      "Recovery/loss fraction",
+      "Whether dilution/volume corrections are already included in the target"
+    ],
+    "decision": "No measured-concentration mechanistic prediction or uncertainty interval derived from unidentified inputs."
+  },
+  "closure": {
+    "M3.1": "Conditional reconstruction and documented input mapping/assumptions complete within available evidence",
+    "M3.2": "Executed baseline, pathway envelope, FVA and controls complete within conditional scope",
+    "M3.3": "Documented evaluation gap. Matched flux/concentration accuracy currently unassessable",
+    "M3.4": "Source-backed route and conditional sensitivity complete within stated scope. Empirically calibrated parameter ranges unavailable",
+    "M3.5": "Deferred optional enhancement",
+    "M3": "Complete as a scoped computational baseline with an explicit measured-validation gap under the existing roadmap acceptance criterion",
+    "M4.2": "Hybrid comparison remains ineligible with current activity and assay evidence"
+  },
+  "empirical_uptake_ranges_assigned": false,
+  "enzyme_flux_caps_fitted": false,
+  "production_labels_rescaled": false,
+  "final_scoring_repeated": false,
+  "source_hashes": {
+    "data/m3_conditions_v1/evidence.json": "37f2850eb7d7cd3b7ef9d0ad823b2b833959fe99a274d04ffe5bdaf376cf1e0c",
+    "data/m3_conditions_v1/sources.json": "f7382b93227acf7f812610819d6222538bdd6984d338e28b3c5242bcb70c210e",
+    "bioforge/condition_audit/__init__.py": "2103f8e641bea389669b488cf8311958bfd70d604fb5cdb05993307ab36c305c",
+    "bioforge/condition_audit/__main__.py": "2e145e09d537bf91763303ad338b3dcaabf4cbaf62f14085cb5f370342a524ba",
+    "uv.lock": "8fbda9389c05db448869971f289dd9697b0ad66d1479c5e05c4709bcd1b63bb8"
+  }
+}

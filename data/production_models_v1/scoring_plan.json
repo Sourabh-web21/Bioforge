@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "recorded_date": "2026-12-30",
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "primary_metric": "Equal-profile MAE in source assay mg/L",
+  "report_models": ["mean", "ridge", "trees"],
+  "selected_model_source": "Frozen training record, development nested out-of-fold MAE only",
+  "coverage": 0.8,
+  "bootstrap": {"seed": 1729, "resamples": 5000, "confidence": 0.95, "unit": "final-test profile", "method": "Paired profile resampling, percentile interval for each MAE and trees-minus-baseline MAE differences"},
+  "limits": "Only 12 final profiles. Shared experimental batches may violate independent-profile resampling and conformal exchangeability. Intervals do not assess new-study or cross-host performance.",
+  "access_policy": "Record frozen prediction/checkpoint manifest and scoring plan before opening the workbook for final labels. Record each attempt. Retries use exactly the same freeze. Final scores cannot guide retuning on this benchmark."
+}

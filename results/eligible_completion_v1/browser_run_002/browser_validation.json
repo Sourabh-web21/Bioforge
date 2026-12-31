@@ -1,0 +1,12 @@
+{
+  "prediction_text": "52.43 mg/L \u00b7 source assay\n\nNominal 80% interval for profile mean: 45.60 to 59.26 mg/L.\n\nOne MG1655-derived Marionette construct, source culture/assay and studied doses only.\n\nIntervals concern profile means, not individual cultures.\n\nShared batches and small calibration/evaluation sets limit generalization.\n\nAssay reporting basis is retained; no conversion to broth titer.\n\nNo mechanistic or hybrid calibration; no extrapolation to other strains or media.\n\nDownload run and provenance",
+  "simulation_text": "1.96471 mmol/gDW/h\n\nConditional stoichiometric flux scenario. Measured production accuracy remains unassessed.\n\nGrowth: 0.43850 per hour. Numerical checks passed.\n\nDownload run and provenance",
+  "pathway_records": 9,
+  "download_matches_prediction": true,
+  "notebook_contains_prediction": true,
+  "desktop_accessibility_violations": [],
+  "mobile_accessibility_violations": [],
+  "mobile_horizontal_overflow": false,
+  "page_errors": [],
+  "scope": "New E. coli tool workflows, export, notebook presence and scoped automated accessibility/mobile checks. Biological validation and independent researcher usability unassessed."
+}

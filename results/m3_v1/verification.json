@@ -1,0 +1,35 @@
+{
+  "verified_utc": "2026-12-30T13:01:08.790698+00:00",
+  "test_summary": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "55",
+    "time": "23.903",
+    "timestamp": "2026-12-30T18:29:55.009437+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "historical_artifacts_verified": 18,
+  "parent_manifest_verified": true,
+  "production_manifest_verified": true,
+  "checkpoint_predictions_reproduced": 12,
+  "scoring_repeat": "Returned original completed scores without another label-access attempt",
+  "final_access_attempts": 1,
+  "parent_numerical_checks_passed": true,
+  "archived_runtime_compatibility": "Verified after registering independent module additions, prior record retained",
+  "dependency_changes": false,
+  "primary_source_download_failures": [
+    "Europe PMC HTTP 500",
+    "ACS PDF HTTP 403"
+  ],
+  "scope": "Parent-model numerical consistency and retrospective single-study production prediction. Engineered mechanistic validation and hybrid comparison remain incomplete.",
+  "failed_initial_suite": "final_tests.xml preserves 54 passed and 1 runtime-fingerprint failure before registration",
+  "commands": [
+    "uv sync --locked --all-groups",
+    "uv run --locked python -m bioforge.mechanistic --output results/m3_v1/parent_reference",
+    "uv run --locked python -m bioforge.production --output results/production_v1/run_001",
+    "uv run --locked python -m bioforge.production_score --run results/production_v1/run_001 --output results/production_v1/scoring_001",
+    "uv run --locked python -m pytest -q --junitxml=results/m3_v1/final_regression_tests.xml"
+  ]
+}

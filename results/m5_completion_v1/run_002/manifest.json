@@ -1,0 +1,8 @@
+{
+  "assessment.json": "2e9076e8eda3eeb0365f57b973effa5ce46f214c83c4165d7bed66f7e6cb5cf1",
+  "claim_evaluation.json": "a20ac7c4ecb68200de0cb886043fbbc642c0a73fd0425f8cb9510817d95e1c7e",
+  "corpus.json": "aade5cbb444fa46a843d43abbfaec9ee36e8612f94b995d8faf6ff86a787bf81",
+  "planner_executions.json": "6c4aa73d5c9d2b1de7afd64466d0a9a79bca1393a0d4b9512c5639d26679a65e",
+  "retrieval_evaluation.json": "aff4ff90faee13e7e335c94c58ad47182c77a00e8c27a485b1b87a4b6490301a",
+  "route_comparison.json": "9adf91f9ee3b5105464a1ceae25da8ec8a11083ef436713102b434a9d91d1583"
+}

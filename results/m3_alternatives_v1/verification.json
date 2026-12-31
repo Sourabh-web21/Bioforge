@@ -1,0 +1,43 @@
+{
+  "verified_utc": "2026-12-31T06:21:00.936361+00:00",
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "80",
+    "time": "40.564",
+    "timestamp": "2026-12-31T11:47:18.078357+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "source_snapshots_verified": 11,
+  "repeat_equal_except_timestamp": true,
+  "repeated_tables_identical": true,
+  "historical_artifacts_verified": 18,
+  "original_ART_source_inventory_hash_verified": true,
+  "publisher_MD5_verified_by_inspector": true,
+  "PCAP_assay_values_matching_ART": 330,
+  "PCAP_independent_new_validation": false,
+  "FBA_culture_time_records": 14,
+  "culture_populations_kept_separate": true,
+  "frozen_production_prediction_rows_reproduced": 12,
+  "final_access_attempts": 1,
+  "full_M3_production_completion": false,
+  "new_fitting": false,
+  "new_dependencies": false,
+  "external_messages_sent": false,
+  "evidence_hashes": {
+    "scripts/inspect_m3_alternatives.py": "7dbc4736556432c8f265851e3e72938690f883b364c34c0d5bd304a1f0be1515",
+    "tests/test_m3_alternatives.py": "3338980c2ecb2a5571c3a619f50c0df873b1d09b58a5a8338b64928c89531e18",
+    "data/m3_alternatives_v1/sources.json": "ffab88ca0e8d925982ec56e68217c9bf557b5f1a61dc4735c1dfd166a41ef740",
+    "data/m3_alternatives_v1/decisions.json": "2420b73a1ba53e5ccead1f3b2b0dfd72e557a6d43748f0f26303aae53082819e",
+    "data/m3_alternatives_v1/assay_basis_check.json": "9df9aedc5fe74458da793094f780328e9862cc7c7dffae61294a8ae7b10bd083",
+    "docs/m3_alternatives.md": "3ccb2ac9aece43291bf2079f8dac4861927e7b93be280d79aa5535f60c284534"
+  },
+  "commands": [
+    "uv run --locked python -m scripts.inspect_m3_alternatives --output results/m3_alternatives_v1/run_002",
+    "uv run --locked python -m scripts.inspect_m3_alternatives --output results/m3_alternatives_v1/run_003",
+    "uv run --locked python -m pytest -q --junitxml=results/m3_alternatives_v1/regression_tests.xml"
+  ],
+  "scope": "Source/data integrity, culture matching, exact overlap, repeatability, arithmetic and regression checks. No new mechanistic experimental accuracy established."
+}

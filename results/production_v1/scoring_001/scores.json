@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-30T12:56:20.950917+00:00",
+  "identity": {
+    "run_manifest_sha256": "2f8ad0330df45518c8e992de92e3813d44e20bec2ed1d5526bc1f9a4bb7e6d04",
+    "scoring_plan_sha256": "ceb8bd12c644c836d432732e28ca951f3956290e8507b58c7ba25562b2dde289",
+    "scorer_sha256": "3aaa7c2533d15c0e00eb263020ded50c4b730bc2d6106a01fca20c6a9f6b31df"
+  },
+  "scores": {
+    "mean": {
+      "n": 12,
+      "mae": 16.83050135510729,
+      "rmse": 18.74588747784703,
+      "bias": -0.5296498577675107,
+      "r2": -0.0007989370169814158,
+      "spearman": null,
+      "coverage_80pct": 0.9166666666666666,
+      "mean_interval_width_mg_L": 52.6081422740133,
+      "MAE_bootstrap_95pct": [
+        11.98737856840118,
+        21.17099681109537
+      ]
+    },
+    "ridge": {
+      "n": 12,
+      "mae": 8.225282546830053,
+      "rmse": 10.65971607043788,
+      "bias": 2.7994957418836983,
+      "r2": 0.6763868969036826,
+      "spearman": 0.8811188811188813,
+      "coverage_80pct": 1.0,
+      "mean_interval_width_mg_L": 47.21873212126368,
+      "MAE_bootstrap_95pct": [
+        4.517747646520399,
+        12.078049988293438
+      ]
+    },
+    "trees": {
+      "n": 12,
+      "mae": 2.310292654592072,
+      "rmse": 3.1124280724823907,
+      "bias": -0.08661874200718762,
+      "r2": 0.9724111580476397,
+      "spearman": 0.965034965034965,
+      "coverage_80pct": 1.0,
+      "mean_interval_width_mg_L": 13.658742144820167,
+      "MAE_bootstrap_95pct": [
+        1.1820425408928101,
+        3.5325657379678916
+      ]
+    }
+  },
+  "development_selected_model": "trees",
+  "paired_MAE_differences_trees_minus_baseline_95pct": {
+    "mean": [
+      -19.30228038314194,
+      -9.301048291841482
+    ],
+    "ridge": [
+      -9.85753008647447,
+      -2.100702132835075
+    ]
+  },
+  "limitations": "Only 12 final profiles. Shared experimental batches may violate independent-profile resampling and conformal exchangeability. Intervals do not assess new-study or cross-host performance.",
+  "unit": "mg/L, as reported by the source assay; retain the author's concentration basis without inferring aqueous broth concentration, yield, flux or culture-volume productivity"
+}

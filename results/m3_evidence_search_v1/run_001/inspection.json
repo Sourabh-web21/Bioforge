@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-30T16:36:04.957795+00:00",
+  "source_manifest_sha256": "06d71c2ae1600a9b8652737f1a9d2cfb907b878beb0ea67c0ae26b4db4dfc0d4",
+  "inspector_sha256": "8e9fbd1beab2f35d764df8cffad13dba50e0819049cac49b7aaf7f6492fe4467",
+  "publisher_supplements": [
+    {
+      "article_id": 19896280,
+      "doi": "10.1021/acsomega.2c00483.s002"
+    },
+    {
+      "article_id": 19896277,
+      "doi": "10.1021/acsomega.2c00483.s001"
+    }
+  ],
+  "original_workbook": {
+    "sheets": [
+      {
+        "sheet": "Table S2",
+        "state": "visible",
+        "rows": 673,
+        "columns": 11,
+        "formula_count": 164,
+        "formula_columns": [
+          "J",
+          "K"
+        ],
+        "comment_count": 0
+      },
+      {
+        "sheet": "Table S3",
+        "state": "visible",
+        "rows": 82,
+        "columns": 33,
+        "formula_count": 0,
+        "formula_columns": [],
+        "comment_count": 0
+      }
+    ],
+    "defined_names": [],
+    "embedded_parts": [],
+    "scope": "Workbook structure and formulas inspected. No model fitting or final scoring."
+  },
+  "external_growth": {
+    "series": 12,
+    "observations": 876,
+    "time_min": [
+      0,
+      1440
+    ],
+    "interval_min": 20,
+    "unit": "cells/ml, source label, paper describes CFU-calibrated OD",
+    "series_identity": "Block index inferred from time resets, no author batch IDs supplied",
+    "dry_mass_conversion": null
+  },
+  "external_MG1655_reference": {
+    "doi": "10.1002/bit.26446",
+    "table": 3,
+    "temperature_C": 30,
+    "growth_per_h": 0.36,
+    "reported_growth_plus_minus": 0.01,
+    "glucose_uptake_mmol_gDW_h": 4.36,
+    "reported_uptake_plus_minus": 0.27,
+    "medium_glucose_g_L": 4,
+    "preculture_label": "PcL,MM",
+    "uncertainty_basis": "Reported plus/minus retained, no confidence interval inferred",
+    "scope": "External wild-type experiment, uncalibrated for Marionette limonene."
+  },
+  "copasi_snapshot": {
+    "commit": "5c2d78c73c6821859e33264bc48e76fdf0420f7d",
+    "model_file": "CBioOmics_COPASI-5c2d78c73c6821859e33264bc48e76fdf0420f7d/npj_model/npj_model.cps",
+    "model_bytes": 682999,
+    "species": 55,
+    "reactions": 56,
+    "raw_unit_attributes": {
+      "key": "Model_1",
+      "name": "New Model",
+      "simulationType": "time",
+      "timeUnit": "min",
+      "volumeUnit": "l",
+      "areaUnit": "m\u00b2",
+      "lengthUnit": "m",
+      "quantityUnit": "\u00b5mol",
+      "type": "deterministic",
+      "avogadroConstant": "6.0221407599999999e+23"
+    },
+    "external_experiment_files": [
+      "../../experimental_measurements/May_2023_avg_1stPhase.txt"
+    ],
+    "archive_file_names": [
+      "CBioOmics_COPASI-5c2d78c73c6821859e33264bc48e76fdf0420f7d/MiMB_model.cps",
+      "CBioOmics_COPASI-5c2d78c73c6821859e33264bc48e76fdf0420f7d/README.md",
+      "CBioOmics_COPASI-5c2d78c73c6821859e33264bc48e76fdf0420f7d/npj_model/npj_model.cps",
+      "CBioOmics_COPASI-5c2d78c73c6821859e33264bc48e76fdf0420f7d/run_parameter_estimation.py"
+    ],
+    "referenced_experiment_basename_in_archive": false
+  },
+  "systems_supplement": {
+    "table_count": 2,
+    "table_captions": [
+      "Supplementary Table 1. Conversion factors for the transformation of corrected mass distribution vectors (MDV*) fractions into amount of labelled IPP/ DMAPP (isopentenyl pyrophosphate/ dimethylallyl pyrophosphate) for parallel cell cultures grown with [1-13C]-glucose and [4-13C]-glucose.",
+      "Supplementary Table 2: Reaction, rate laws and parameter values of the dynamic model."
+    ],
+    "embedded_spreadsheets_or_chart_parts": []
+  },
+  "direct_Marionette_calibration_recovered": false,
+  "parameters_transferred_to_existing_models": false,
+  "new_final_scoring": false
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_date": "2026-12-30",
+  "task": "M3.1 engineered-route implementation",
+  "route_deliverable": "Complete conditional stoichiometric extension with production objective and executed controls",
+  "M3_milestone": "Partial",
+  "canonical_run": "results/m3_route_v1/run_003",
+  "reproduction_run": "results/m3_route_v1/run_004",
+  "diagnostic_run": "results/m3_route_v1/run_001",
+  "parent_reference": "iML1515",
+  "model_id": "iML1515_limonene_route_v1",
+  "completed": ["Nine pathway functions with reaction evidence", "Explicit protonation and elemental/charge checks", "Source supplement recovery and sequence comparison", "Conditional secretion objective and growth-retention interface", "Production envelope, pathway FVA and flux sensitivities", "Native-route bypass and terminal knockout controls", "Carbon-free secretion and selected ATP screens", "JSON/SBML round-trip", "Fresh model loading and scenario isolation"],
+  "assumptions": ["Parent-reference default medium", "NADPH-dependent HMGR function", "Forward biosynthetic directions except reversible IPP isomerization", "Uncalibrated technical reaction upper bounds", "Zero-energy irreversible product removal", "4S enzyme-function inference from a 542/543-position sequence match"],
+  "remaining": ["Condition-specific medium/uptake bounds", "Inducer-to-enzyme activity calibration", "Complete engineered-strain and burden representation", "Assay concentration and biomass-time bridge", "Experimental mechanistic validation", "Hybrid eligibility and independent evaluation plan"],
+  "historical_scope": "Earlier parent-only assessment and compatibility records remain historical snapshots. This extension supersedes only their statement that no model production route has been implemented."
+}

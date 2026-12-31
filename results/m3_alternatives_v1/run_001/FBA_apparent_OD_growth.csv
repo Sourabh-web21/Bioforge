@@ -1,0 +1,13 @@
+culture,start_h,end_h,apparent_log_OD_growth_per_h,scope
+BW1,0.0,7.5,0.36018149506018843,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+BW1,7.5,9.5,0.30092788017526917,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+BW1,9.5,11.0,0.2487224657367497,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+BW1,11.0,13.0,0.18249733461260456,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+BW1,13.0,15.0,0.05957451139716955,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+BW1,15.0,17.0,0.00774009264394954,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+arcA,0.0,7.5,0.36018149506018843,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+arcA,7.5,9.5,0.2821990989078189,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+arcA,9.5,11.0,0.08134330037530894,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+arcA,11.0,13.0,0.09508676603831995,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+arcA,13.0,15.0,0.05295950944186865,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.
+arcA,15.0,17.0,0.03982804240965498,OD-based apparent growth assuming stable scattering-to-biomass proportionality; no dry-mass conversion or model fit.

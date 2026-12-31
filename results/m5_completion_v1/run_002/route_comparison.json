@@ -1,0 +1,555 @@
+{
+  "status": "executed",
+  "reference_maximum_growth_per_h": 0.8770070661156071,
+  "common_growth_floor_per_h": 0.43850353305780354,
+  "route_conditions": [
+    {
+      "name": "both_precursor_routes",
+      "reaction_knockouts": [],
+      "growth_floor_per_h": 0.43850353305780354,
+      "status": "optimal",
+      "limonene_export_mmol_gDW_h": 1.9647093246760536,
+      "growth_per_h": 0.43850353305780354,
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.1368683772161603e-13,
+        "max_bound_exceedance": 2.2449433801168885e-19,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "FVA": [
+        {
+          "reaction": "BF_ATOB",
+          "minimum": 0.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_HMGS",
+          "minimum": 0.0,
+          "maximum": 3.9231117777130255
+        },
+        {
+          "reaction": "BF_HMGR",
+          "minimum": 0.0,
+          "maximum": 3.9231117777122093
+        },
+        {
+          "reaction": "BF_MK",
+          "minimum": 0.0,
+          "maximum": 3.9231117777122098
+        },
+        {
+          "reaction": "BF_PMK",
+          "minimum": 0.0,
+          "maximum": 3.9231117777122084
+        },
+        {
+          "reaction": "BF_PMD",
+          "minimum": 0.0,
+          "maximum": 3.9231117777122084
+        },
+        {
+          "reaction": "BF_IDI",
+          "minimum": -1000.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_GPPS",
+          "minimum": 0.0,
+          "maximum": 1.9648312286585166
+        },
+        {
+          "reaction": "BF_LS",
+          "minimum": 1.7682383922084381,
+          "maximum": 1.9647093246767935
+        },
+        {
+          "reaction": "DXPRIi",
+          "minimum": 0.0,
+          "maximum": 3.7918993091313835
+        },
+        {
+          "reaction": "EX_bf_lims_e",
+          "minimum": 1.7682383922084381,
+          "maximum": 1.96470932467591
+        }
+      ],
+      "pathway_fluxes": {
+        "BF_ATOB": 0.0,
+        "BF_HMGS": 3.4230087302656114,
+        "BF_HMGR": 3.423008730265611,
+        "BF_MK": 3.423008730265611,
+        "BF_PMK": 3.4230087302656105,
+        "BF_PMD": 3.4230087302656105,
+        "BF_IDI": 0.0,
+        "BF_GPPS": 0.0,
+        "BF_LS": 1.9647093246760536,
+        "DXPRIi": 0.5074575040269724,
+        "EX_bf_lims_e": 1.9647093246760536
+      },
+      "pfba_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 5.684341886080802e-14,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      }
+    },
+    {
+      "name": "MVA_only_DXPRIi_off",
+      "reaction_knockouts": [
+        "DXPRIi"
+      ],
+      "growth_floor_per_h": 0.43850353305780354,
+      "status": "optimal",
+      "limonene_export_mmol_gDW_h": 1.9610320963866834,
+      "growth_per_h": 0.43850353305780354,
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.547473508864641e-13,
+        "max_bound_exceedance": 1.6847492238772656e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "FVA": [
+        {
+          "reaction": "BF_ATOB",
+          "minimum": 0.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_HMGS",
+          "minimum": 3.5309053584353247,
+          "maximum": 3.9231117777132543
+        },
+        {
+          "reaction": "BF_HMGR",
+          "minimum": 3.5309053584353247,
+          "maximum": 3.923111777712998
+        },
+        {
+          "reaction": "BF_MK",
+          "minimum": 3.530905358435325,
+          "maximum": 3.923111777712998
+        },
+        {
+          "reaction": "BF_PMK",
+          "minimum": 3.5309053584353247,
+          "maximum": 3.923111777712997
+        },
+        {
+          "reaction": "BF_PMD",
+          "minimum": 3.530905358435324,
+          "maximum": 3.923111777712997
+        },
+        {
+          "reaction": "BF_IDI",
+          "minimum": -998.2349492092704,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_GPPS",
+          "minimum": 0.0,
+          "maximum": 1.9611540003684236
+        },
+        {
+          "reaction": "BF_LS",
+          "minimum": 1.7649288867474242,
+          "maximum": 1.9610320963862569
+        },
+        {
+          "reaction": "DXPRIi",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "EX_bf_lims_e",
+          "minimum": 1.7649288867474242,
+          "maximum": 1.9610320963862566
+        }
+      ],
+      "pathway_fluxes": {
+        "BF_ATOB": 4.079166415058453,
+        "BF_HMGS": 3.9231117777138427,
+        "BF_HMGR": 3.9231117777138422,
+        "BF_MK": 3.9231117777138427,
+        "BF_PMK": 3.9231117777138422,
+        "BF_PMD": 3.9231117777138422,
+        "BF_IDI": 1.9611540003688734,
+        "BF_GPPS": 1.9611540003688737,
+        "BF_LS": 1.9610320963866834,
+        "DXPRIi": 0.0,
+        "EX_bf_lims_e": 1.9610320963866834
+      },
+      "pfba_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 9.783274190766724e-11,
+        "tolerance": 1e-07,
+        "passed": true
+      }
+    },
+    {
+      "name": "native_MEP_only_HMGS_off",
+      "reaction_knockouts": [
+        "BF_HMGS"
+      ],
+      "growth_floor_per_h": 0.43850353305780354,
+      "status": "optimal",
+      "limonene_export_mmol_gDW_h": 1.8954258620936577,
+      "growth_per_h": 0.43850353305780354,
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.547473508864641e-12,
+        "max_bound_exceedance": 4.3099846932501357e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "FVA": [
+        {
+          "reaction": "BF_ATOB",
+          "minimum": 0.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_HMGS",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "BF_HMGR",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "BF_MK",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "BF_PMK",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "BF_PMD",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "BF_IDI",
+          "minimum": -1000.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_GPPS",
+          "minimum": 0.0,
+          "maximum": 1.8955477660770068
+        },
+        {
+          "reaction": "BF_LS",
+          "minimum": 1.7058832758852158,
+          "maximum": 1.895425862094862
+        },
+        {
+          "reaction": "DXPRIi",
+          "minimum": 3.4128141367109075,
+          "maximum": 3.791899309130251
+        },
+        {
+          "reaction": "EX_bf_lims_e",
+          "minimum": 1.7058832758852156,
+          "maximum": 1.895425862094862
+        }
+      ],
+      "pathway_fluxes": {
+        "BF_ATOB": 0.15605463734461109,
+        "BF_HMGS": 0.0,
+        "BF_HMGR": 0.0,
+        "BF_MK": 0.0,
+        "BF_PMK": 0.0,
+        "BF_PMD": 0.0,
+        "BF_IDI": 0.0,
+        "BF_GPPS": 1.895547766075848,
+        "BF_LS": 1.8954258620936577,
+        "DXPRIi": 3.7918993091277913,
+        "EX_bf_lims_e": 1.8954258620936577
+      },
+      "pfba_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 3.552713678800501e-14,
+        "max_bound_exceedance": 6.999144616929583e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      }
+    },
+    {
+      "name": "both_entries_off",
+      "reaction_knockouts": [
+        "DXPRIi",
+        "BF_HMGS"
+      ],
+      "growth_floor_per_h": 0.43850353305780354,
+      "status": "infeasible",
+      "limonene_export_mmol_gDW_h": null,
+      "growth_per_h": null,
+      "consistency": {
+        "status": "infeasible"
+      },
+      "FVA": null
+    },
+    {
+      "name": "LS_off",
+      "reaction_knockouts": [
+        "BF_LS"
+      ],
+      "growth_floor_per_h": 0.43850353305780354,
+      "status": "optimal",
+      "limonene_export_mmol_gDW_h": 0.0,
+      "growth_per_h": 0.43850353305780354,
+      "consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.1368683772161603e-13,
+        "max_bound_exceedance": 0.0,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "FVA": [
+        {
+          "reaction": "BF_ATOB",
+          "minimum": 0.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_HMGS",
+          "minimum": 0.0,
+          "maximum": 0.002095169880951021
+        },
+        {
+          "reaction": "BF_HMGR",
+          "minimum": 0.0,
+          "maximum": 0.002095169880950825
+        },
+        {
+          "reaction": "BF_MK",
+          "minimum": 0.0,
+          "maximum": 0.002095169880950825
+        },
+        {
+          "reaction": "BF_PMK",
+          "minimum": 0.0,
+          "maximum": 0.002095169880950825
+        },
+        {
+          "reaction": "BF_PMD",
+          "minimum": 0.0,
+          "maximum": 0.002095169880950825
+        },
+        {
+          "reaction": "BF_IDI",
+          "minimum": -1000.0,
+          "maximum": 1000.0
+        },
+        {
+          "reaction": "BF_GPPS",
+          "minimum": 0.0,
+          "maximum": 0.00024380796437772407
+        },
+        {
+          "reaction": "BF_LS",
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "reaction": "DXPRIi",
+          "minimum": 0.0,
+          "maximum": 0.002095146345075987
+        },
+        {
+          "reaction": "EX_bf_lims_e",
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      ],
+      "pathway_fluxes": {
+        "BF_ATOB": 0.15710222228508627,
+        "BF_HMGS": 0.0010475849404750057,
+        "BF_HMGR": 0.0010475849404750057,
+        "BF_MK": 0.0010475849404750054,
+        "BF_PMK": 0.0010475849404750052,
+        "BF_PMD": 0.0010475849404750052,
+        "BF_IDI": 0.00012190398219004598,
+        "BF_GPPS": 0.00012190398219006535,
+        "BF_LS": 0.0,
+        "DXPRIi": 0.0,
+        "EX_bf_lims_e": 0.0
+      },
+      "pfba_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.3500311979441904e-13,
+        "max_bound_exceedance": 1.399828923385917e-17,
+        "tolerance": 1e-07,
+        "passed": true
+      }
+    }
+  ],
+  "gene_case": {
+    "gene": "b3708",
+    "name": "tnaA",
+    "status": "optimal",
+    "before_bounds": {
+      "SERD_L": [
+        0.0,
+        1000.0
+      ],
+      "CYSDS": [
+        0.0,
+        1000.0
+      ],
+      "TRPAS2": [
+        -1000.0,
+        1000.0
+      ]
+    },
+    "after_bounds": {
+      "SERD_L": [
+        0.0,
+        1000.0
+      ],
+      "CYSDS": [
+        0.0,
+        1000.0
+      ],
+      "TRPAS2": [
+        0,
+        0
+      ]
+    },
+    "consistency": {
+      "status": "optimal",
+      "max_abs_Sv": 4.547473508864641e-13,
+      "max_bound_exceedance": 2.822334910063681e-15,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    "limonene_export_mmol_gDW_h": 1.9641709692486333,
+    "scope": "Reference model GPR intervention; no new measured genotype phenotype."
+  },
+  "unassessable_gene_case": {
+    "gene": "glvC/b3683",
+    "status": "absent_from_model_GPR_coverage",
+    "decision": "No fabricated reaction or quantitative phenotype."
+  },
+  "combined_pathway": {
+    "reaction": "6 accoa_c + 6 atp_c + 2 h2o_c + 4 nadph_c --> 6 adp_c + bf_lims_c + 2 co2_c + 6 coa_c + 4 nadp_c + 2 pi_c + 2 ppi_c",
+    "stoichiometry": {
+      "accoa_c": -6,
+      "coa_c": 6,
+      "h2o_c": -2,
+      "nadph_c": -4,
+      "nadp_c": 4,
+      "atp_c": -6,
+      "adp_c": 6,
+      "pi_c": 2,
+      "co2_c": 2,
+      "ppi_c": 2,
+      "bf_lims_c": 1
+    },
+    "mass_and_charge_balance": {},
+    "pathway_weights": {
+      "BF_ATOB": 2,
+      "BF_HMGS": 2,
+      "BF_HMGR": 2,
+      "BF_MK": 2,
+      "BF_PMK": 2,
+      "BF_PMD": 2,
+      "BF_IDI": 1,
+      "BF_GPPS": 1,
+      "BF_LS": 1
+    }
+  },
+  "native_host_attachment_metabolites": [
+    "aacoa_c",
+    "accoa_c",
+    "adp_c",
+    "atp_c",
+    "co2_c",
+    "coa_c",
+    "dmpp_c",
+    "grdp_c",
+    "h2o_c",
+    "h_c",
+    "ipdp_c",
+    "nadp_c",
+    "nadph_c",
+    "pi_c",
+    "ppi_c"
+  ],
+  "added_reaction_balance": {
+    "BF_ATOB": {},
+    "BF_HMGS": {},
+    "BF_HMGR": {},
+    "BF_MK": {},
+    "BF_PMK": {},
+    "BF_PMD": {},
+    "BF_IDI": {},
+    "BF_GPPS": {},
+    "BF_LS": {}
+  },
+  "provenance": {
+    "parent_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "parent_counts": [
+      2712,
+      1877,
+      1516
+    ],
+    "route_sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf",
+    "sources_sha256": "494eab88a19a4cf7fb4bc017f9e47be46124bd9e6926b5b4c79df6fa799feb1d",
+    "sequence_evidence": {
+      "source": "10.1021/acsomega.2c00483.s001, Note S1, page S8",
+      "translated_length": 543,
+      "coding_bases_including_stop": 1632,
+      "protein_sha256": "ff3ab0956eab286875d46bf01481b3d5f3f9582e117b6ffb1639720080e47934",
+      "reference": "PDB 2ONG, polymer entity 1, 4S-limonene synthase",
+      "matching_positions": 542,
+      "differences": [
+        {
+          "position_1based": 540,
+          "supplement": "A",
+          "PDB_2ONG": "E"
+        }
+      ],
+      "interpretation": "Sequence similarity supports a 4S-function representation. Variant activity, selectivity and assay enantiomer composition remain unmeasured here."
+    },
+    "scope": "Stoichiometric extension of the parent reference with the study's nine named pathway functions. Experimental uptake rates, induction-dependent capacities, expression burden and complete engineered genome remain unresolved.",
+    "unresolved": [
+      "Study-specific nutrient and oxygen uptake",
+      "Casamino-acid uptake composition",
+      "Inducer-to-enzyme capacities",
+      "Expression burden and toxicity",
+      "Complete engineered-genome changes",
+      "Flux-to-assay concentration bridge",
+      "Experimental thermodynamic and transport constraints"
+    ]
+  },
+  "base_model_mutation_check": "passed",
+  "FVA_scope": "90% of each condition maximum export, with the same absolute growth floor. Flux ranges are not statistical uncertainty.",
+  "constraints": {
+    "glucose_default_cap": 10,
+    "oxygen_default_cap": 1000,
+    "unit": "mmol/gDW/h",
+    "enzyme_bounds": "Technical bounds, not experimentally calibrated capacities"
+  },
+  "enzyme_thermodynamic_evidence": {
+    "reaction_stoichiometry": "Source-backed and balance checked",
+    "quantitative_activity": "unavailable for selected study",
+    "thermodynamics_under_culture_conditions": "unassessed",
+    "transport": "Explicit zero-energy cytoplasm-to-extracellular removal assumption, irreversible secretion and no product uptake. Dodecane partitioning, extraction recovery, toxicity and transporter capacity are unmodelled."
+  },
+  "independent_intervention_labels": "Unavailable for the represented construct/conditions; no empirical method-superiority comparison.",
+  "historical_parent_quality": {
+    "path": "results/m3_v1/parent_reference/assessment.json",
+    "sha256": "3034b8dfc64253bfcc2fe0c20f5875f225dd220863b61a604b135915b47b5be0",
+    "scope": "Inherited parent model limitations remain; balance of new route does not clear the parent network."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "verified_utc": "2026-12-30T14:17:48.289828+00:00",
+  "tasks": [
+    "M3.1",
+    "M3.3",
+    "M3.4"
+  ],
+  "scope": "Condition/measurement evidence audit and computational milestone closure with measured-validation gap",
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "64",
+    "time": "28.886",
+    "timestamp": "2026-12-30T19:46:37.708118+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "required_source_snapshots_verified": 5,
+  "canonical_run": "run_006",
+  "repeat_run": "run_007",
+  "repeat_audit_equal_excluding_timestamp": true,
+  "repeat_context_diagnostics_identical": true,
+  "repeat_medium_alignment_identical": true,
+  "all_seven_audit_manifests_verified": true,
+  "historical_scientific_artifacts_verified": 18,
+  "existing_pathway_model_manifest_verified": true,
+  "M4_prediction_rows_reproduced": 12,
+  "M4_final_access_attempts": 1,
+  "archived_runtime_compatible": true,
+  "empirical_uptake_ranges_assigned": false,
+  "enzyme_flux_caps_fitted": false,
+  "production_labels_rescaled": false,
+  "dependency_changes": false,
+  "external_messages_sent": false,
+  "user_input_required_for_audit": false,
+  "M3_completion_basis": "Existing roadmap criterion allowing documented evaluation gap. Experimental calibration and hybrid eligibility remain open.",
+  "commands": [
+    "uv sync --locked --all-groups",
+    "uv run --locked python -m bioforge.condition_audit --restore-sources",
+    "uv run --locked python -m bioforge.condition_audit --output results/m3_conditions_v1/run_006",
+    "uv run --locked python -m bioforge.condition_audit --output results/m3_conditions_v1/run_007",
+    "uv run --locked python -m pytest -q --junitxml=results/m3_conditions_v1/verified_regression_tests.xml"
+  ]
+}

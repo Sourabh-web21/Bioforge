@@ -41,6 +41,19 @@ class PredictionInput(BaseModel):
     model:Literal['trees','ridge','mean']='trees'
 
 class Workbench:
+    def production_metadata(self):
+        from bioforge.workflow import LEVELS
+        return dict(organism='E. coli MG1655-derived Marionette',product='Limonene',levels_uM=LEVELS,
+                    models=['trees','ridge','mean'],selected_model='trees',
+                    concentration_scope='Source assay concentration at 48 h; profile means, one construct and one study.',
+                    simulation_scope='Conditional parent-derived flux; not experimentally calibrated.',
+                    blocked=['Mechanistic concentration accuracy','Hybrid validation','Independent-study and prospective production validation'])
+    def production_tool(self,payload):
+        from bioforge.m5 import execute
+        with MODEL_LOCK:
+            executed=execute(payload)
+            result=dict(executed['result'],tool=executed['tool'],claims=executed['claims'],verification_scope=executed['verification_scope'],implementation_hashes=executed.get('implementation_hashes'))
+            return self.save('production_tool',{'tool':executed['tool'],'arguments':executed['arguments']},result)
     def __init__(self,run_directory=None):
         self.run_directory=pathlib.Path(run_directory) if run_directory else RUNS
         self.run_directory.mkdir(parents=True,exist_ok=True)
@@ -81,7 +94,7 @@ class Workbench:
             options={f:list(e['encode'].categories_[i]) for i,f in enumerate(FEATURES)}
             selected={'YKR097W':'PCK1','YLR354C':'TAL1','YPR074C':'TKL1','YAL038W':'CDC19','YGR240C':'PFK1'}
             genes=[dict(id=g,name=selected[g],reactions=len(m.genes.get_by_id(g).reactions)) for g in selected if g in m.genes]
-            return dict(organism='Saccharomyces cerevisiae',model='Study-supplied yeast 7.6',reactions=len(m.reactions),metabolites=len(m.metabolites),genes=len(m.genes),model_sha256=self._model_sha,promoter_options=options,promoter_genes=dict(zip(FEATURES,['PCK1','TAL1','TKL1','CDC19','PFK1'])),knockout_options=genes,selected_predictor=read(RESULTS/'frozen_training.json')['winner'],limits={'glucose':[0,20],'oxygen':[0,1000],'growth_fraction':[0,1]},default_inputs=SimulationInput().model_dump(),claim='Metabolic calculations and reporter predictions are separate tasks. No measured titer prediction is available.')
+            return dict(organism='Saccharomyces cerevisiae',model='Study-supplied yeast 7.6',reactions=len(m.reactions),metabolites=len(m.metabolites),genes=len(m.genes),model_sha256=self._model_sha,promoter_options=options,promoter_genes=dict(zip(FEATURES,['PCK1','TAL1','TKL1','CDC19','PFK1'])),knockout_options=genes,selected_predictor=read(RESULTS/'frozen_training.json')['winner'],limits={'glucose':[0,20],'oxygen':[0,1000],'growth_fraction':[0,1]},default_inputs=SimulationInput().model_dump(),claim='Metabolic calculations and reporter predictions are separate tasks. The E. coli limonene predictor is available in its separate study-specific workflow.')
     def simulation(self,payload):
         inputs=SimulationInput.model_validate(payload);start=time.perf_counter()
         with MODEL_LOCK:
@@ -175,7 +188,7 @@ def evidence():
         dict(title='Interactive scientific workbench',status='implemented',detail='Bounded inputs, live solver execution, 3D reaction map, verified checkpoints and immutable local runs.'),
         dict(title='Measured-pool iterative selection',status='executed',detail='Equal-budget development-pool replay; uncertainty selection did not outperform predicted-mean selection.'),
         dict(title='Three-source disagreement hypothesis',status='blocked by evidence',detail='Aligned independent production, pathway and flux labels are not established. Reporter and flux quantities cannot form a valid residual target.'),
-        dict(title='Titer and mechanistic hybrid training',status='ineligible with current data',detail='Only six selectively measured product designs. More repeats do not add independent designs.'),
+        dict(title='E. coli production prediction',status='evaluated within one study',detail='Mean, Ridge and Extra Trees evaluated on 12 held-out profiles. Hybrid prediction remains blocked on matched mechanistic constraints and assay interpretation.'),
         dict(title='Thermodynamic and enzyme constraints',status='not evaluated',detail='Condition-matched concentration, kinetic and enzyme-activity evidence is missing.'),
         dict(title='Independent AI reasoning and route benchmark',status='not evaluated',detail='Typed deterministic numerical verification works; independently rated biological claim and pathway labels are absent.'),
         dict(title='Prospective laboratory validation',status='not performed',detail='No physical experiment has been executed by this platform.'),

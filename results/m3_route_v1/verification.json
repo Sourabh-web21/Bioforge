@@ -1,0 +1,44 @@
+{
+  "verified_utc": "2026-12-30T13:48:21.639631+00:00",
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "61",
+    "time": "27.204",
+    "timestamp": "2026-12-30T19:14:49.545376+05:30",
+    "hostname": "LAPTOP-2OGU8S0G"
+  },
+  "source_files_verified": 7,
+  "publisher_pdf_md5_verified": true,
+  "canonical_run": "run_003",
+  "repeat_run": "run_004",
+  "model_semantic_sha256": "daf0053a86bd7ac6dc0613b9475105ac2756b9043d1fe46b519a745fb57d3570",
+  "repeat_model_fingerprint_equal": true,
+  "repeat_envelope_max_abs_difference": 0.0,
+  "all_four_artifact_manifests_verified": true,
+  "historical_scientific_artifacts_verified": 18,
+  "M4_checkpoint_predictions_reproduced": 12,
+  "M4_final_access_attempts": 1,
+  "archived_runtime_compatibility_verified": true,
+  "dependency_changes": false,
+  "completed_scope": "Nine-function stoichiometric pathway extension and conditional production feasibility",
+  "M3_status": "Partial, experimental uptake/activity/strain and assay bridge unresolved",
+  "sequence_difference": [
+    {
+      "position_1based": 540,
+      "supplement": "A",
+      "PDB_2ONG": "E"
+    }
+  ],
+  "diagnostic_history": "run_001 blocked DXPS and removed shared vitamin precursor supply. Subsequent controls block DXPRIi. Earlier artifact retained.",
+  "export_assumption": "Explicit zero-energy cytoplasm-to-extracellular removal assumption, irreversible secretion and no product uptake. Dodecane partitioning, extraction recovery, toxicity and transporter capacity are unmodelled.",
+  "commands": [
+    "uv sync --locked --all-groups",
+    "uv run --locked python -m bioforge.limonene restore-sources",
+    "uv run --locked python -m bioforge.limonene build --output results/m3_route_v1/run_003",
+    "uv run --locked python -m bioforge.limonene build --output results/m3_route_v1/run_004",
+    "uv run --locked python -m pytest -q --junitxml=results/m3_route_v1/final_regression_tests.xml"
+  ]
+}

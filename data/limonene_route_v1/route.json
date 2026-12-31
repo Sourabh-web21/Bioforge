@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "model_id": "iML1515_limonene_route_v1",
+  "parent_registry_id": "iML1515",
+  "scope": "Stoichiometric extension of the parent reference with the study's nine named pathway functions. Experimental uptake rates, induction-dependent capacities, expression burden and complete engineered genome remain unresolved.",
+  "flux_unit": "mmol/gDW/h",
+  "technical_upper_bound": 1000,
+  "direction_basis": "Forward biosynthesis for the added enzyme copies, with reversible IPP/DMAPP isomerization. These modelling directions do not establish thermodynamic feasibility under measured intracellular conditions.",
+  "protonation_basis": "KEGG compound connectivity and stereochemistry, with explicit deprotonation to agree with iML1515 charge conventions. Hydrogen removal equals the assigned negative charge for the five new non-zwitterionic compounds. Proton coefficients balance the resulting species.",
+  "new_metabolites": [
+    {"id": "bf_hmgcoa_c", "name": "(S)-3-hydroxy-3-methylglutaryl-CoA", "formula": "C27H39N7O20P3S", "charge": -5, "compartment": "c", "kegg": "C00356", "source_formula": "C27H44N7O20P3S"},
+    {"id": "bf_mev_R_c", "name": "(R)-mevalonate", "formula": "C6H11O4", "charge": -1, "compartment": "c", "kegg": "C00418", "source_formula": "C6H12O4"},
+    {"id": "bf_pmev_R_c", "name": "(R)-5-phosphomevalonate", "formula": "C6H10O7P", "charge": -3, "compartment": "c", "kegg": "C01107", "source_formula": "C6H13O7P"},
+    {"id": "bf_dpmev_R_c", "name": "(R)-5-diphosphomevalonate", "formula": "C6H10O10P2", "charge": -4, "compartment": "c", "kegg": "C01143", "source_formula": "C6H14O10P2"},
+    {"id": "bf_lims_c", "name": "(S)-limonene", "formula": "C10H16", "charge": 0, "compartment": "c", "kegg": "C00521", "source_formula": "C10H16"},
+    {"id": "bf_lims_e", "name": "(S)-limonene", "formula": "C10H16", "charge": 0, "compartment": "e", "kegg": "C00521", "source_formula": "C10H16"}
+  ],
+  "reactions": [
+    {"id": "BF_ATOB", "enzyme": "AtoB", "input_module": "Ara", "source_heading": "atob", "ec": "2.3.1.9", "kegg": "R00238", "bounds": [0, 1000], "stoichiometry": {"accoa_c": -2, "aacoa_c": 1, "coa_c": 1}, "native_overlap": "ACACT1r"},
+    {"id": "BF_HMGS", "enzyme": "HMGS", "input_module": "Cho", "source_heading": "hgms", "ec": "2.3.3.10", "kegg": "R01978", "bounds": [0, 1000], "stoichiometry": {"aacoa_c": -1, "accoa_c": -1, "h2o_c": -1, "bf_hmgcoa_c": 1, "coa_c": 1, "h_c": 1}},
+    {"id": "BF_HMGR", "enzyme": "HMGR (NADPH representation)", "input_module": "Cuma", "source_heading": "hmgr", "ec": "1.1.1.34", "kegg": "R02082", "bounds": [0, 1000], "stoichiometry": {"bf_hmgcoa_c": -1, "nadph_c": -2, "h_c": -2, "bf_mev_R_c": 1, "coa_c": 1, "nadp_c": 2}},
+    {"id": "BF_MK", "enzyme": "Mevalonate kinase", "input_module": "IPTG", "source_heading": "mk", "ec": "2.7.1.36", "kegg": "R02245", "bounds": [0, 1000], "stoichiometry": {"bf_mev_R_c": -1, "atp_c": -1, "bf_pmev_R_c": 1, "adp_c": 1, "h_c": 1}},
+    {"id": "BF_PMK", "enzyme": "Phosphomevalonate kinase", "input_module": "IPTG", "source_heading": "pmk", "ec": "2.7.4.2", "kegg": "R03245", "bounds": [0, 1000], "stoichiometry": {"bf_pmev_R_c": -1, "atp_c": -1, "bf_dpmev_R_c": 1, "adp_c": 1}},
+    {"id": "BF_PMD", "enzyme": "Diphosphomevalonate decarboxylase", "input_module": "IPTG", "source_heading": "pmd", "ec": "4.1.1.33", "kegg": "R01121", "bounds": [0, 1000], "stoichiometry": {"bf_dpmev_R_c": -1, "atp_c": -1, "ipdp_c": 1, "adp_c": 1, "pi_c": 1, "co2_c": 1}},
+    {"id": "BF_IDI", "enzyme": "Isopentenyl diphosphate isomerase", "input_module": "IPTG", "source_heading": "idi", "ec": "5.3.3.2", "kegg": "R01123", "bounds": [-1000, 1000], "stoichiometry": {"ipdp_c": -1, "dmpp_c": 1}, "native_overlap": "IPDDI"},
+    {"id": "BF_GPPS", "enzyme": "Truncated geranyl diphosphate synthase function", "input_module": "IPTG", "source_heading": "gpps", "ec": "2.5.1.1", "kegg": "R01658", "bounds": [0, 1000], "stoichiometry": {"ipdp_c": -1, "dmpp_c": -1, "grdp_c": 1, "ppi_c": 1}, "native_overlap": "DMATT"},
+    {"id": "BF_LS", "enzyme": "(4S)-limonene synthase", "input_module": "IPTG", "source_heading": "ls", "ec": "4.2.3.16", "kegg": "R02013", "bounds": [0, 1000], "stoichiometry": {"grdp_c": -1, "bf_lims_c": 1, "ppi_c": 1}}
+  ],
+  "export": {
+    "transport_id": "BF_LIMt",
+    "exchange_id": "EX_bf_lims_e",
+    "basis": "Explicit zero-energy cytoplasm-to-extracellular removal assumption, irreversible secretion and no product uptake. Dodecane partitioning, extraction recovery, toxicity and transporter capacity are unmodelled."
+  },
+  "cofactor_scope": "NADPH-dependent HMGR function is supported by the study pathway discussion and KEGG R02082. No donor-species or measured kinetic-capacity claim is assigned to the other construct enzymes.",
+  "gene_scope": "Added GPR identifiers label plasmid pathway functions only. They are not reference-genome locus tags. Native equivalent reactions remain present.",
+  "stereochemistry_scope": "Use the (4S) enzyme function as supported by the supplement sequence comparison to PDB 2ONG. The source assay column has no enantiomer assignment. Side products and quantitative enzyme selectivity are omitted.",
+  "unresolved": ["Study-specific nutrient and oxygen uptake", "Casamino-acid uptake composition", "Inducer-to-enzyme capacities", "Expression burden and toxicity", "Complete engineered-genome changes", "Flux-to-assay concentration bridge", "Experimental thermodynamic and transport constraints"]
+}

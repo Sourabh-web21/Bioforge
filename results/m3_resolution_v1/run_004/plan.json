@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "tasks": ["M3.1", "M3.3", "M3.4"],
+  "scope": "Resolve implementable M3 gaps while retaining explicit experimental dependencies. No fitting to the scored production cohort.",
+  "external_growth_assessment": {
+    "model": "iML1515, unchanged registered snapshot",
+    "source": "10.1002/bit.26446, Table 3, both wild-type MG1655 rows",
+    "source_path": "data/raw/m3_evidence_search_v1/MG1655_uptake.pdf",
+    "source_sha256": "e672f903d19da7a1d6ce6b62e5393fb0e8e518ca8ec153fd4112a083eb1e7ec0",
+    "observations_previously_seen": true,
+    "assessment_type": "Exploratory conditional maximum-growth comparison. Neither blinded nor verified independent of model construction.",
+    "selection": "Both and only unengineered MG1655 rows; no selection by resulting error.",
+    "observations": [
+      {"id": "MG1655_30C", "temperature_C": 30, "growth_per_h": 0.36, "growth_plus_minus": 0.01, "glucose_mmol_gDW_h": 4.36, "glucose_plus_minus": 0.27, "acetate_mol_mol_glucose": 0.34, "acetate_plus_minus": 0.00},
+      {"id": "MG1655_37C", "temperature_C": 37, "growth_per_h": 0.71, "growth_plus_minus": 0.01, "glucose_mmol_gDW_h": 7.62, "glucose_plus_minus": 0.08, "acetate_mol_mol_glucose": 0.34, "acetate_plus_minus": 0.04}
+    ],
+    "fixed_before_new_solves": {
+      "medium": "Registered inorganic/glucose medium; recipe rates remain unknown. No added organic carbon, no exact medium match claimed.",
+      "glucose": "Fix exchange to negative reported mean uptake. Sensitivity uses reported mean plus/minus, without confidence-interval interpretation.",
+      "oxygen_caps_mmol_gDW_h": [2, 5, 10, 20, 1000],
+      "central_oxygen_cap": 1000,
+      "acetate_variants": ["unconstrained", "fixed_to_reported_mean_yield_times_glucose"],
+      "other_exchanges": "Keep registered defaults; do not fit maintenance, biomass, oxygen or temperature effects.",
+      "objective": "Maximize registered core biomass; pFBA only for central optimum verification.",
+      "solver": "GLPK feasibility tolerance 1e-9; independent residual/bound acceptance remains 1e-7. Tightened after an initial low-oxygen solve failed the residual check; no acceptance tolerance relaxed.",
+      "target": "Growth per hour; do not fit to this target or choose a preferred scenario using it.",
+      "metrics": ["signed and absolute deviation per condition", "descriptive mean absolute deviation across two conditions"],
+      "joint_feasibility": "Separate diagnostic fixes reported growth, glucose and acetate at their means, then checks feasibility and oxygen FVA. Using growth as an input makes this a consistency check, not a prediction."
+    },
+    "limitations": ["Two aggregate condition means from one publication", "Model training/curation overlap not excluded", "No temperature-dependent enzyme or maintenance calibration", "Shake-flask oxygen uptake unavailable", "No raw replicate records", "Not the engineered Marionette production cohort", "Exact medium rates and all excretion rates unavailable"]
+  },
+  "strain_curation": {
+    "source": "10.1038/s41589-018-0168-3, Supplementary Table 8 and Figure 9",
+    "source_path": "data/raw/m3_conditions_v1/sensor_supplement.pdf",
+    "variant_model_id": "iML1515_limonene_marionette_evidence_v2",
+    "glvC": "Replacement documented. Map via checksum-verified assembly; absent from iML1515 GPR, so no invented reaction edit.",
+    "tnaA": "IS5A disruption documented in Marionette-Wild and parental strain. Represent as gene loss of function, an explicit functional assumption; apply native GPR logic.",
+    "other_variants": "Record source variants without assigning unsupported metabolic effects. No sequence-coordinate transfer across reference versions.",
+    "limitation": "Reference Marionette-Wild genotype, not resequencing of the actual production isolate. Regulatory burden, expression capacities and kinetic changes remain uncalibrated."
+  },
+  "measurement_bridge": {
+    "integration": "Exact integral of the product of separately piecewise-linear q(t), X(t) and V(t), with explicit product molecular weight.",
+    "required_inputs": ["formation rate time series in mmol/gDW/h", "matched biomass in gDW/L", "culture volume in L", "molecular weight in mg/mmol", "recovery fraction", "initial product mass and retained fraction", "overlay volume in L", "dilution factor", "culture reference volume and explicit reporting basis"],
+    "unknown_input_policy": "Reject missing, nonfinite and invalid physical inputs. No inferred original-study labels, fitted capacities or zero initial inventory.",
+    "verification": "Analytical mass examples and cross-checks only; synthetic examples are not experimental validation."
+  },
+  "full_m3_completion": {
+    "required": ["condition_matched_strain_and_constraints", "design_specific_activity_mapping", "identified_measurement_bridge", "measured_mechanistic_accuracy"],
+    "policy": "All four require compatible evidence for the selected production task. External references and synthetic tests cannot substitute. Earlier scoped computational completion is retained historically.",
+    "hybrid": "Still requires a fresh eligible evaluation plan because the original final cohort was already scored."
+  },
+  "resources": {"hardware": "Local CPU", "paid_services": false, "new_dependencies": false, "expected_runtime": "A few minutes for assessment and regression checks"}
+}

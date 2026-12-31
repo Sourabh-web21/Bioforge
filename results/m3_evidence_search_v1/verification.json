@@ -1,0 +1,40 @@
+{
+  "verified_utc": "2026-12-30T19:05:15.220915+00:00",
+  "source_files_verified": 16,
+  "growth_publisher_md5_verified": true,
+  "growth_series": 12,
+  "growth_observations": 876,
+  "time_points_per_series": 73,
+  "time_spacing_minutes": 20,
+  "canonical_run": "run_001",
+  "repeat_run": "run_002",
+  "repeat_inspection_equal_except_timestamp": true,
+  "repeat_extracted_growth_identical": true,
+  "overwrite_protection_verified": true,
+  "uptake_table_visual_check": "Primary PDF page 5, Table 3",
+  "copasi_commit": "5c2d78c73c6821859e33264bc48e76fdf0420f7d",
+  "copasi_species": 55,
+  "copasi_reactions": 56,
+  "fetched_history_commits_checked": 9,
+  "referenced_fitting_file_in_snapshot_or_fetched_history": false,
+  "original_artifact_hashes_verified": 18,
+  "pathway_model_manifest_verified": true,
+  "M4_predictions_reproduced": 12,
+  "M4_final_access_attempts": 1,
+  "new_parameter_fitting": false,
+  "parameter_transfer": false,
+  "dependency_changes": false,
+  "external_messages_sent": false,
+  "validation_scope": "Source integrity, workbook structure, data units/time grid and reproducible extraction. This establishes acquired evidence and computational consistency only. No new model-accuracy experiment or full regression suite was run for this source-only inspection.",
+  "known_limits": [
+    "Exact Marionette calibration unlocated in checked sources",
+    "External study conditions differ",
+    "Related model raw fitting file missing",
+    "Repository and search indexes may be incomplete",
+    "Raw growth dataset metadata license fields null"
+  ],
+  "commands": [
+    "uv run --locked python -m scripts.inspect_m3_sources --output results/m3_evidence_search_v1/run_001",
+    "uv run --locked python -m scripts.inspect_m3_sources --output results/m3_evidence_search_v1/run_002"
+  ]
+}

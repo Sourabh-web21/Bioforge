@@ -1,0 +1,1800 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-30T19:29:06.819208+00:00",
+  "python": "3.14.0",
+  "plan_sha256": "6f83de953aa50adb1abc3e642c4c163f694a4a05e1eb2c0b21979583121219cb",
+  "lock_sha256": "8fbda9389c05db448869971f289dd9697b0ad66d1479c5e05c4709bcd1b63bb8",
+  "code_hashes": {
+    "bioforge/m3_validation/__init__.py": "e855fd5cfbe0c5539eb337c8d57aff2948d78f990c87bf4a93c2174055ab865d",
+    "bioforge/m3_validation/__main__.py": "92f9d707905bb842d273ba7482a3cd2253259b3ceb8cab59f33e7aaa712a947f",
+    "bioforge/m3_validation/execution.py": "94f2129794d91cd6678955f4a95ad568ae3ad88b2d0e6815e154213f5560f0e0",
+    "bioforge/m3_validation/strain.py": "34ec5b347c9590d3616bb328a620bedcbc37b70f39ecb742bef0af35eddf962f"
+  },
+  "external_growth": {
+    "central_comparisons": [
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.36781670938779415,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.007816709387794163,
+        "absolute_deviation_per_h": 0.007816709387794163,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 3.552713678800501e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.277885431518143,
+        "pfba_consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 3.552713678800501e-14,
+          "max_bound_exceedance": 9.33822346529878e-14,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "pfba_growth_per_h": 0.36781670938779437
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.33157070115525794,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.028429298844742046,
+        "absolute_deviation_per_h": 0.028429298844742046,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.0480505352461478e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.878167279913214,
+        "pfba_consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.2789769243681803e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "pfba_growth_per_h": 0.3315707011552576
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6621302637189533,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.047869736281046626,
+        "absolute_deviation_per_h": 0.047869736281046626,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 4.263256414560601e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 17.129594944322093,
+        "pfba_consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 4.689582056016661e-13,
+          "max_bound_exceedance": 1.905760864775884e-12,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "pfba_growth_per_h": 0.6621302637189496
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.5987828823584372,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.11121711764156272,
+        "absolute_deviation_per_h": 0.11121711764156272,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 8.526512829121202e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.683298541746467,
+        "pfba_consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.842170943040401e-14,
+          "max_bound_exceedance": 3.0048738873490514e-12,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "pfba_growth_per_h": 0.5987828823584368
+      }
+    ],
+    "descriptive_summaries": [
+      {
+        "variant": "unconstrained",
+        "conditions": 2,
+        "mean_absolute_deviation_per_h": 0.027843222834420395,
+        "interpretation": "Descriptive comparison of two published condition means; no independent accuracy or uncertainty claim."
+      },
+      {
+        "variant": "fixed_to_reported_mean_yield_times_glucose",
+        "conditions": 2,
+        "mean_absolute_deviation_per_h": 0.06982320824315238,
+        "interpretation": "Descriptive comparison of two published condition means; no independent accuracy or uncertainty claim."
+      }
+    ],
+    "sensitivity_scenarios": [
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.1075432832841686,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.25245671671583136,
+        "absolute_deviation_per_h": 0.25245671671583136,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.105427357601002e-15,
+          "max_bound_exceedance": 3.667002385571077e-18,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.2139058818476329,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.1460941181523671,
+        "absolute_deviation_per_h": 0.1460941181523671,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.394884621840902e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.34344104691251354,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.01655895308748645,
+        "absolute_deviation_per_h": 0.01655895308748645,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 3.552713678800501e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 9.710412557758273
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.34344104691251914,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.016558953087480843,
+        "absolute_deviation_per_h": 0.016558953087480843,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.237055564881302e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 9.710412557758268
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.34344104691251914,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.016558953087480843,
+        "absolute_deviation_per_h": 0.016558953087480843,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.237055564881302e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 9.710412557758332
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.11341402458759096,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.246585975412409,
+        "absolute_deviation_per_h": 0.246585975412409,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.237055564881302e-14,
+          "max_bound_exceedance": 4.595130103476644e-16,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.2207246053539832,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.1392753946460168,
+        "absolute_deviation_per_h": 0.1392753946460168,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.4868995751603507e-14,
+          "max_bound_exceedance": 1.3604576750096598e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3606222074455942,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.0006222074455942139,
+        "absolute_deviation_per_h": 0.0006222074455942139,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.394884621840902e-14,
+          "max_bound_exceedance": 3.423024595474131e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3678167093877924,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.007816709387792387,
+        "absolute_deviation_per_h": 0.007816709387792387,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 5.639932965095795e-14,
+          "max_bound_exceedance": 3.1068308178981072e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.277885431518145
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.36781670938779415,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.007816709387794163,
+        "absolute_deviation_per_h": 0.007816709387794163,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 3.552713678800501e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.277885431518143
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.11928476589100971,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.24071523410899026,
+        "absolute_deviation_per_h": 0.24071523410899026,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.460698725481052e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.22754332886035128,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.1324566711396487,
+        "absolute_deviation_per_h": 0.1324566711396487,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.1316282072803006e-14,
+          "max_bound_exceedance": 8.423746119386328e-19,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3703030731558691,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.010303073155869091,
+        "absolute_deviation_per_h": 0.010303073155869091,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 4.938272013532696e-13,
+          "max_bound_exceedance": 8.715200052455824e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.392192371863079,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.032192371863078995,
+        "absolute_deviation_per_h": 0.032192371863078995,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.394884621840902e-14,
+          "max_bound_exceedance": 9.135310602099613e-20,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.845358305277937
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3921923718630689,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": 0.03219237186306889,
+        "absolute_deviation_per_h": 0.03219237186306889,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.4033219031261979e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.845358305278069
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.09084418105846684,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.2691558189415332,
+        "absolute_deviation_per_h": 0.2691558189415332,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 3.197442310920451e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.19357894659417826,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.16642105340582172,
+        "absolute_deviation_per_h": 0.16642105340582172,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.815970093361102e-14,
+          "max_bound_exceedance": 1.8390576169917562e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.30943963093290905,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.05056036906709094,
+        "absolute_deviation_per_h": 0.05056036906709094,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.394884621840902e-14,
+          "max_bound_exceedance": 2.9774272400145226e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.397374199945347
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.30943963093290755,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.05056036906709244,
+        "absolute_deviation_per_h": 0.05056036906709244,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.0658141036401503e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.397374199945318
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.09,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.30943963093290755,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.05056036906709244,
+        "absolute_deviation_per_h": 0.05056036906709244,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 5.861977570020827e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.397374199945375
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.09615861054956105,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.26384138945043895,
+        "absolute_deviation_per_h": 0.26384138945043895,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 3.375077994860476e-14,
+          "max_bound_exceedance": 1.431376510254561e-16,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.19931316074336625,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.16068683925663374,
+        "absolute_deviation_per_h": 0.16068683925663374,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.4210854715202004e-14,
+          "max_bound_exceedance": 1.8390576169917562e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3315707011552562,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.028429298844743767,
+        "absolute_deviation_per_h": 0.028429298844743767,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 4.618527782440651e-14,
+          "max_bound_exceedance": 3.187447927662635e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.878167279913157
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.33157070115525794,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.028429298844742046,
+        "absolute_deviation_per_h": 0.028429298844742046,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.4210854715202004e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.878167279913109
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.36,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.33157070115525794,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.028429298844742046,
+        "absolute_deviation_per_h": 0.028429298844742046,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.0480505352461478e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 8.878167279913214
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.10147304004064579,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.2585269599593542,
+        "absolute_deviation_per_h": 0.2585269599593542,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 8.348877145181177e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.20504737489257155,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.15495262510742844,
+        "absolute_deviation_per_h": 0.15495262510742844,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 8.526512829121202e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3537017713775996,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.00629822862240037,
+        "absolute_deviation_per_h": 0.00629822862240037,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.947598300641403e-14,
+          "max_bound_exceedance": 9.96026788366531e-19,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 9.358960359880871
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3537017713776054,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.006298228622394597,
+        "absolute_deviation_per_h": 0.006298228622394597,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.1316282072803006e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 9.358960359880905
+      },
+      {
+        "condition": "MG1655_30C",
+        "temperature_C": 30,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 4.630000000000001,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3537017713776054,
+        "measured_growth_per_h": 0.36,
+        "signed_deviation_per_h": -0.006298228622394597,
+        "absolute_deviation_per_h": 0.006298228622394597,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.4921397450962104e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 9.358960359881053
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.18255831105011497,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.527441688949885,
+        "absolute_deviation_per_h": 0.527441688949885,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.829538809865446e-13,
+          "max_bound_exceedance": 4.729960181315213e-14,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.29997313711855517,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.4100268628814448,
+        "absolute_deviation_per_h": 0.4100268628814448,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.460698725481052e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.4693975589068833,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.24060244109311668,
+        "absolute_deviation_per_h": 0.24060244109311668,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 5.684341886080802e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6549078452077665,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.055092154792233505,
+        "absolute_deviation_per_h": 0.055092154792233505,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.105427357601002e-14,
+          "max_bound_exceedance": 1.6928728971138146e-16,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 16.961454833578447
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6549078452077562,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.05509215479224372,
+        "absolute_deviation_per_h": 0.05509215479224372,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.750155989720952e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 16.9614548335785
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.184297789954839,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.5257022100451609,
+        "absolute_deviation_per_h": 0.5257022100451609,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.0480505352461478e-13,
+          "max_bound_exceedance": 3.299723053873627e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3017126160232766,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.4082873839767234,
+        "absolute_deviation_per_h": 0.4082873839767234,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.7763568394002505e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.4714179214272975,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.23858207857270247,
+        "absolute_deviation_per_h": 0.23858207857270247,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 8.384404281969182e-13,
+          "max_bound_exceedance": 1.6092791463660952e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6621302637189527,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.04786973628104729,
+        "absolute_deviation_per_h": 0.04786973628104729,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 4.263256414560601e-14,
+          "max_bound_exceedance": 4.940976217994925e-16,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 17.12959494432211
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6621302637189533,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.047869736281046626,
+        "absolute_deviation_per_h": 0.047869736281046626,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 4.263256414560601e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 17.129594944322093
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.18603726885955857,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.5239627311404413,
+        "absolute_deviation_per_h": 0.5239627311404413,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.794564910705958e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.3034520949279914,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.40654790507200855,
+        "absolute_deviation_per_h": 0.40654790507200855,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.842170943040401e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.47343828394768134,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.23656171605231863,
+        "absolute_deviation_per_h": 0.23656171605231863,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 6.394884621840902e-14,
+          "max_bound_exceedance": 6.377778881134244e-16,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6693526822301392,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.04064731776986075,
+        "absolute_deviation_per_h": 0.04064731776986075,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.105427357601002e-14,
+          "max_bound_exceedance": 6.443339410965705e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 17.29773505506575
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "unconstrained",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.669352682230151,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.04064731776984898,
+        "absolute_deviation_per_h": 0.04064731776984898,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.947598300641403e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 17.2977350550658
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.15875078011133334,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.5512492198886666,
+        "absolute_deviation_per_h": 0.5512492198886666,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.4210854715202004e-14,
+          "max_bound_exceedance": 3.6328076049205834e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.2668494607227312,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.4431505392772688,
+        "absolute_deviation_per_h": 0.4431505392772688,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.1013412404281553e-13,
+          "max_bound_exceedance": 1.8390576169917562e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.43737218481327106,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.2726278151867289,
+        "absolute_deviation_per_h": 0.2726278151867289,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.105427357601002e-14,
+          "max_bound_exceedance": 3.6781152339835125e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.5922255282185015,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.11777447178149847,
+        "absolute_deviation_per_h": 0.11777447178149847,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.7763568394002505e-13,
+          "max_bound_exceedance": 4.969824126228077e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.54084133286719
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": -1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.54,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.5922255282184721,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.11777447178152789,
+        "absolute_deviation_per_h": 0.11777447178152789,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.237055564881302e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.540841332867103
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.16032542588648724,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.5496745741135127,
+        "absolute_deviation_per_h": 0.5496745741135127,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.1501910535116622e-13,
+          "max_bound_exceedance": 6.380411460814781e-14,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.26854848713729107,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.4414515128627089,
+        "absolute_deviation_per_h": 0.4414515128627089,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.1316282072803006e-14,
+          "max_bound_exceedance": 1.8608687425372784e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.4390712112278504,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.27092878877214954,
+        "absolute_deviation_per_h": 0.27092878877214954,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 7.815970093361102e-14,
+          "max_bound_exceedance": 3.6781152339835125e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.5987828823584296,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.11121711764157038,
+        "absolute_deviation_per_h": 0.11121711764157038,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.237055564881302e-14,
+          "max_bound_exceedance": 5.031921145233242e-15,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.68329854174651
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 0,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.62,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.5987828823584372,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.11121711764156272,
+        "absolute_deviation_per_h": 0.11121711764156272,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 8.526512829121202e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.683298541746467
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 2,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.16190007166158002,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.5480999283384199,
+        "absolute_deviation_per_h": 0.5480999283384199,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 5.200284647344233e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 2.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 5,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.27024751355186766,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.4397524864481323,
+        "absolute_deviation_per_h": 0.4397524864481323,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.7763568394002505e-14,
+          "max_bound_exceedance": 2.415985579710769e-16,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 5.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 10,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.44077023764242096,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.269229762357579,
+        "absolute_deviation_per_h": 0.269229762357579,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 2.842170943040401e-14,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 10.0
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 20,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6053402364983858,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.10465976350161421,
+        "absolute_deviation_per_h": 0.10465976350161421,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 9.237055564881302e-14,
+          "max_bound_exceedance": 9.616810370435473e-19,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.825755750625778
+      },
+      {
+        "condition": "MG1655_37C",
+        "temperature_C": 37,
+        "acetate_variant": "fixed_to_reported_mean_yield_times_glucose",
+        "glucose_offset_reported_plus_minus": 1,
+        "fixed_glucose_uptake_mmol_gDW_h": 7.7,
+        "oxygen_cap_mmol_gDW_h": 1000,
+        "status": "optimal",
+        "maximum_growth_per_h": 0.6053402364983509,
+        "measured_growth_per_h": 0.71,
+        "signed_deviation_per_h": -0.10465976350164907,
+        "absolute_deviation_per_h": 0.10465976350164907,
+        "consistency": {
+          "status": "optimal",
+          "max_abs_Sv": 1.2079226507921703e-13,
+          "max_bound_exceedance": 0.0,
+          "tolerance": 1e-07,
+          "passed": true
+        },
+        "actual_oxygen_uptake_mmol_gDW_h": 14.82575575062583
+      }
+    ],
+    "joint_feasibility_diagnostics": [
+      {
+        "condition": "MG1655_30C",
+        "status": "infeasible",
+        "scope": "Joint feasibility with measured growth as a fixed input; not prediction accuracy.",
+        "consistency": {
+          "status": "infeasible"
+        }
+      },
+      {
+        "condition": "MG1655_37C",
+        "status": "infeasible",
+        "scope": "Joint feasibility with measured growth as a fixed input; not prediction accuracy.",
+        "consistency": {
+          "status": "infeasible"
+        }
+      }
+    ],
+    "model_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "baseline_medium": {
+      "kind": "published model default, not experimental medium",
+      "unit": "mmol/gDW/h",
+      "uptake_caps": {
+        "EX_ca2_e": 1000.0,
+        "EX_cl_e": 1000.0,
+        "EX_co2_e": 1000.0,
+        "EX_cobalt2_e": 1000.0,
+        "EX_cu2_e": 1000.0,
+        "EX_fe2_e": 1000.0,
+        "EX_fe3_e": 1000.0,
+        "EX_glc__D_e": 10.0,
+        "EX_h2o_e": 1000.0,
+        "EX_h_e": 1000.0,
+        "EX_k_e": 1000.0,
+        "EX_mg2_e": 1000.0,
+        "EX_mn2_e": 1000.0,
+        "EX_mobd_e": 1000.0,
+        "EX_na1_e": 1000.0,
+        "EX_nh4_e": 1000.0,
+        "EX_ni2_e": 1000.0,
+        "EX_o2_e": 1000.0,
+        "EX_pi_e": 1000.0,
+        "EX_sel_e": 1000.0,
+        "EX_slnt_e": 1000.0,
+        "EX_so4_e": 1000.0,
+        "EX_tungs_e": 1000.0,
+        "EX_zn2_e": 1000.0
+      }
+    },
+    "plan": {
+      "model": "iML1515, unchanged registered snapshot",
+      "source": "10.1002/bit.26446, Table 3, both wild-type MG1655 rows",
+      "source_path": "data/raw/m3_evidence_search_v1/MG1655_uptake.pdf",
+      "source_sha256": "e672f903d19da7a1d6ce6b62e5393fb0e8e518ca8ec153fd4112a083eb1e7ec0",
+      "observations_previously_seen": true,
+      "assessment_type": "Exploratory conditional maximum-growth comparison. Neither blinded nor verified independent of model construction.",
+      "selection": "Both and only unengineered MG1655 rows; no selection by resulting error.",
+      "observations": [
+        {
+          "id": "MG1655_30C",
+          "temperature_C": 30,
+          "growth_per_h": 0.36,
+          "growth_plus_minus": 0.01,
+          "glucose_mmol_gDW_h": 4.36,
+          "glucose_plus_minus": 0.27,
+          "acetate_mol_mol_glucose": 0.34,
+          "acetate_plus_minus": 0.0
+        },
+        {
+          "id": "MG1655_37C",
+          "temperature_C": 37,
+          "growth_per_h": 0.71,
+          "growth_plus_minus": 0.01,
+          "glucose_mmol_gDW_h": 7.62,
+          "glucose_plus_minus": 0.08,
+          "acetate_mol_mol_glucose": 0.34,
+          "acetate_plus_minus": 0.04
+        }
+      ],
+      "fixed_before_new_solves": {
+        "medium": "Registered inorganic/glucose medium; recipe rates remain unknown. No added organic carbon, no exact medium match claimed.",
+        "glucose": "Fix exchange to negative reported mean uptake. Sensitivity uses reported mean plus/minus, without confidence-interval interpretation.",
+        "oxygen_caps_mmol_gDW_h": [
+          2,
+          5,
+          10,
+          20,
+          1000
+        ],
+        "central_oxygen_cap": 1000,
+        "acetate_variants": [
+          "unconstrained",
+          "fixed_to_reported_mean_yield_times_glucose"
+        ],
+        "other_exchanges": "Keep registered defaults; do not fit maintenance, biomass, oxygen or temperature effects.",
+        "objective": "Maximize registered core biomass; pFBA only for central optimum verification.",
+        "solver": "GLPK feasibility tolerance 1e-9; independent residual/bound acceptance remains 1e-7. Tightened after an initial low-oxygen solve failed the residual check; no acceptance tolerance relaxed.",
+        "target": "Growth per hour; do not fit to this target or choose a preferred scenario using it.",
+        "metrics": [
+          "signed and absolute deviation per condition",
+          "descriptive mean absolute deviation across two conditions"
+        ],
+        "joint_feasibility": "Separate diagnostic fixes reported growth, glucose and acetate at their means, then checks feasibility and oxygen FVA. Using growth as an input makes this a consistency check, not a prediction."
+      },
+      "limitations": [
+        "Two aggregate condition means from one publication",
+        "Model training/curation overlap not excluded",
+        "No temperature-dependent enzyme or maintenance calibration",
+        "Shake-flask oxygen uptake unavailable",
+        "No raw replicate records",
+        "Not the engineered Marionette production cohort",
+        "Exact medium rates and all excretion rates unavailable"
+      ]
+    },
+    "model_mutation_check": "passed",
+    "fitted_parameters": false,
+    "calibrates_Marionette_production": false
+  },
+  "strain_curation": {
+    "model_id": "iML1515_limonene_marionette_evidence_v2",
+    "source_sha256": "37adcb51414cfa0ea869869647bb7f1f0c55bb87896c3bdfed5a3d48c0e68ad2",
+    "evidence": {
+      "source": "10.1038/s41589-018-0168-3, Supplementary Table 8 and Figure 9",
+      "source_path": "data/raw/m3_conditions_v1/sensor_supplement.pdf",
+      "variant_model_id": "iML1515_limonene_marionette_evidence_v2",
+      "glvC": "Replacement documented. Map via checksum-verified assembly; absent from iML1515 GPR, so no invented reaction edit.",
+      "tnaA": "IS5A disruption documented in Marionette-Wild and parental strain. Represent as gene loss of function, an explicit functional assumption; apply native GPR logic.",
+      "other_variants": "Record source variants without assigning unsupported metabolic effects. No sequence-coordinate transfer across reference versions.",
+      "limitation": "Reference Marionette-Wild genotype, not resequencing of the actual production isolate. Regulatory burden, expression capacities and kinetic changes remain uncalibrated."
+    },
+    "gene_mappings": {
+      "glvC": "b3683",
+      "tnaA": "b3708"
+    },
+    "tnaA_GPR_reactions": [
+      "CYSDS",
+      "SERD_L",
+      "TRPAS2"
+    ],
+    "reaction_bound_changes": [
+      {
+        "reaction": "TRPAS2",
+        "before_bounds": [
+          -1000.0,
+          1000.0
+        ],
+        "after_bounds": [
+          0,
+          0
+        ]
+      }
+    ],
+    "glvC": "Replacement source-supported; absent from model GPR coverage, no fabricated reaction edit.",
+    "ylbE": "Source notes correction of likely reference frameshift; no unsupported knockout.",
+    "fliK": "V359I reported, no calibrated metabolic effect assigned.",
+    "reference_coordinates": "Source coordinate values are not transferred to the newer assembly.",
+    "scope": "Conditional reference-genotype derivative. Actual production isolate and regulatory burden remain unverified.",
+    "parent_route_provenance": {
+      "parent_sha256": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+      "parent_counts": [
+        2712,
+        1877,
+        1516
+      ],
+      "route_sha256": "32539f38f881b0b2643986bf788d95fa6b543aed9c63caa1cf4a32ec739d9bcf",
+      "sources_sha256": "494eab88a19a4cf7fb4bc017f9e47be46124bd9e6926b5b4c79df6fa799feb1d",
+      "sequence_evidence": {
+        "source": "10.1021/acsomega.2c00483.s001, Note S1, page S8",
+        "translated_length": 543,
+        "coding_bases_including_stop": 1632,
+        "protein_sha256": "ff3ab0956eab286875d46bf01481b3d5f3f9582e117b6ffb1639720080e47934",
+        "reference": "PDB 2ONG, polymer entity 1, 4S-limonene synthase",
+        "matching_positions": 542,
+        "differences": [
+          {
+            "position_1based": 540,
+            "supplement": "A",
+            "PDB_2ONG": "E"
+          }
+        ],
+        "interpretation": "Sequence similarity supports a 4S-function representation. Variant activity, selectivity and assay enantiomer composition remain unmeasured here."
+      },
+      "scope": "Stoichiometric extension of the parent reference with the study's nine named pathway functions. Experimental uptake rates, induction-dependent capacities, expression burden and complete engineered genome remain unresolved.",
+      "unresolved": [
+        "Study-specific nutrient and oxygen uptake",
+        "Casamino-acid uptake composition",
+        "Inducer-to-enzyme capacities",
+        "Expression burden and toxicity",
+        "Complete engineered-genome changes",
+        "Flux-to-assay concentration bridge",
+        "Experimental thermodynamic and transport constraints"
+      ]
+    }
+  },
+  "strain_scenarios": {
+    "reference": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": false,
+        "parsimonious": true
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8767727186117834,
+      "required_growth": 0.4383863593058917,
+      "production_status": "optimal",
+      "limonene_export": 1.9646745579159441,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 2.4709884879601952e-15,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.4383863593058917,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 4.263256414560601e-14,
+        "max_bound_exceedance": 2.3191533689050756e-13,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.0,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.421294114654912,
+        "BF_HMGS": 3.4212941146549123,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.9646745579159441,
+        "BF_MK": 3.4212941146549123,
+        "BF_PMD": 3.421294114654912,
+        "BF_PMK": 3.421294114654912
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.5091023061893584
+    },
+    "MVA_only": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {},
+        "disable_mep": true,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8767727186117674,
+      "required_growth": 0.4383863593058837,
+      "production_status": "optimal",
+      "limonene_export": 1.960985410769714,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.4210854715202004e-13,
+        "max_bound_exceedance": 1.8719221816765383e-14,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.4383863593058837,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 8.526512829121202e-14,
+        "max_bound_exceedance": 7.575771856612305e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 4.079031064101587,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 3.92301812655181,
+        "BF_HMGS": 3.92301812655181,
+        "BF_IDI": 0.0,
+        "BF_LS": 1.960985410769714,
+        "BF_MK": 3.9230181265518103,
+        "BF_PMD": 3.923018126551809,
+        "BF_PMK": 3.9230181265518094
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    },
+    "LS_off": {
+      "request": {
+        "growth_fraction": 0.5,
+        "glucose_cap": null,
+        "oxygen_cap": null,
+        "enzyme_caps": {
+          "BF_LS": 0.0
+        },
+        "disable_mep": false,
+        "parsimonious": false
+      },
+      "unit": "mmol/gDW/h",
+      "growth_unit": "1/h",
+      "growth_status": "optimal",
+      "maximum_growth": 0.8767727186117591,
+      "required_growth": 0.43838635930587955,
+      "production_status": "optimal",
+      "limonene_export": 0.0,
+      "scope": "Conditional stoichiometric flux scenario. Measured production accuracy remains unassessed.",
+      "growth_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 7.105427357601002e-14,
+        "max_bound_exceedance": 1.977068964947062e-16,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "growth": 0.8767727186117866,
+      "numerical_consistency": {
+        "status": "optimal",
+        "max_abs_Sv": 1.7053025658242404e-13,
+        "max_bound_exceedance": 7.575771856612305e-18,
+        "tolerance": 1e-07,
+        "passed": true
+      },
+      "pathway_fluxes": {
+        "BF_ATOB": 0.3141204851243261,
+        "BF_GPPS": 0.0,
+        "BF_HMGR": 0.002094610024763468,
+        "BF_HMGS": 0.002094610024763468,
+        "BF_IDI": 0.0,
+        "BF_LS": 0.0,
+        "BF_MK": 0.002094610024763468,
+        "BF_PMD": 0.002094610024763468,
+        "BF_PMK": 0.002094610024763468
+      },
+      "native_MEP_entry_reaction": "DXPRIi",
+      "native_MEP_entry_flux": 0.0
+    }
+  },
+  "measurement_example": {
+    "kind": "synthetic dimensional example, not experimental evidence",
+    "time_h": [
+      0,
+      2
+    ],
+    "formation_mmol_gDW_h": [
+      1,
+      3
+    ],
+    "biomass_gDW_L": [
+      2,
+      4
+    ],
+    "culture_volume_L": [
+      0.01,
+      0.01
+    ],
+    "molecular_weight_mg_mmol": 136.24,
+    "formed_product_mg": 17.257066666666667,
+    "assay_inputs": {
+      "new_product_recovery_fraction": 0.8,
+      "initial_product_mg": 0.2,
+      "initial_product_retained_fraction": 0.5,
+      "overlay_volume_L": 0.002,
+      "dilution_factor": 10,
+      "culture_reference_volume_L": 0.01,
+      "reporting_basis": "vial"
+    },
+    "result": {
+      "recovered_product_mg": 13.905653333333333,
+      "concentrations_mg_L": {
+        "overlay": 6952.826666666667,
+        "vial": 695.2826666666667,
+        "recovered_culture_equivalent": 1390.5653333333332
+      },
+      "reporting_basis": "vial",
+      "conditional_concentration_mg_L": 695.2826666666667,
+      "scope": "Conditional mass balance with supplied inputs; original-study reporting basis remains unconfirmed."
+    }
+  },
+  "completion": {
+    "computational_baseline": "verified",
+    "measurement_calculation_implementation": "verified with analytical examples; empirical inputs missing",
+    "external_growth_comparison": "executed exploratory conditional comparison",
+    "condition_matched_strain_and_constraints": false,
+    "design_specific_activity_mapping": false,
+    "identified_measurement_bridge": false,
+    "measured_mechanistic_accuracy": false,
+    "full_selected_task_M3_complete": false,
+    "hybrid_eligible": false,
+    "reason": "Original-cohort uptake/activity/biomass and assay reporting/recovery remain unavailable; external checks do not fill these inputs."
+  },
+  "production_labels_used": false,
+  "new_final_scoring": false,
+  "external_messages_sent": false
+}

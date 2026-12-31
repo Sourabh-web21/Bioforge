@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "recorded_date": "2026-12-30",
+  "benchmark_id": "ecoli_marionette_limonene_v1",
+  "features": ["Ara", "Cho", "Cuma", "IPTG"],
+  "target": "target_mg_L",
+  "unit": "mg/L as reported by the source assay",
+  "seed": 1729,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "selection_metric": "equal-profile MAE",
+  "selection_rule": "Lowest pooled nested out-of-fold MAE. Exact ties follow model order mean, ridge, trees. No selection using calibration or final labels.",
+  "models": {
+    "mean": {},
+    "ridge": {"alpha": [0.01, 0.1, 1.0, 10.0, 100.0]},
+    "trees": {"n_estimators": 128, "min_samples_leaf": [1, 3, 5], "max_features": [1.0]}
+  },
+  "preprocessing": "Ridge uses StandardScaler fitted inside each training fold. Trees and mean use raw numeric micromolar inputs. No derived, post-treatment or mechanistic features.",
+  "calibration": "Independent 12-profile calibration partition. Absolute residual split conformal at 80%, rank ceil((n+1)*0.8). No prediction or interval clipping.",
+  "final_test": "Freeze checkpoints, calibration, selection and predictions before scoring. Report every model. No post-score tuning on this benchmark.",
+  "hybrid": "Ineligible in this version. Parent-reference model has no registered limonene objective or justified inducer-to-activity mapping. Its fixed outputs cannot supply design-specific mechanistic features.",
+  "uncertainty_limits": "Shared batches, one study and small calibration/test sets limit exchangeability and generalization. Intervals apply to profile means, not individual replicates.",
+  "compute": "CPU, single worker, bounded grids. No dependency changes."
+}
